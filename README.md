@@ -44,6 +44,8 @@ errors kept 211 forecast hits but only three mean shifts. This is a design
 tradeoff observed after inspecting the original results. Version 1.2 of the
 paper remains the frozen comparison.
 
+[Prior work and novelty assessment](docs/recorder-novelty.md) ·
+[Algorithm and proofs](paper/recorder.pdf) ·
 [Detector comparison](docs/results/replacement/detectors.pdf) ·
 [Machine-readable results](docs/results/replacement/arms.csv)
 

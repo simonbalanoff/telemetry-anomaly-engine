@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\head}[1]{\textbf{#1.}\enspace}
+\begin{document}
+{\small TELEMETRY RETENTION \hfill METHOD NOTE \quad 19 DECEMBER 2026}
+\hrule
+\section*{A priority recorder with protected windows}
+\textit{Companion to Technical Report 1.2 \hfill Exploratory design}
+
+An isolated point can preserve a peak. A receiver that compares two short
+averages needs the neighbors too. We study how to spend a fixed number of
+raw records when the receiver is unknown at capture time. The recorder
+delays commitment until epoch close, reserves a few observations across
+time and promotes complete neighborhoods of large changes. Its guarantees
+concern available inputs. Whether those inputs reveal an anomaly depends
+on the receiver and signal.
+
+\section{Inputs and scores}
+Process samples $(t_i,x_i)$ in strictly increasing integer microseconds,
+with finite $x_i\in\mathbb R^d$ and fixed positive training scales
+$\sigma_j$. Write $\|v\|_\sigma=\max_j |v_j|/\sigma_j$. Use half-open
+epochs $[a,a+T)$ aligned to multiples of $T=3.6\cdot10^9$ microseconds.
+Split each epoch into runs wherever adjacent samples are more than
+$G=150\cdot10^6$ microseconds apart. Equality is allowed.
+
+The recorder accepts any finite nonnegative causal score $g_i$. In the
+OPS-SAT replay,
+\[
+ g_i=\|x_i-x_{i-1}\|_\sigma
+\]
+with zero at stream start or after a gap exceeding $G$. The external score
+may use the previous epoch's last sample. No window crosses the boundary.
+Qualification requires $g_i\ge\tau$, where $\tau$ is the next floating-point
+value above the eligible clean training 0.999 quantile of changes.
+No receiver score or evaluation label enters this decision.
+
+For every interior point of a run, form the original-neighbor residual
+\[
+ \lambda_i=\frac{t_i-t_{i-1}}{t_{i+1}-t_{i-1}},\qquad
+ e_i=\|x_i-[x_{i-1}+\lambda_i(x_{i+1}-x_{i-1})]\|_\sigma .
+\]
+A point has key $(e_i,-t_i)$. A qualifying center with three neighbors
+on each side in the same run defines $W_i=\{i-3,\ldots,i+3\}$ with
+key $(g_i+e_i,-t_i)$. Larger lexicographic keys win, including earlier
+times on ties. The two scores have equal weight by design. Assume finite
+intermediate arithmetic throughout.
+
+\head{Interpretation}
+For one channel, $e_i$ equals twice the triangle area through the three
+time-value pairs divided by $(t_{i+1}-t_{i-1})\sigma_1$.
+On a uniform grid the ordering coincides with triangle area on the same
+candidates. A sustained interior step of height $h$ in an otherwise flat
+run gives both bracketing points error $|h|/(2\sigma_1)$.
+Only the later point has nonzero change. This explains how point ranking
+can retain pairs without explicitly reserving them.
+
+\newpage
+\section{Selection under a serialized byte cap}
+Let $B$ be a valid packet budget, $H$ the header length and $r$ the
+fixed raw record length, including metadata. The implementation requires
+room for a header and at least one summary even in raw mode. Define
+\[
+ K=\lfloor(B-H)/r\rfloor,\quad M=\max(1,\lfloor K/10\rfloor),\quad
+ C=\min(K-M,\max(7,\lfloor3K/5\rfloor)).
+\]
+$M$ counts equal time strata. $C$ limits distinct protected timestamps,
+including those already selected by coverage. Empty strata release slots
+to individual points. They do not increase $C$.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Scalar binary64 & $B$ & $K$ & $M$ & $C$ & Full bytes & Slack\\
+\midrule
+Small budget &256&11&1&7&254&2\\
+Primary budget &1024&49&4&29&1014&10\\
+\bottomrule
+\end{tabular}
+\end{center}
+\hrule
+\smallskip
+\head{Algorithm 1} Priority recorder with protected windows, one epoch\\
+\emph{Keep} inserts a keyed candidate and removes the smallest if size
+exceeds $K$. All sets identify observations by timestamp.
+
+\begingroup\small
+\begin{tabbing}
+00\quad\=xxx\=xxx\=xxx\=xxx\=xxx\=\kill
+1\>Initialize empty stratum map $A$, seven-entry FIFO $R$ and min-heaps $P,D$.\\
+2\>\textbf{for each} arrival $(t_k,x_k,g_k)$ in this epoch \textbf{do}\\
+3\>\>Set $s\gets\lfloor M(t_k-a)/T\rfloor$. If absent, set $A[s]\gets k$.\\
+4\>\>If $R$ is nonempty and $t_k-t_{k-1}>G$, clear $R$.\\
+5\>\>Append the arrival to $R$, dropping its oldest entry if needed.\\
+6\>\>If $|R|\ge3$, \emph{Keep}$(P,(e_{k-1},-t_{k-1}),k-1)$.\\
+7\>\>\textbf{if} $|R|=7$ and $C\ge7$ \textbf{then}\\
+8\>\>\>Set $i\gets k-3$. If $g_i\ge\tau$, \emph{Keep}$(D,(g_i+e_i,-t_i),W_i)$.\\[3pt]
+9\>At close, set $U\gets\varnothing$ and $S\gets\mathrm{values}(A)$.\\
+10\>\textbf{for each} $W$ in $D$ in decreasing key order \textbf{do}\\
+11\>\>If $|U\cup W|\le C$, set $U\gets U\cup W$ and $S\gets S\cup W$.\\
+12\>\textbf{for each} $i$ in $P$ in decreasing key order while $|S|<K$ \textbf{do}\\
+13\>\>Set $S\gets S\cup\{i\}$.\\
+14\>\textbf{return} the raw observations in $S$ in increasing timestamp order.
+\end{tabbing}
+\endgroup
+\hrule
+\smallskip
+Indices stand for stored samples, so the algorithm needs no archive lookup.
+The implementation tags coverage and added points as background. Every
+accepted window adds pre-trigger, trigger or post-trigger flags by bitwise
+union. A rejected window provides no protection. Its samples remain
+eligible through other paths. The top-$K$ window cutoff precedes packing.
+A lower ranked window outside the heap is never reconsidered.
+
+\head{Matched comparison only}
+A separate Algorithm R reservoir supplies $L=\min(n,K)$ distinct samples
+from the $n$ arrivals. Shuffle it once per seed and epoch, then append
+unselected samples in that shared order until $|S|=L$. Sort again before
+encoding. The standalone recorder can underfill.
+
+\newpage
+\section{Guarantees and costs}
+\head{Capacity and atomicity}
+Each stratum contributes at most one sample. By induction on line 11,
+$|U|\le C$, and every accepted window is a subset of $U$. Therefore
+$|S|\le M+C\le K$ before point admission. Line 12 cannot exceed $K$
+and never evicts a protected sample. Duplicate timestamps cost one record.
+The reservoir alone contains $L$ distinct timestamps, so completion always
+reaches $L$. For any nonempty epoch the serialized size is
+\[
+ H+r|S|\ \le\ H+rK\ \le\ B .
+\]
+The scalar binary64 format uses $(H,r)=(34,20)$ bytes. Binary32 uses
+$r=12+4d$ and $H=32$ for six channels, $34$ otherwise. These costs exclude
+transport framing and onboard working memory. Empty epochs emit nothing.
+
+\head{Causality}
+At arrival $k$ the point scored is $k-1$, and a complete window can
+first be scored for $k-3$. Every operand is then in the FIFO or fixed
+by training. By induction each heap contains exactly the best
+$\min(K,\text{candidates seen})$ items of its type. Neither removal nor
+closing requires later values. On epoch transition the new timestamp
+causes the previous packet to close before the new sample enters the
+state. Explicit final flush is also supported. This is delayed causal
+selection. It permits revision until close and gives no bound on delivery
+latency if input stops without a flush.
+
+\head{Space and time}
+With fixed window width, $K$ points, at most $7K$ window references,
+$M$ coverage entries and the FIFO require $O(Kd)$ numeric storage including
+referenced samples. Sorting, packet construction and an optional reservoir
+preserve this order. Python object sizes can exceed the wire cap.
+Under ordinary expected constant-time hashing, each arrival within an
+epoch takes $O(d+\log(K+1))$ time including both heap updates.
+The closing call sorts the heaps and output. The current Python expression
+for $|U\cup W|$ copies up to $C$ entries per candidate. Thus closing,
+including encoding, costs
+\[
+ O\big(KC+K\log(K+1)+Kd\big).
+\]
+Disjoint windows can fill the quota early. Subsequent rejections can
+take quadratic time in $K$ overall. An equivalent test
+$|U|+|W\setminus U|\le C$ would check only seven memberships per
+candidate. The bound describes the current code. An arrival
+that closes an epoch also pays its closing cost.
+
+\head{Greedy limitation}
+Take $K=14$, so $C=8$. Three eligible windows cover indices
+$1$--$7$, $10$--$16$ and $11$--$17$, with priorities $10,6,6$.
+The first blocks both others. The latter two together cost eight
+timestamps and score twelve in total. Thus the rule need not maximize
+even summed window priority. That objective also differs from preserving
+receiver hits.
+
+\newpage
+\section{What protecting context buys}
+\head{Available endpoints}
+Consider a receiver requiring $m$ consecutive original observations,
+with no gap above $G$. Split selected indices into maximal consecutive
+runs of lengths $\ell_j$, breaking also at such gaps. Within an epoch
+the exact number of available endpoints is
+\[
+ N_m(S)=\sum_j\max(0,\ell_j-m+1)\le\max(0,|S|-m+1).
+\]
+Each run loses its first $m-1$ possible endpoints or the entire run if
+shorter. Joining runs cannot decrease the count. For full-stream scoring,
+join across epoch boundaries wherever original adjacency and gaps allow.
+Summing within-epoch counts gives a lower bound in that case.
+
+\head{Protected evidence}
+Let $p=|U|$ and let $c$ count its runs. Each contains at least seven
+samples because it contains a complete accepted window around each
+accepted center in that run. For $1\le m\le7$,
+\[
+ N_m(S)\ge N_m(U)=p-(m-1)c\ge(8-m)c .
+\]
+Thus a single protected run guarantees at least three five-sample inputs.
+Overlapping windows cannot be counted independently. A receiver may
+score every available input below threshold.
+
+\head{Cost relative to disabling context}
+Fix coverage, point ordering, epoch, input and shared reservoir order.
+Let $S_0$ be the completed selection with context disabled and $S_1$
+the completed selection with it enabled. Set $q=|U\setminus S_0|$.
+Then
+\[
+ |S_1\setminus S_0|=|S_0\setminus S_1|=q,\qquad
+ |N_m(S_1)-N_m(S_0)|\le mq .
+\]
+Indeed, list coverage, ranked points and reservoir in order, keeping
+first occurrences. Without protection take the first $L$ entries.
+Protection moves $U$ immediately after coverage, inserting absent
+items where necessary. The union of coverage and $U$ fits in $L$.
+All other items retain their relative order, so precisely $q$
+previously selected items are displaced. Each displaced sample can
+invalidate at most $m$ endpoints, and each inserted sample can enable
+at most $m$. This bounds both directions separately. It does not
+predict which endpoints trigger, or compare two unrelated policies.
+
+\head{Design consequence}
+With 49 records a single run can provide 45 five-sample endpoints.
+Forty-nine isolated records provide zero. A short-window receiver
+benefits from adjacency while a level detector may benefit from
+dispersed peaks. The quota encodes this tradeoff. Neither the seven
+sample width nor the quota is established as optimal.
+
+\end{document}

@@ -88,3 +88,15 @@ Version 1.2 includes the equal-cost development benchmark and the completed
 OPS-SAT comparison. Commit `fdb630234208` froze the protocol and training
 fits before June scoring. Run `python python/report_opssat.py docs/results/opssat-v1`
 with the original segments CSV available to regenerate the new table and figure.
+
+## Exploratory companion
+
+[The priority recorder with protected windows](recorder.pdf) specifies the
+follow-up design. See the [prior work assessment](../docs/recorder-novelty.md)
+for the scope of the claims. The companion is separate from the version 1.2
+snapshot. Rebuild and check its selection rules from the repository root.
+
+```sh
+make -C paper recorder
+PYTHONPATH=python python3 -m unittest discover -s python/tests -p test_recorder_formal.py
+```

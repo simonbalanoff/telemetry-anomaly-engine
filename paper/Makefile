@@ -1,4 +1,4 @@
-.PHONY: pdf preview check-preview clean
+.PHONY: pdf preview check-preview clean recorder
 
 pdf:
 	mkdir -p build
@@ -12,3 +12,8 @@ check-preview:
 
 clean:
 	python3 -c "from pathlib import Path; [p.unlink() for p in Path('build').glob('*') if p.is_file()]"
+
+recorder:
+	mkdir -p build
+	tectonic --keep-logs --outdir build recorder.tex
+	cp build/recorder.pdf recorder.pdf
