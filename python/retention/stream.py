@@ -1,6 +1,6 @@
 """Concatenated TAER packets: no uncharged container framing bytes."""
 
-from retention.codec import HEADER, PREFIX, decode_packet
+from retention.codec import HEADER, HEADER_FORMATS, PREFIX, decode_packet
 
 
 def read_packets(stream):
@@ -12,16 +12,13 @@ def read_packets(stream):
         if len(raw) != HEADER.size:
             raise ValueError("Truncated packet stream header")
         magic, version, size, start, duration, budget, count = HEADER.unpack(raw)
-        if (
-            magic != b"TAER"
-            or version != 1
-            or size != HEADER.size
-            or budget < HEADER.size
-        ):
+        if magic != b"TAER" or (version, size) not in HEADER_FORMATS or budget < size:
             raise ValueError("Invalid packet stream header")
         if previous_end is not None and start < previous_end:
             raise ValueError("Packet epochs overlap or repeat")
-        data = bytearray(raw)
+        data = bytearray(raw + stream.read(size - HEADER.size))
+        if len(data) != size:
+            raise ValueError("Truncated packet width")
         for _ in range(count):
             prefix = stream.read(PREFIX.size)
             if len(prefix) != PREFIX.size:

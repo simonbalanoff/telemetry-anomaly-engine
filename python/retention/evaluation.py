@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from retention.codec import Packet, RawRecord, SummaryRecord, SUMMARY_BYTES, HEADER
+from retention.codec import Packet, RawRecord, SummaryRecord, summary_capacity
 
 
 @dataclass(frozen=True)
@@ -60,7 +60,7 @@ def evaluate_retention(
                     ):
                         evidence_deliveries.append(delivery)
                 else:
-                    capacity = (packet.budget_bytes - HEADER.size) // SUMMARY_BYTES
+                    capacity = summary_capacity(packet.budget_bytes, packet.channels)
                     slot = (
                         (record.start_us - packet.start_us)
                         * capacity

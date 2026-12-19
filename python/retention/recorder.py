@@ -6,9 +6,11 @@ from enum import IntFlag
 import math
 
 from retention.codec import (
-    HEADER,
-    RAW_BYTES,
-    SUMMARY_BYTES,
+    PREFIX,
+    SCALAR64,
+    layouts,
+    header_size,
+    summary_capacity,
     Packet,
     RawRecord,
     Sample,
@@ -32,13 +34,18 @@ class RecorderConfig:
     pre_trigger_samples: int = 8
     post_trigger_samples: int = 4
     background_fraction: float = 0.2
+    channels: int = 6
+    binary64: bool = False
 
     def __post_init__(self):
+        if self.binary64 and self.channels != 1:
+            raise ValueError("Binary64 requires one channel")
         if type(self.epoch_us) is not int or not 0 < self.epoch_us < 2**63:
             raise ValueError("Epoch duration must be a positive int64")
         if (
             type(self.budget_bytes) is not int
-            or not HEADER.size + SUMMARY_BYTES <= self.budget_bytes < 2**32
+            or self.budget_bytes >= 2**32
+            or summary_capacity(self.budget_bytes, self.channels) < 1
         ):
             raise ValueError("Budget must fit at least one summary and header")
         if not math.isfinite(self.threshold) or self.threshold < 0:
@@ -58,7 +65,10 @@ class RecorderConfig:
 
     @property
     def raw_capacity(self) -> int:
-        return (self.budget_bytes - HEADER.size) // RAW_BYTES
+        return (self.budget_bytes - header_size(self.channels)) // (
+            PREFIX.size
+            + (SCALAR64.size if self.binary64 else layouts(self.channels)[0].size)
+        )
 
 
 class Recorder:
@@ -73,6 +83,8 @@ class Recorder:
     def __init__(self, policy: str, config: RecorderConfig):
         if policy not in self.POLICIES:
             raise ValueError(f"Unknown retention policy: {policy}")
+        if config.binary64 and policy == "summaries":
+            raise ValueError("Binary64 packets require raw observations")
         self.policy, self.config = policy, config
         self._epoch = None
         self._last_timestamp = None
@@ -151,7 +163,7 @@ class Recorder:
         self._history.append(sample)
 
     def _summary_policy(self, sample: Sample):
-        capacity = (self.config.budget_bytes - HEADER.size) // SUMMARY_BYTES
+        capacity = summary_capacity(self.config.budget_bytes, self.config.channels)
         slot = self._sample_slot(sample, capacity)
         previous = self._summaries.get(slot)
         if previous is None:
@@ -170,6 +182,10 @@ class Recorder:
             )
 
     def observe(self, sample: Sample, score: float = 0.0) -> Packet | None:
+        if sample.binary64 != self.config.binary64:
+            raise ValueError("Unexpected sample precision")
+        if len(sample.values) != self.config.channels:
+            raise ValueError("Unexpected sample width")
         if not math.isfinite(score) or score < 0:
             raise ValueError("Scores must be finite and nonnegative")
         if (
@@ -200,7 +216,12 @@ class Recorder:
             else tuple(self._records[key] for key in sorted(self._records))
         )
         packet = Packet(
-            self._epoch, self.config.epoch_us, self.config.budget_bytes, records
+            self._epoch,
+            self.config.epoch_us,
+            self.config.budget_bytes,
+            records,
+            self.config.channels,
+            self.config.binary64,
         )
         packet.encode()  # Enforce the invariant at the actual serialization boundary.
         self._sealed_epoch = self._epoch

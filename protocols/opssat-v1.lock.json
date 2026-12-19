@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "source_sha256": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+  "environment": {
+    "python": "3.12.2",
+    "implementation": "CPython",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3"
+  },
+  "files": {
+    "docs/datasets/opssat-qualification.json": "2f530f794b3c2c0807b6155d81e52fba4dfe5fa9f61d0231ca98e44a33378115",
+    "docs/datasets/opssat.md": "29e9bc473002683494d1d97c0bba876d935c1063f637216bd689f283eb2a67a0",
+    "protocols/matched-design.md": "c3aa264023d26027c2e6a1f652b3bdd35a6524b6e97ce013b82453190ace2bf0",
+    "protocols/opssat-v1.md": "7746837dd3704987eb842e71b839cbd1b072ad108466825202a7d18173fe8675",
+    "python/audit_mission_channels.py": "f463927c4c7259c342ec80d7652d78b79358ab9ab3a6e60f96ebbb84a5f06f88",
+    "python/convert_esa.py": "afc31ba755cb54b617088de3c8509d66daa3e7bcd28f106d1a4f99da1b58563e",
+    "python/dataset.py": "9b1b9ebc58b0235dbbaee7491c299c7fd8722642ac0145f9de297f7a7336bc59",
+    "python/evaluate_detectors.py": "a8720b9f2ffa5a3f7b4fdd7e010d6a7c25821c00b1c369f084439dbb14bd1358",
+    "python/exploration/esa.py": "7e3dbb600e8be17e31f6b3536e841e3c437c37c4a1975bd6177dfb2d55374100",
+    "python/matched_capture.py": "76c8af4fa7fce311c87a9efbba6179828e8c6bfd0e26b530f394f92a47a89360",
+    "python/persistent_detector.py": "c4a8415fc237a08a75c01201b098f3b5f5f8368aea1ece1b11772bb654c200fd",
+    "python/prepare_mission2_bundle.py": "7eda775503d06be4254414b8c85c6253a0ff6e80de81df509b65f14b6c69c8ac",
+    "python/preprocess.py": "fa1506ee0aaec54561aa36dd2b1dd634e3a4a8e34d77da652b4de102ba481cef",
+    "python/qualify_opssat.py": "7d54b361441abb6628eea7823365c2557d24b4e385cee12aad522653b1b71faf",
+    "python/requirements-core.txt": "356174c043afa2ba780bdafc15d0149ce0167d20643c510cd7a122df772be623",
+    "python/retention/__init__.py": "e6c058331dd991fe856526ac29a191b7cc856f283b496e6b013b13063e9ade3e",
+    "python/retention/burst.py": "d466406fa88d1b679fe9ae361e230a8deb99aeb6c9fc04f812122161f67cbee5",
+    "python/retention/codec.py": "2b35a32d1e9becb5cff9fe97d09536c3ecfd7a212a8ac01c4da42c3710ec6f32",
+    "python/retention/diagnostics.py": "060d65d7899752a7b9af525220bde8bf013ee2b9e409daf3a8bc1407cf361af8",
+    "python/retention/forecast.py": "1c0aa5508d6f9b164c5d61dd5aeb87c185a3cf04aa9f788672f86a4bd2d71d55",
+    "python/retention/mission.py": "6c7b3cdb64f1396314b8c3908559d1bb1f0c3505f31960c11cceca6aacb6d5c6",
+    "python/retention/native_metrics.py": "4948b44b7af42fa45b196f6eb5e34f5efa33f33489a1065ece8055699fbcda60",
+    "python/retention/native_model.py": "7848cbde782fbd4ba7cd8fea639e950fb09048e18f22da69f85a9825a63ef8d3",
+    "python/retention/native_source.py": "c4cbce405b7ef959705471095217ec74b783f187acc9d323676335e5a5ae34f8",
+    "python/retention/partitioned_events.py": "71b7a303bfbdb36d04aec39b98d19874c70070f8e8a2fc04d1130af2155e783f",
+    "python/retention/randomized.py": "ebc4c3722ead3f374d13ffc19bb96fc41298088a938f1735eef789a993b5358f",
+    "python/retention/recorder.py": "768cc5e7ed0c40593477d89eb458d453910556786dc0ed7ff266c943c91d4233",
+    "python/retention/stream.py": "a96fd112095a04fee4b327cecc5c8fce1aac1f465b60ca156fd81d68e062e8d9",
+    "python/run_detector_study.py": "d225d24b9bc9a7d88ab6af3479d7f0ffde329048efc96fdfd1edef97a3199bb3",
+    "python/run_group_pilot.py": "8451130a8cbaca60bbc70cf91fc1ac407d5c9f42be5684237ce1043218d81ae5",
+    "python/run_matched.py": "6075a0cdb8bd862b40a1d5b17447edb45bbe61b4e22eabe847671bb8d56fca33",
+    "python/run_opssat.py": "66c12bc9413d3f838834b637d7f87f0ab403849c0b41a22d80e387275ce5448f",
+    "python/run_retention_ablations.py": "e6499f31a888b78170863f3b83d56ae11da56b992c176c10abd688f76e916189",
+    "python/run_retention_pilot.py": "53dc06922508d1dd7ec1eeb4d3105f891eb28c4685e49ab5697b36e262d61b1c",
+    "python/run_retention_randomized.py": "33024b79697d11176ff4c00e2f0c1e0b7054d077321d4f9f0892be913dce279c",
+    "python/run_retention_transfer.py": "16e9018c5a832c89afc5fcc2e57866bd06002bcc13e4fbea82049cf56f1bb158",
+    "python/tests/test_matched.py": "44764d797a61d60b6265c9779b5c4d9f5aa390bbb4c95f94ef38f2dd7b670681",
+    "python/tests/test_opssat.py": "0af4153440d39cb279685d9db46541809c3a77a19b83b1b7814e5537ff8bda16",
+    "python/verify_export.py": "4fac848ff5675fe6d18d666cd9f30ce3ca8b865e6e5934855b7057f2ccb6fb7e",
+    "python/write_binary.py": "244986aa247f6dbdbd404ef142e93baa17843389fc32862c838cb66f9b822c4f"
+  },
+  "calibration": {
+    "CADC0872": {
+      "forecast": {
+        "mean": [
+          -7.30638484401588e-07
+        ],
+        "sigma": [
+          2.190688523743608e-05
+        ],
+        "coefficients": [
+          [
+            0.9800983683571096
+          ],
+          [
+            0.0008200846391049822
+          ]
+        ],
+        "residual_sigma": [
+          0.1905391165626824
+        ],
+        "threshold": 3.692931214472132,
+        "training_pairs": 10525,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.7084548657550945
+    },
+    "CADC0873": {
+      "forecast": {
+        "mean": [
+          8.798101685318592e-08
+        ],
+        "sigma": [
+          2.1170490449326634e-05
+        ],
+        "coefficients": [
+          [
+            0.9837459484570533
+          ],
+          [
+            -0.0004107498571684544
+          ]
+        ],
+        "residual_sigma": [
+          0.17724273582520617
+        ],
+        "threshold": 3.9206290609386962,
+        "training_pairs": 14219,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.6965595159591114
+    },
+    "CADC0874": {
+      "forecast": {
+        "mean": [
+          1.8702724504197602e-06
+        ],
+        "sigma": [
+          2.1462286162175826e-05
+        ],
+        "coefficients": [
+          [
+            0.9942241854962316
+          ],
+          [
+            0.0010306622916326047
+          ]
+        ],
+        "residual_sigma": [
+          0.09028429697450213
+        ],
+        "threshold": 3.44077139482042,
+        "training_pairs": 6569,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.3117368480432986
+    },
+    "CADC0884": {
+      "forecast": {
+        "mean": [
+          0.2103294539517471
+        ],
+        "sigma": [
+          0.3251482697680052
+        ],
+        "coefficients": [
+          [
+            0.9823975675871831
+          ],
+          [
+            5.712305201380437e-05
+          ]
+        ],
+        "residual_sigma": [
+          0.18176102914490247
+        ],
+        "threshold": 2.6268515994640818,
+        "training_pairs": 1196,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.4686678637679013
+    },
+    "CADC0888": {
+      "forecast": {
+        "mean": [
+          0.5729601703918077
+        ],
+        "sigma": [
+          0.43706498466185634
+        ],
+        "coefficients": [
+          [
+            0.9871553685723998
+          ],
+          [
+            -0.0003845220147464343
+          ]
+        ],
+        "residual_sigma": [
+          0.14901946957925935
+        ],
+        "threshold": 2.3720061750316317,
+        "training_pairs": 1117,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.3647343660882208
+    },
+    "CADC0892": {
+      "forecast": {
+        "mean": [
+          0.37394738841549297
+        ],
+        "sigma": [
+          0.4501886445027545
+        ],
+        "coefficients": [
+          [
+            0.9835925552537074
+          ],
+          [
+            3.206771304264244e-05
+          ]
+        ],
+        "residual_sigma": [
+          0.17491742208651426
+        ],
+        "threshold": 2.5022859594556186,
+        "training_pairs": 850,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.4359115481838838
+    },
+    "CADC0894": {
+      "forecast": {
+        "mean": [
+          0.21661028010340633
+        ],
+        "sigma": [
+          0.2665115189387255
+        ],
+        "coefficients": [
+          [
+            0.983966210972414
+          ],
+          [
+            -1.8175656105202057e-05
+          ]
+        ],
+        "residual_sigma": [
+          0.17307072512887556
+        ],
+        "threshold": 4.115083759681409,
+        "training_pairs": 3281,
+        "training_end_us": 1654041600000000,
+        "reset_gap_us": 150000000,
+        "ridge": 0.001,
+        "quantile": 0.999
+      },
+      "trigger": 0.7247688834207849
+    }
+  }
+}

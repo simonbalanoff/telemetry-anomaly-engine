@@ -1,0 +1,159 @@
+\section{From shared caps to equal expenditure}
+\label{sec:transfer}
+\subsection{Development after the initial Mission2 study}
+The original empty denominator motivated a separate, label-informed replay.
+We expanded the codec and fitted receivers to synchronized groups of two to
+six channels. Eight Mission2 groups qualified, but several described the same
+event. Counting shared IDs once left six distinct anomalies. At 1,024 bytes
+per active hour per group, the full archive and both training-calibrated
+adaptive variants supplied AR(1) evidence for five of six. A flatline rule
+added after examining the sixth event covered that ID as well. This exploratory
+rule played no role in the independent test.
+
+We then required equal expenditure on Mission2 Group 27, a previously
+inspected three-channel example. With seed zero, both adaptive variants,
+a local interpolation-error control and a capped swinging-door control each
+preserved all three recoverable events at every cap. At 1,024 bytes the
+paired recorder produced 6,402 unannotated episodes and swinging door produced
+907. They supplied 213,427 and 115,723 scorable unannotated transitions,
+respectively. This result motivated the choice of swinging door as the
+primary competitor and the separate reporting of scoring opportunities.
+
+\subsection{Matched policies}
+In the later experiments, each active channel or synchronized group has its
+own hourly cap. Given a header of $h$ bytes and raw record size $r$, define
+$K=\lfloor(B-h)/r\rfloor$. Each policy first selects its preferred records.
+A shared Algorithm R reservoir holds up to $K$ observations seen in that
+hour. At close, each policy visits the same seeded permutation of these
+records, adding only unseen timestamps until full. With $n$ arrivals, the
+reservoir itself contains $\min(n,K)$ distinct records. Its union with any
+primary selection therefore suffices to transmit exactly
+$h+r\min(n,K)$ bytes. This completion step uses up to $K$ extra observations
+of storage and changes the sparse policies studied earlier. We check encoded
+lengths in every hour and compare decoded timestamps and values to the source.
+Group 27 uses $(h,r)=(34,24)$ with three binary32 measurements.
+
+The adaptive recorder triggers strictly above the 99.9th percentile of
+absolute standardized first differences on clean training transitions.
+Differences reset after gaps above 150 seconds. Eight prior and four following
+observations supply context subject to capacity. The recorder reserves
+$\lceil 0.2K\rceil$ slots for background. The paired policy allocates two
+slots per time stratum, keeping the first adjacent pair within 150 seconds.
+The singleton variant uses one observation per stratum. Both reset context
+at the hourly boundary.
+
+The capped swinging-door comparator maintains the intersection of feasible
+slope intervals from an anchor, using a tolerance of 1\% of the training
+standard deviation~\citep{mah1995}. If the intersection becomes empty, it
+keeps the preceding observation and restarts there. It resets across gaps
+above 150 seconds and keeps the last point if capacity remains. The cap
+precludes a general reconstruction guarantee. We score only original retained
+vertices and reservoir additions. The remaining controls use reservoir
+sampling alone, uniform strata, periodic pairs, threshold triggers without
+context, or the largest standardized deviations from the line joining each
+sample's immediate neighbors. The last control waits for the next observation
+before ranking a point within the hour.
+
+\section{Independent OPS-SAT evaluation}
+\label{sec:opssat}
+\subsection{Population and outcome}
+We used the curated OPS-SAT fragments~\citep{ruszczak2025opssat,opssatdata}.
+The release's training and testing time ranges overlap. Our chronological
+split fits each stream using its nominal observations before June 1, 2022 UTC
+and starts fresh on June 1--2. We inspected annotation counts, timestamps,
+input integrity and training calibration before freezing the protocol. The
+evaluation covers 258,132 observations, 328 anomalous and 769 nominal
+segments across seven channels, including one with only nominal June data.
+Two other channels had no June observations. Sample timestamps and the
+binary64 values parsed from the CSV use $(h,r)=(34,20)$, allowing 49
+observations at the primary cap. Capture receives no manual segment boundaries.
+
+The downstream receiver is a ridge AR(1) predictor with an intercept,
+penalty 0.001 and a strict 99.9th-percentile training cutoff on absolute
+standardized prediction error. A segment enters the recoverable set $F$
+if a positive score ends within the segment on the full evaluation archive.
+For policy $p$ and seed $s$, the retained set $H_{ps}$ includes a segment
+if at least one such score retains both consecutive original observations.
+The predecessor may precede segment onset. Gaps above 150 seconds invalidate
+a transition. A zero denominator yields an undefined fraction.
+
+At 1,024 bytes, the prespecified estimate in percentage points is
+\[
+  \widehat{\Delta}=\frac{100}{10}\sum_{s=0}^{9}
+  \frac{|H_{\mathrm{paired},s}|-|H_{\mathrm{door},s}|}{|F|}.
+\]
+We also merge overlapping closed anomalous intervals across channels
+transitively into 36 time clusters. One qualifying member suffices for a
+cluster hit. Seeds measure sensitivity to reservoir choices on a fixed
+archive. The observed min--max ranges carry no population confidence level.
+
+A nominal episode starts at the first positive endpoint labeled nominal or
+after more than five minutes since the previous such endpoint on that
+channel. Sparse scoring may split or suppress episodes. First-hit delay runs
+from segment onset to the first positive endpoint, excluding batching and
+delivery. It is defined only for hit segments.
+
+\subsection{Primary result and sensitivity}
+The full archive supplied AR(1) evidence for 212 of 328 anomalous segments
+(64.6\%). The remaining 116 lacked a qualifying score before any telemetry
+was discarded. At the primary cap, every policy transmitted 5,243 observations
+in 107 active channel-hours, or 108,498 bytes including headers. This is
+2.03\% of the evaluation observations.
+
+Adaptive paired capture retained 108 of 212 recoverable segments (50.9\%),
+and swinging door retained 13 (6.1\%). The paired difference was
+\textbf{+44.8 percentage points} for each of ten seeds. Both retained 13
+segments, paired alone retained 95, swinging door alone retained none and
+both missed 104. The cluster analysis gave 25 versus 10 hits among 30
+recoverable clusters, a difference of 50.0 points. In a supplementary
+sensitivity check, removing each of the 36 clusters in turn and recomputing
+the segment contrast gave a range of +43.6 to +50.0 points.
+Neither check estimates uncertainty on a new spacecraft or time period.
+
+\begin{table}[htbp]
+\centering\small
+\input{generated/opssat_results}
+\caption{OPS-SAT at 1,024 bytes per active channel-hour. Means across ten
+seeds, with observed ranges for segment hits. Denominators are 212 recoverable
+segments and 30 recoverable clusters. Nominal pairs count scorable endpoints
+labeled nominal. Episodes summarize nominal positives within each channel.}
+\label{tab:ops}
+\end{table}
+
+\subsection{What the other controls reveal}
+The local linear error control retained all but one recoverable segment
+(211/212, 99.5\%) and all 30 recoverable clusters. This secondary control
+uses the next sample to judge a buffered point. It preserved every segment
+retained by paired capture and 103 others. It also produced 12 nominal
+episodes versus five for paired capture and zero for swinging door
+(Table~\ref{tab:ops}). The full archive produced 14. These figures reflect
+different scoring opportunities and cannot establish operational false
+alarm rates. The median time to a first hit among each policy's own hits
+was 121 seconds for local linear error, 120.5 for paired capture and 135 for
+swinging door. The sets differ, so these medians cannot rank detection speed
+on common events.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{generated/opssat.pdf}
+\caption{Fraction of recoverable OPS-SAT segments retaining evidence.
+A: total application bytes across seven channels at four caps (decimal kB).
+B: supplementary breakdown at the primary cap by minute of the first
+full-archive positive endpoint. Each denominator counts recoverable segments
+in that bin. The three plotted policies had invariant hit counts across seeds.}
+\label{fig:opssat}
+\end{figure}
+
+Both adaptive variants retained the same 108 segments at the primary cap,
+despite the additional nominal pairs available under paired sampling.
+Local linear error retained 146, 204, 211 and 212 segments in ascending cap
+order, compared with 55, 73, 108 and 165 for paired capture. At the smallest
+cap, threshold capture alone with reservoir completion retained 66.
+
+A post hoc timing check grouped segments by their first full-archive positive
+endpoint within the hour (Figure~\ref{fig:opssat}). Paired capture retained
+46/48 in the first quarter and 10/52 in the last. Local linear error retained
+48/48 and 51/52, respectively. Early triggers can exhaust the adaptive
+detail quota, while the local error policy can replace a low-ranked point
+until the hour closes. The timing pattern is consistent with that explanation,
+but segment mix and acquisition cadence also vary within the hour.

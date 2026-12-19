@@ -2,15 +2,15 @@
 
 **Preserving Fault Evidence under Telemetry Budgets: Causal Retention and Receiver Requirements**
 
-**Simon Balanoff · Technical Report, Version 1.1 · November 15, 2026**
+**Simon Balanoff · Technical Report, Version 1.2 · December 19, 2026**
 
 [Read the current PDF](draft.pdf) · [LaTeX source](main.tex) ·
 [Research plan](research-plan.md) · [Claim/evidence ledger](claims.md)
 
-This version integrates the Mission1 development studies and the completed,
-protocol-fixed Mission2 attempt. It is a technical report, not a peer-reviewed
-publication or a demonstrated cross-mission fault-recovery improvement. The
-`draft.pdf` filename remains compatible with existing repository links.
+Version 1.2 adds the [independent OPS-SAT study](../docs/results/opssat.md).
+The frozen primary comparison favored adaptive paired capture by 44.8 percentage
+points. A secondary local linear error control retained the most segments.
+The PDF is an unreviewed technical report. The filename preserves existing links.
 
 ## Scope and central findings
 
@@ -25,7 +25,7 @@ The measured 45,935 paired inputs concern availability, not anomaly recovery. Th
 report preserves this attempt, the fixed selection rule, and the source-category
 verification. It does not replace the group after viewing results.
 
-The main text emphasizes definitions, methods, the two evidence phases, and their
+The main text emphasizes definitions, methods, the development and independent studies, and their
 limits. Complete Mission1 cap/control grids and synthetic checks appear in appendices.
 Related work now includes operational burst prioritization, anomaly-guided science
 downlink, the published ESA benchmark, OPS-SAT, compression, and streaming controls.
@@ -82,3 +82,9 @@ lock commit is `d5366f3`. This local record is not third-party preregistration.
 The [Mission2 result](../docs/results/mission2-study.md) links all completed reports.
 `python/report_mission2_study.py` regenerates its qualification table and the
 cross-phase input-requirement figure from completed reports and the verified source.
+
+
+Version 1.2 includes the equal-cost development benchmark and the completed
+OPS-SAT comparison. Commit `fdb630234208` froze the protocol and training
+fits before June scoring. Run `python python/report_opssat.py docs/results/opssat-v1`
+with the original segments CSV available to regenerate the new table and figure.

@@ -29,7 +29,7 @@ def load_aligned_channels(root: Path):
         if index.tz is not None:
             index = index.tz_convert("UTC").tz_localize(None)
 
-        current_ns = index.asi8
+        current_ns = index.as_unit("ns").asi8
 
         if len(current_ns) == 0:
             raise ValueError(f"{name} is empty")

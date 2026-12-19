@@ -1,0 +1,977 @@
+{
+  "baseline_sha256": "8beb49e434752df9b9844c47552dbc3f8af35dce1454570d5d22fb6b1249921b",
+  "max_gap_us": 3600000000,
+  "groups": {
+    "5": {
+      "eligible": {
+        "id_631": 240
+      },
+      "max_training_span_us": 105750000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3553907,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 240
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 3553907,
+              "normal_positive": 12516,
+              "normal_episodes": 3994,
+              "event_scorable": {
+                "id_631": 240
+              },
+              "event_positive": {
+                "id_631": 57
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5514552,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 183969,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 32
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 183969,
+              "normal_positive": 5660,
+              "normal_episodes": 2525,
+              "event_scorable": {
+                "id_631": 32
+              },
+              "event_positive": {
+                "id_631": 19
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5887056,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 198693,
+              "normal_positive": 3,
+              "normal_episodes": 3,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 198693,
+              "normal_positive": 5633,
+              "normal_episodes": 2460,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 20
+              }
+            }
+          }
+        }
+      }
+    },
+    "9": {
+      "eligible": {
+        "id_631": 323
+      },
+      "max_training_span_us": 162003000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3559708,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_631": 323
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 3559708,
+              "normal_positive": 423,
+              "normal_episodes": 251,
+              "event_scorable": {
+                "id_631": 323
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4024656,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 124300,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 27
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 124300,
+              "normal_positive": 250,
+              "normal_episodes": 181,
+              "event_scorable": {
+                "id_631": 27
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4394664,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 139175,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_631": 29
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 139175,
+              "normal_positive": 239,
+              "normal_episodes": 170,
+              "event_scorable": {
+                "id_631": 29
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "10": {
+      "eligible": {
+        "id_631": 168
+      },
+      "max_training_span_us": 162003000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3555189,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_631": 168
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 3555189,
+              "normal_positive": 5787,
+              "normal_episodes": 4659,
+              "event_scorable": {
+                "id_631": 168
+              },
+              "event_positive": {
+                "id_631": 9
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5195280,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 173987,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 173987,
+              "normal_positive": 2847,
+              "normal_episodes": 2456,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 4
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5559072,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 188574,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_631": 35
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 188574,
+              "normal_positive": 2815,
+              "normal_episodes": 2420,
+              "event_scorable": {
+                "id_631": 35
+              },
+              "event_positive": {
+                "id_631": 4
+              }
+            }
+          }
+        }
+      }
+    },
+    "11": {
+      "eligible": {
+        "id_635": 6030,
+        "id_644": 2367
+      },
+      "max_training_span_us": 1530003000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 1548003000
+              },
+              "normal_scorable": 3654676,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 6030,
+                "id_644": 2367
+              },
+              "event_positive": {
+                "id_635": 5927,
+                "id_644": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 1548003000,
+                "id_644": 15246027000
+              },
+              "normal_scorable": 3654676,
+              "normal_positive": 4390,
+              "normal_episodes": 4373,
+              "event_scorable": {
+                "id_635": 6030,
+                "id_644": 2367
+              },
+              "event_positive": {
+                "id_635": 5927,
+                "id_644": 6
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4660088,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 2679756000
+              },
+              "normal_scorable": 205769,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 250,
+                "id_644": 174
+              },
+              "event_positive": {
+                "id_635": 244,
+                "id_644": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 2679756000,
+                "id_644": 15246027000
+              },
+              "normal_scorable": 205769,
+              "normal_positive": 4129,
+              "normal_episodes": 4116,
+              "event_scorable": {
+                "id_635": 250,
+                "id_644": 174
+              },
+              "event_positive": {
+                "id_635": 244,
+                "id_644": 6
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4659768,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 1959753000
+              },
+              "normal_scorable": 205750,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 251,
+                "id_644": 172
+              },
+              "event_positive": {
+                "id_635": 246,
+                "id_644": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 1959753000,
+                "id_644": 15246027000
+              },
+              "normal_scorable": 205750,
+              "normal_positive": 4128,
+              "normal_episodes": 4115,
+              "event_scorable": {
+                "id_635": 251,
+                "id_644": 172
+              },
+              "event_positive": {
+                "id_635": 246,
+                "id_644": 6
+              }
+            }
+          }
+        }
+      }
+    },
+    "12": {
+      "eligible": {
+        "id_635": 6030
+      },
+      "max_training_span_us": 1530003000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 1548003000
+              },
+              "normal_scorable": 3651081,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 6030
+              },
+              "event_positive": {
+                "id_635": 5927
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 1548003000
+              },
+              "normal_scorable": 3651081,
+              "normal_positive": 4099,
+              "normal_episodes": 3872,
+              "event_scorable": {
+                "id_635": 6030
+              },
+              "event_positive": {
+                "id_635": 5927
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4485168,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 2679756000
+              },
+              "normal_scorable": 196680,
+              "normal_positive": 4,
+              "normal_episodes": 2,
+              "event_scorable": {
+                "id_635": 250
+              },
+              "event_positive": {
+                "id_635": 244
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 2679756000
+              },
+              "normal_scorable": 196680,
+              "normal_positive": 3084,
+              "normal_episodes": 2881,
+              "event_scorable": {
+                "id_635": 250
+              },
+              "event_positive": {
+                "id_635": 244
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4485408,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 1959753000
+              },
+              "normal_scorable": 196683,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 251
+              },
+              "event_positive": {
+                "id_635": 246
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 1959753000
+              },
+              "normal_scorable": 196683,
+              "normal_positive": 3067,
+              "normal_episodes": 2865,
+              "event_scorable": {
+                "id_635": 251
+              },
+              "event_positive": {
+                "id_635": 246
+              }
+            }
+          }
+        }
+      }
+    },
+    "14": {
+      "eligible": {
+        "id_635": 6059
+      },
+      "max_training_span_us": 3582006000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 3600006000
+              },
+              "normal_scorable": 3657286,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 5819
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 3600006000
+              },
+              "normal_scorable": 3657286,
+              "normal_positive": 4127,
+              "normal_episodes": 4127,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 5819
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5633448,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 4320009000
+              },
+              "normal_scorable": 142207,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 4320009000
+              },
+              "normal_scorable": 142207,
+              "normal_positive": 4059,
+              "normal_episodes": 4059,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5634816,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 3708006000
+              },
+              "normal_scorable": 142239,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 3708006000
+              },
+              "normal_scorable": 142239,
+              "normal_positive": 4059,
+              "normal_episodes": 4059,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            }
+          }
+        }
+      }
+    },
+    "27": {
+      "eligible": {
+        "id_612": 404,
+        "id_615": 303,
+        "id_622": 403
+      },
+      "max_training_span_us": 128204466000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3674380,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 404,
+                "id_615": 303,
+                "id_622": 403
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 3674380,
+              "normal_positive": 39552,
+              "normal_episodes": 5888,
+              "event_scorable": {
+                "id_612": 404,
+                "id_615": 303,
+                "id_622": 403
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5657112,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 213893,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 37,
+                "id_615": 41,
+                "id_622": 37
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 213893,
+              "normal_positive": 8876,
+              "normal_episodes": 6360,
+              "event_scorable": {
+                "id_612": 37,
+                "id_615": 41,
+                "id_622": 37
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 6014424,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 228776,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 40,
+                "id_615": 41,
+                "id_622": 39
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 228776,
+              "normal_positive": 8365,
+              "normal_episodes": 5973,
+              "event_scorable": {
+                "id_612": 40,
+                "id_615": 41,
+                "id_622": 39
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            }
+          }
+        }
+      }
+    },
+    "31": {
+      "eligible": {
+        "id_635": 6059
+      },
+      "max_training_span_us": 3582006000,
+      "policies": {
+        "full": {
+          "bytes": null,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 3600006000
+              },
+              "normal_scorable": 3657395,
+              "normal_positive": 1,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 5819
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 3600006000
+              },
+              "normal_scorable": 3657395,
+              "normal_positive": 4171,
+              "normal_episodes": 4171,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 5819
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5662788,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 4320009000
+              },
+              "normal_scorable": 142979,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 4320009000
+              },
+              "normal_scorable": 142979,
+              "normal_positive": 4104,
+              "normal_episodes": 4104,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5664048,
+          "detectors": {
+            "flat": {
+              "first_hit_delay_us": {
+                "id_635": 3708006000
+              },
+              "normal_scorable": 143006,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            },
+            "either": {
+              "first_hit_delay_us": {
+                "id_635": 3708006000
+              },
+              "normal_scorable": 143006,
+              "normal_positive": 4104,
+              "normal_episodes": 4104,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 146
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "eligible": [
+      "id_612",
+      "id_615",
+      "id_622",
+      "id_631",
+      "id_635",
+      "id_644"
+    ],
+    "groups_evaluated": 8,
+    "policies": {
+      "full": {
+        "bytes": null,
+        "detectors": {
+          "flat": {
+            "hits": [
+              "id_635"
+            ],
+            "normal_positive": 6,
+            "normal_scorable": 28963622,
+            "normal_episodes": 6
+          },
+          "either": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_635",
+              "id_644"
+            ],
+            "normal_positive": 75065,
+            "normal_scorable": 28963622,
+            "normal_episodes": 31335
+          }
+        }
+      },
+      "calibrated_paired": {
+        "bytes": 40833092,
+        "detectors": {
+          "flat": {
+            "hits": [
+              "id_635"
+            ],
+            "normal_positive": 4,
+            "normal_scorable": 1383784,
+            "normal_episodes": 2
+          },
+          "either": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_635",
+              "id_644"
+            ],
+            "normal_positive": 33009,
+            "normal_scorable": 1383784,
+            "normal_episodes": 26682
+          }
+        }
+      },
+      "calibrated_singleton": {
+        "bytes": 42299256,
+        "detectors": {
+          "flat": {
+            "hits": [
+              "id_635"
+            ],
+            "normal_positive": 5,
+            "normal_scorable": 1442896,
+            "normal_episodes": 5
+          },
+          "either": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_635",
+              "id_644"
+            ],
+            "normal_positive": 32410,
+            "normal_scorable": 1442896,
+            "normal_episodes": 26166
+          }
+        }
+      }
+    }
+  }
+}

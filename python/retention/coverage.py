@@ -20,14 +20,14 @@ class CoverageRecorder(Recorder):
         self.mean = np.asarray(mean, dtype=float)
         self.sigma = np.asarray(sigma, dtype=float)
         if (
-            self.mean.shape != (6,)
-            or self.sigma.shape != (6,)
+            self.mean.shape != (config.channels,)
+            or self.sigma.shape != (config.channels,)
             or not np.isfinite(self.mean).all()
             or not np.isfinite(self.sigma).all()
             or np.any(self.sigma <= 0)
         ):
             raise ValueError(
-                "Coverage normalization requires six finite means and positive scales"
+                "Coverage normalization requires finite means and positive scales per channel"
             )
         super().__init__("adaptive", config)
 

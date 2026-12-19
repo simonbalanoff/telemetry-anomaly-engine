@@ -4,7 +4,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from retention.codec import HEADER, SUMMARY_BYTES, RawRecord
+from retention.codec import RawRecord, summary_capacity
 from retention.native_model import RECEIVERS, annotation_mask, observation_interval
 from retention.stream import read_packets
 
@@ -59,7 +59,7 @@ def build_event_cases(timestamps, events, start_us, end_us, context_us):
 
 
 def summary_end(packet, record):
-    capacity = (packet.budget_bytes - HEADER.size) // SUMMARY_BYTES
+    capacity = summary_capacity(packet.budget_bytes, packet.channels)
     slot = (record.start_us - packet.start_us) * capacity // packet.duration_us
     return (
         packet.start_us + ((slot + 1) * packet.duration_us + capacity - 1) // capacity

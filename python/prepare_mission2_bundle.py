@@ -35,7 +35,7 @@ def timestamp_us(text):
     return int(value.value // 1000)
 
 
-def selected_annotations(source):
+def selected_annotations(source, channels=CHANNELS):
     categories = {}
     with (source / "anomaly_types.csv").open(newline="") as stream:
         reader = csv.DictReader(stream)
@@ -54,7 +54,7 @@ def selected_annotations(source):
         ):
             raise ValueError("Unexpected source annotation schema")
         for source_row in reader:
-            if source_row["Channel"] not in CHANNELS:
+            if source_row["Channel"] not in channels:
                 continue
             category = categories.get(source_row["ID"])
             if category not in CATEGORIES:
@@ -62,7 +62,7 @@ def selected_annotations(source):
             row = dict(
                 event_id=source_row["ID"],
                 source_channel=source_row["Channel"],
-                channel=41 + CHANNELS.index(source_row["Channel"]),
+                channel=41 + channels.index(source_row["Channel"]),
                 category=category,
                 start_us=timestamp_us(source_row["StartTime"]),
                 end_us=timestamp_us(source_row["EndTime"]),

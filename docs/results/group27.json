@@ -1,0 +1,271 @@
+{
+  "group": 27,
+  "channels": [
+    "channel_96",
+    "channel_97",
+    "channel_98"
+  ],
+  "source_sha256": {
+    "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+    "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+    "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+    "channel_96.zip": "81cd7c2ef5da06d9898045abf82829b23bb4e57f059c9198427387fef47c4921",
+    "channel_97.zip": "2703c8ed55656e454f43efbaf4d6aea379b8112a6de74ceab00767ba58e8daea",
+    "channel_98.zip": "57f37bb196179e9643e69954c654c7d86236ed5c1d79c70e7bcf5672ffefb6e0"
+  },
+  "python": "3.12.2",
+  "numpy": "2.5.4",
+  "pandas": "2.2.3",
+  "training_end_us": 1001894400000000,
+  "evaluation_end_us": 1057017600000000,
+  "config": {
+    "epoch_us": 3600000000,
+    "budget_bytes": 1024,
+    "threshold": 6.0,
+    "pre_trigger_samples": 8,
+    "post_trigger_samples": 4,
+    "background_fraction": 0.2,
+    "channels": 3
+  },
+  "calibrated_threshold": 0.00010983877334971898,
+  "maximum_difference_score": 3.685379920749836,
+  "calibrated_triggers": 7747,
+  "model": {
+    "mean": [
+      0.43688433396835596,
+      0.531141670964891,
+      0.5309795287741992
+    ],
+    "sigma": [
+      0.270812474905384,
+      0.27783975725797816,
+      0.2881822988362116
+    ],
+    "basis": [
+      [
+        -0.6274104541830023,
+        -0.449281789157531
+      ],
+      [
+        -0.6967592401461993,
+        -0.04077135937679425
+      ],
+      [
+        -0.34768187075654233,
+        0.892459282088531
+      ]
+    ],
+    "thresholds": {
+      "level": 1.9322951452472688,
+      "pca": 2.143805031898599
+    },
+    "training_count": 3711752,
+    "training_end_us": 1001894400000000,
+    "quantile": 0.999,
+    "pca_components": 2
+  },
+  "forecast": {
+    "mean": [
+      0.43688433396835596,
+      0.531141670964891,
+      0.5309795287741992
+    ],
+    "sigma": [
+      0.270812474905384,
+      0.27783975725797816,
+      0.2881822988362116
+    ],
+    "coefficients": [
+      [
+        0.9989142895062649,
+        0.0003000714463536214,
+        -2.00599999731729e-05
+      ],
+      [
+        0.0002961660103467197,
+        0.998891372836207,
+        0.0001453527323571064
+      ],
+      [
+        -1.632140494517259e-05,
+        0.0001483584544282763,
+        0.9989736350120989
+      ],
+      [
+        2.2821636155188913e-07,
+        -3.474003357242497e-07,
+        -1.869622190080321e-07
+      ]
+    ],
+    "residual_sigma": [
+      0.003785023712189928,
+      0.00409882520172601,
+      0.0040487837475893206
+    ],
+    "threshold": 0.6102642686415802,
+    "training_pairs": 3711751,
+    "training_end_us": 1001894400000000,
+    "reset_gap_us": 150000000,
+    "ridge": 0.001,
+    "quantile": 0.999
+  },
+  "normal_samples": 3674380,
+  "eligible": {
+    "id_612": 404,
+    "id_615": 303,
+    "id_622": 403
+  },
+  "excluded": [],
+  "results": {
+    "full": {
+      "samples": 3675510,
+      "scorable_pairs": 3675508,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 11164
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 2,
+          "id_615": 3,
+          "id_622": 2
+        },
+        "hits": [
+          "id_612",
+          "id_615",
+          "id_622"
+        ],
+        "normal_positive_samples": 39552
+      }
+    },
+    "uniform": {
+      "samples": 627767,
+      "scorable_pairs": 0,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 1907
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 0
+      },
+      "bytes": 15587016,
+      "sha256": "dd95e64de054359e5b221c17b2cecc7bb565be0f6d9b911b630daa2712579815"
+    },
+    "threshold": {
+      "samples": 0,
+      "scorable_pairs": 0,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 0
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 0
+      },
+      "bytes": 520608,
+      "sha256": "ce3f1728dbb44323c0df5f0b0ed94fa409c18e3ee6cddd4584cb0565b0e87343"
+    },
+    "adaptive": {
+      "samples": 137804,
+      "scorable_pairs": 0,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 419
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 0
+      },
+      "bytes": 3827904,
+      "sha256": "5b35e5a042d5f3625c304112525c7ce8d33f1cc4ee261a88d8215202c3fa7b39"
+    },
+    "paired": {
+      "samples": 122494,
+      "scorable_pairs": 61247,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 372
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 630
+      },
+      "bytes": 3460464,
+      "sha256": "5f318c1b1826b869f35333047c8c3f87d9760644ea63b19177d7d040922dc4de"
+    },
+    "calibrated_paired": {
+      "samples": 214021,
+      "scorable_pairs": 147375,
+      "pca": {
+        "event_positive_samples": {
+          "id_612": 0,
+          "id_615": 0,
+          "id_622": 0
+        },
+        "hits": [],
+        "normal_positive_samples": 1366
+      },
+      "ar1": {
+        "event_positive_samples": {
+          "id_612": 2,
+          "id_615": 3,
+          "id_622": 2
+        },
+        "hits": [
+          "id_612",
+          "id_615",
+          "id_622"
+        ],
+        "normal_positive_samples": 8876
+      },
+      "bytes": 5657112,
+      "sha256": "cba73c1529a0a75f4d3455d80bf411ae766cae3300caceb4eac31f0a1dc679a5"
+    }
+  }
+}

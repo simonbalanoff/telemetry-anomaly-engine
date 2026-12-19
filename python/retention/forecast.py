@@ -34,7 +34,7 @@ class ForecastReceiver:
             current = (
                 np.asarray(values[first:stop], dtype=float) - self.mean
             ) / self.sigma
-            prediction = previous @ self.coefficients[:6] + self.coefficients[6]
+            prediction = previous @ self.coefficients[:-1] + self.coefficients[-1]
             score = np.max(np.abs(current - prediction) / self.residual_sigma, axis=1)
             score[np.diff(timestamps[first - 1 : stop]) > self.reset_gap_us] = np.nan
             result[first:stop] = score
@@ -64,9 +64,10 @@ def fit_forecast(
     clean = ~annotation_mask(timestamps[:stop], training_events)
     eligible = clean[1:] & clean[:-1] & (np.diff(timestamps[:stop]) <= reset_gap_us)
     count = int(eligible.sum())
-    if count < 8:
+    width = values.shape[1]
+    if count < width + 2:
         raise ValueError("Insufficient eligible consecutive training pairs")
-    gram, cross = np.zeros((7, 7)), np.zeros((7, 6))
+    gram, cross = np.zeros((width + 1, width + 1)), np.zeros((width + 1, width))
     for first in range(1, stop, CHUNK):
         end = min(first + CHUNK, stop)
         selection = eligible[first - 1 : end - 1]
@@ -80,9 +81,9 @@ def fit_forecast(
         design = np.column_stack((previous, np.ones(len(previous))))
         gram += design.T @ design
         cross += design.T @ current
-    penalty = np.diag([ridge * count] * 6 + [0])
+    penalty = np.diag([ridge * count] * width + [0])
     coefficients = np.linalg.solve(gram + penalty, cross)
-    scatter = np.zeros(6)
+    scatter = np.zeros(width)
     for first in range(1, stop, CHUNK):
         end = min(first + CHUNK, stop)
         selection = eligible[first - 1 : end - 1]
@@ -93,7 +94,7 @@ def fit_forecast(
         current = (
             np.asarray(values[first:end][selection], dtype=float) - normalizer.mean
         ) / normalizer.sigma
-        residual = current - previous @ coefficients[:6] - coefficients[6]
+        residual = current - previous @ coefficients[:-1] - coefficients[-1]
         scatter += np.sum(residual**2, axis=0)
     residual_sigma = np.maximum(1e-12, np.sqrt(scatter / count))
     provisional = ForecastReceiver(

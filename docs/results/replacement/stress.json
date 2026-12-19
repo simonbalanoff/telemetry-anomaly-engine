@@ -1,0 +1,4333 @@
+{
+  "CADC0872-None": {
+    "bytes": 16224,
+    "eligible": 78,
+    "tests": {
+      "ar1-0-0": {
+        "full": 52,
+        "paired": 28,
+        "hybrid": 52,
+        "linear_error": 52
+      },
+      "ar1-5-0": {
+        "full": 52,
+        "paired": 28,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-1": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 49,
+        "linear_error": 49
+      },
+      "ar1-5-2": {
+        "full": 52,
+        "paired": 28,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-3": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 50,
+        "linear_error": 50
+      },
+      "ar1-5-4": {
+        "full": 52,
+        "paired": 26,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-5": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-6": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 50,
+        "linear_error": 50
+      },
+      "ar1-5-7": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-8": {
+        "full": 52,
+        "paired": 27,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-5-9": {
+        "full": 52,
+        "paired": 28,
+        "hybrid": 51,
+        "linear_error": 51
+      },
+      "ar1-20-0": {
+        "full": 52,
+        "paired": 21,
+        "hybrid": 39,
+        "linear_error": 39
+      },
+      "ar1-20-1": {
+        "full": 52,
+        "paired": 21,
+        "hybrid": 40,
+        "linear_error": 40
+      },
+      "ar1-20-2": {
+        "full": 52,
+        "paired": 22,
+        "hybrid": 41,
+        "linear_error": 41
+      },
+      "ar1-20-3": {
+        "full": 52,
+        "paired": 21,
+        "hybrid": 38,
+        "linear_error": 38
+      },
+      "ar1-20-4": {
+        "full": 52,
+        "paired": 22,
+        "hybrid": 39,
+        "linear_error": 39
+      },
+      "ar1-20-5": {
+        "full": 52,
+        "paired": 21,
+        "hybrid": 43,
+        "linear_error": 43
+      },
+      "ar1-20-6": {
+        "full": 52,
+        "paired": 19,
+        "hybrid": 37,
+        "linear_error": 37
+      },
+      "ar1-20-7": {
+        "full": 52,
+        "paired": 22,
+        "hybrid": 42,
+        "linear_error": 42
+      },
+      "ar1-20-8": {
+        "full": 52,
+        "paired": 24,
+        "hybrid": 44,
+        "linear_error": 45
+      },
+      "ar1-20-9": {
+        "full": 52,
+        "paired": 26,
+        "hybrid": 47,
+        "linear_error": 47
+      },
+      "level-0-0": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-0": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-1": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 14,
+        "linear_error": 14
+      },
+      "level-5-2": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-3": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 14,
+        "linear_error": 14
+      },
+      "level-5-4": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-5": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 14,
+        "linear_error": 14
+      },
+      "level-5-6": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-7": {
+        "full": 15,
+        "paired": 6,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "level-5-8": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-5-9": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "level-20-0": {
+        "full": 15,
+        "paired": 5,
+        "hybrid": 12,
+        "linear_error": 12
+      },
+      "level-20-1": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 10,
+        "linear_error": 10
+      },
+      "level-20-2": {
+        "full": 15,
+        "paired": 6,
+        "hybrid": 11,
+        "linear_error": 11
+      },
+      "level-20-3": {
+        "full": 15,
+        "paired": 5,
+        "hybrid": 9,
+        "linear_error": 9
+      },
+      "level-20-4": {
+        "full": 15,
+        "paired": 8,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "level-20-5": {
+        "full": 15,
+        "paired": 5,
+        "hybrid": 12,
+        "linear_error": 12
+      },
+      "level-20-6": {
+        "full": 15,
+        "paired": 6,
+        "hybrid": 12,
+        "linear_error": 12
+      },
+      "level-20-7": {
+        "full": 15,
+        "paired": 5,
+        "hybrid": 10,
+        "linear_error": 10
+      },
+      "level-20-8": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 14,
+        "linear_error": 14
+      },
+      "level-20-9": {
+        "full": 15,
+        "paired": 7,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "shift-0-0": {
+        "full": 18,
+        "paired": 8,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "shift-5-0": {
+        "full": 18,
+        "paired": 8,
+        "hybrid": 12,
+        "linear_error": 1
+      },
+      "shift-5-1": {
+        "full": 18,
+        "paired": 7,
+        "hybrid": 11,
+        "linear_error": 1
+      },
+      "shift-5-2": {
+        "full": 18,
+        "paired": 5,
+        "hybrid": 12,
+        "linear_error": 1
+      },
+      "shift-5-3": {
+        "full": 18,
+        "paired": 8,
+        "hybrid": 15,
+        "linear_error": 1
+      },
+      "shift-5-4": {
+        "full": 18,
+        "paired": 7,
+        "hybrid": 15,
+        "linear_error": 1
+      },
+      "shift-5-5": {
+        "full": 18,
+        "paired": 6,
+        "hybrid": 10,
+        "linear_error": 0
+      },
+      "shift-5-6": {
+        "full": 18,
+        "paired": 6,
+        "hybrid": 12,
+        "linear_error": 1
+      },
+      "shift-5-7": {
+        "full": 18,
+        "paired": 7,
+        "hybrid": 14,
+        "linear_error": 0
+      },
+      "shift-5-8": {
+        "full": 18,
+        "paired": 6,
+        "hybrid": 12,
+        "linear_error": 1
+      },
+      "shift-5-9": {
+        "full": 18,
+        "paired": 3,
+        "hybrid": 8,
+        "linear_error": 1
+      },
+      "shift-20-0": {
+        "full": 18,
+        "paired": 6,
+        "hybrid": 7,
+        "linear_error": 1
+      },
+      "shift-20-1": {
+        "full": 18,
+        "paired": 2,
+        "hybrid": 3,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 18,
+        "paired": 2,
+        "hybrid": 8,
+        "linear_error": 1
+      },
+      "shift-20-3": {
+        "full": 18,
+        "paired": 5,
+        "hybrid": 6,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 18,
+        "paired": 6,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 18,
+        "paired": 1,
+        "hybrid": 4,
+        "linear_error": 0
+      },
+      "shift-20-6": {
+        "full": 18,
+        "paired": 3,
+        "hybrid": 6,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 18,
+        "paired": 3,
+        "hybrid": 4,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 18,
+        "paired": 4,
+        "hybrid": 5,
+        "linear_error": 1
+      },
+      "shift-20-9": {
+        "full": 18,
+        "paired": 1,
+        "hybrid": 5,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 20,
+        "paired": 10,
+        "hybrid": 20,
+        "linear_error": 1
+      },
+      "persistent-5-0": {
+        "full": 20,
+        "paired": 9,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-1": {
+        "full": 20,
+        "paired": 10,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-5-2": {
+        "full": 20,
+        "paired": 6,
+        "hybrid": 15,
+        "linear_error": 1
+      },
+      "persistent-5-3": {
+        "full": 20,
+        "paired": 8,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-4": {
+        "full": 20,
+        "paired": 10,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-5-5": {
+        "full": 20,
+        "paired": 8,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-6": {
+        "full": 20,
+        "paired": 9,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-7": {
+        "full": 20,
+        "paired": 8,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "persistent-5-8": {
+        "full": 20,
+        "paired": 9,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-9": {
+        "full": 20,
+        "paired": 5,
+        "hybrid": 13,
+        "linear_error": 1
+      },
+      "persistent-20-0": {
+        "full": 20,
+        "paired": 5,
+        "hybrid": 9,
+        "linear_error": 1
+      },
+      "persistent-20-1": {
+        "full": 20,
+        "paired": 6,
+        "hybrid": 11,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 20,
+        "paired": 3,
+        "hybrid": 10,
+        "linear_error": 1
+      },
+      "persistent-20-3": {
+        "full": 20,
+        "paired": 4,
+        "hybrid": 10,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 20,
+        "paired": 6,
+        "hybrid": 10,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 20,
+        "paired": 4,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "persistent-20-6": {
+        "full": 20,
+        "paired": 6,
+        "hybrid": 12,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 20,
+        "paired": 5,
+        "hybrid": 9,
+        "linear_error": 1
+      },
+      "persistent-20-8": {
+        "full": 20,
+        "paired": 5,
+        "hybrid": 10,
+        "linear_error": 1
+      },
+      "persistent-20-9": {
+        "full": 20,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 0
+      }
+    },
+    "missed": [
+      3,
+      8,
+      9,
+      13,
+      24,
+      29,
+      62,
+      99,
+      104,
+      106,
+      119,
+      121,
+      125,
+      127,
+      139,
+      141,
+      143,
+      146,
+      184,
+      188,
+      194,
+      195,
+      197,
+      198
+    ],
+    "blocked": [
+      3,
+      8,
+      9,
+      13,
+      24,
+      29,
+      62,
+      99,
+      104,
+      106,
+      119,
+      121,
+      125,
+      127,
+      139,
+      141,
+      143,
+      146,
+      184,
+      188,
+      194,
+      195,
+      197,
+      198
+    ],
+    "absent_endpoint": [
+      3,
+      8,
+      9,
+      13,
+      24,
+      29,
+      62,
+      99,
+      104,
+      106,
+      119,
+      121,
+      125,
+      127,
+      139,
+      141,
+      143,
+      146,
+      184,
+      188,
+      194,
+      195,
+      197,
+      198
+    ]
+  },
+  "CADC0873-None": {
+    "bytes": 16224,
+    "eligible": 82,
+    "tests": {
+      "ar1-0-0": {
+        "full": 68,
+        "paired": 32,
+        "hybrid": 66,
+        "linear_error": 68
+      },
+      "ar1-5-0": {
+        "full": 68,
+        "paired": 31,
+        "hybrid": 64,
+        "linear_error": 65
+      },
+      "ar1-5-1": {
+        "full": 68,
+        "paired": 27,
+        "hybrid": 62,
+        "linear_error": 63
+      },
+      "ar1-5-2": {
+        "full": 68,
+        "paired": 31,
+        "hybrid": 64,
+        "linear_error": 66
+      },
+      "ar1-5-3": {
+        "full": 68,
+        "paired": 32,
+        "hybrid": 66,
+        "linear_error": 68
+      },
+      "ar1-5-4": {
+        "full": 68,
+        "paired": 32,
+        "hybrid": 62,
+        "linear_error": 64
+      },
+      "ar1-5-5": {
+        "full": 68,
+        "paired": 30,
+        "hybrid": 64,
+        "linear_error": 66
+      },
+      "ar1-5-6": {
+        "full": 68,
+        "paired": 31,
+        "hybrid": 63,
+        "linear_error": 64
+      },
+      "ar1-5-7": {
+        "full": 68,
+        "paired": 32,
+        "hybrid": 65,
+        "linear_error": 67
+      },
+      "ar1-5-8": {
+        "full": 68,
+        "paired": 29,
+        "hybrid": 63,
+        "linear_error": 66
+      },
+      "ar1-5-9": {
+        "full": 68,
+        "paired": 31,
+        "hybrid": 64,
+        "linear_error": 66
+      },
+      "ar1-20-0": {
+        "full": 68,
+        "paired": 27,
+        "hybrid": 58,
+        "linear_error": 59
+      },
+      "ar1-20-1": {
+        "full": 68,
+        "paired": 22,
+        "hybrid": 54,
+        "linear_error": 55
+      },
+      "ar1-20-2": {
+        "full": 68,
+        "paired": 28,
+        "hybrid": 59,
+        "linear_error": 61
+      },
+      "ar1-20-3": {
+        "full": 68,
+        "paired": 28,
+        "hybrid": 58,
+        "linear_error": 60
+      },
+      "ar1-20-4": {
+        "full": 68,
+        "paired": 28,
+        "hybrid": 52,
+        "linear_error": 54
+      },
+      "ar1-20-5": {
+        "full": 68,
+        "paired": 24,
+        "hybrid": 53,
+        "linear_error": 55
+      },
+      "ar1-20-6": {
+        "full": 68,
+        "paired": 23,
+        "hybrid": 56,
+        "linear_error": 57
+      },
+      "ar1-20-7": {
+        "full": 68,
+        "paired": 27,
+        "hybrid": 58,
+        "linear_error": 59
+      },
+      "ar1-20-8": {
+        "full": 68,
+        "paired": 21,
+        "hybrid": 49,
+        "linear_error": 51
+      },
+      "ar1-20-9": {
+        "full": 68,
+        "paired": 24,
+        "hybrid": 55,
+        "linear_error": 58
+      },
+      "level-0-0": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "level-5-0": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 17,
+        "linear_error": 17
+      },
+      "level-5-1": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "level-5-2": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 18,
+        "linear_error": 18
+      },
+      "level-5-3": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 19,
+        "linear_error": 19
+      },
+      "level-5-4": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "level-5-5": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "level-5-6": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 19,
+        "linear_error": 19
+      },
+      "level-5-7": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 17,
+        "linear_error": 17
+      },
+      "level-5-8": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 18,
+        "linear_error": 18
+      },
+      "level-5-9": {
+        "full": 22,
+        "paired": 1,
+        "hybrid": 19,
+        "linear_error": 19
+      },
+      "level-20-0": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 17,
+        "linear_error": 17
+      },
+      "level-20-1": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 19,
+        "linear_error": 19
+      },
+      "level-20-2": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 17,
+        "linear_error": 17
+      },
+      "level-20-3": {
+        "full": 22,
+        "paired": 1,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "level-20-4": {
+        "full": 22,
+        "paired": 1,
+        "hybrid": 16,
+        "linear_error": 16
+      },
+      "level-20-5": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 15,
+        "linear_error": 15
+      },
+      "level-20-6": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 17,
+        "linear_error": 17
+      },
+      "level-20-7": {
+        "full": 22,
+        "paired": 2,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "level-20-8": {
+        "full": 22,
+        "paired": 1,
+        "hybrid": 14,
+        "linear_error": 14
+      },
+      "level-20-9": {
+        "full": 22,
+        "paired": 1,
+        "hybrid": 16,
+        "linear_error": 16
+      },
+      "shift-0-0": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 23,
+        "linear_error": 1
+      },
+      "shift-5-0": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 20,
+        "linear_error": 1
+      },
+      "shift-5-1": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-5-2": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "shift-5-3": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "shift-5-4": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-5-5": {
+        "full": 26,
+        "paired": 5,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-5-6": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 21,
+        "linear_error": 1
+      },
+      "shift-5-7": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-5-8": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-5-9": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "shift-20-0": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 13,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 10,
+        "linear_error": 1
+      },
+      "shift-20-2": {
+        "full": 26,
+        "paired": 5,
+        "hybrid": 12,
+        "linear_error": 0
+      },
+      "shift-20-3": {
+        "full": 26,
+        "paired": 1,
+        "hybrid": 7,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 26,
+        "paired": 2,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 26,
+        "paired": 2,
+        "hybrid": 9,
+        "linear_error": 1
+      },
+      "shift-20-6": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 14,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 26,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 0
+      },
+      "shift-20-9": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 11,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 21,
+        "linear_error": 1
+      },
+      "persistent-5-0": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "persistent-5-1": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "persistent-5-2": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-3": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 18,
+        "linear_error": 0
+      },
+      "persistent-5-4": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-5": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 20,
+        "linear_error": 1
+      },
+      "persistent-5-6": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-5-7": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "persistent-5-8": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-9": {
+        "full": 21,
+        "paired": 3,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-20-0": {
+        "full": 21,
+        "paired": 4,
+        "hybrid": 12,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 21,
+        "paired": 1,
+        "hybrid": 11,
+        "linear_error": 1
+      },
+      "persistent-20-2": {
+        "full": 21,
+        "paired": 2,
+        "hybrid": 12,
+        "linear_error": 0
+      },
+      "persistent-20-3": {
+        "full": 21,
+        "paired": 1,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 21,
+        "paired": 2,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 21,
+        "paired": 0,
+        "hybrid": 9,
+        "linear_error": 1
+      },
+      "persistent-20-6": {
+        "full": 21,
+        "paired": 2,
+        "hybrid": 11,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 21,
+        "paired": 2,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "persistent-20-8": {
+        "full": 21,
+        "paired": 1,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "persistent-20-9": {
+        "full": 21,
+        "paired": 0,
+        "hybrid": 11,
+        "linear_error": 0
+      }
+    },
+    "missed": [
+      450,
+      451,
+      457,
+      466,
+      467,
+      468,
+      473,
+      502,
+      504,
+      526,
+      541,
+      543,
+      549,
+      562,
+      565,
+      569,
+      570,
+      571,
+      578,
+      579,
+      583,
+      585,
+      587,
+      590,
+      606,
+      607,
+      614,
+      617,
+      637,
+      638,
+      639,
+      641,
+      642,
+      648,
+      650,
+      657
+    ],
+    "blocked": [
+      450,
+      451,
+      457,
+      466,
+      467,
+      468,
+      473,
+      502,
+      504,
+      526,
+      541,
+      543,
+      549,
+      562,
+      565,
+      569,
+      570,
+      571,
+      578,
+      579,
+      583,
+      585,
+      587,
+      590,
+      606,
+      607,
+      614,
+      617,
+      637,
+      638,
+      639,
+      641,
+      642,
+      648,
+      650,
+      657
+    ],
+    "absent_endpoint": [
+      450,
+      451,
+      457,
+      466,
+      467,
+      468,
+      473,
+      502,
+      504,
+      526,
+      541,
+      543,
+      549,
+      562,
+      565,
+      569,
+      570,
+      571,
+      578,
+      579,
+      583,
+      585,
+      587,
+      590,
+      606,
+      607,
+      614,
+      617,
+      637,
+      638,
+      639,
+      641,
+      642,
+      648,
+      650,
+      657
+    ]
+  },
+  "CADC0874-None": {
+    "bytes": 16224,
+    "eligible": 63,
+    "tests": {
+      "ar1-0-0": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-0": {
+        "full": 62,
+        "paired": 23,
+        "hybrid": 57,
+        "linear_error": 59
+      },
+      "ar1-5-1": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-2": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-3": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-4": {
+        "full": 62,
+        "paired": 23,
+        "hybrid": 59,
+        "linear_error": 61
+      },
+      "ar1-5-5": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 58,
+        "linear_error": 61
+      },
+      "ar1-5-6": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-7": {
+        "full": 62,
+        "paired": 23,
+        "hybrid": 59,
+        "linear_error": 60
+      },
+      "ar1-5-8": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 60,
+        "linear_error": 61
+      },
+      "ar1-5-9": {
+        "full": 62,
+        "paired": 24,
+        "hybrid": 58,
+        "linear_error": 60
+      },
+      "ar1-20-0": {
+        "full": 62,
+        "paired": 21,
+        "hybrid": 53,
+        "linear_error": 56
+      },
+      "ar1-20-1": {
+        "full": 62,
+        "paired": 22,
+        "hybrid": 53,
+        "linear_error": 56
+      },
+      "ar1-20-2": {
+        "full": 62,
+        "paired": 22,
+        "hybrid": 53,
+        "linear_error": 55
+      },
+      "ar1-20-3": {
+        "full": 62,
+        "paired": 22,
+        "hybrid": 57,
+        "linear_error": 60
+      },
+      "ar1-20-4": {
+        "full": 62,
+        "paired": 19,
+        "hybrid": 47,
+        "linear_error": 52
+      },
+      "ar1-20-5": {
+        "full": 62,
+        "paired": 17,
+        "hybrid": 53,
+        "linear_error": 56
+      },
+      "ar1-20-6": {
+        "full": 62,
+        "paired": 22,
+        "hybrid": 54,
+        "linear_error": 58
+      },
+      "ar1-20-7": {
+        "full": 62,
+        "paired": 17,
+        "hybrid": 51,
+        "linear_error": 54
+      },
+      "ar1-20-8": {
+        "full": 62,
+        "paired": 23,
+        "hybrid": 57,
+        "linear_error": 60
+      },
+      "ar1-20-9": {
+        "full": 62,
+        "paired": 19,
+        "hybrid": 51,
+        "linear_error": 55
+      },
+      "level-0-0": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-0": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-1": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-2": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-3": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-4": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-5": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-6": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-5-7": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-5-8": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-5-9": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "level-20-0": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 5,
+        "linear_error": 5
+      },
+      "level-20-1": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-20-2": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 5,
+        "linear_error": 5
+      },
+      "level-20-3": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-20-4": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 5,
+        "linear_error": 5
+      },
+      "level-20-5": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-20-6": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-20-7": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 6,
+        "linear_error": 6
+      },
+      "level-20-8": {
+        "full": 7,
+        "paired": 1,
+        "hybrid": 5,
+        "linear_error": 5
+      },
+      "level-20-9": {
+        "full": 7,
+        "paired": 2,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "shift-0-0": {
+        "full": 45,
+        "paired": 14,
+        "hybrid": 31,
+        "linear_error": 1
+      },
+      "shift-5-0": {
+        "full": 45,
+        "paired": 12,
+        "hybrid": 28,
+        "linear_error": 0
+      },
+      "shift-5-1": {
+        "full": 45,
+        "paired": 14,
+        "hybrid": 26,
+        "linear_error": 1
+      },
+      "shift-5-2": {
+        "full": 45,
+        "paired": 12,
+        "hybrid": 29,
+        "linear_error": 1
+      },
+      "shift-5-3": {
+        "full": 45,
+        "paired": 11,
+        "hybrid": 29,
+        "linear_error": 1
+      },
+      "shift-5-4": {
+        "full": 45,
+        "paired": 12,
+        "hybrid": 29,
+        "linear_error": 1
+      },
+      "shift-5-5": {
+        "full": 45,
+        "paired": 13,
+        "hybrid": 30,
+        "linear_error": 1
+      },
+      "shift-5-6": {
+        "full": 45,
+        "paired": 12,
+        "hybrid": 28,
+        "linear_error": 1
+      },
+      "shift-5-7": {
+        "full": 45,
+        "paired": 13,
+        "hybrid": 29,
+        "linear_error": 1
+      },
+      "shift-5-8": {
+        "full": 45,
+        "paired": 14,
+        "hybrid": 26,
+        "linear_error": 1
+      },
+      "shift-5-9": {
+        "full": 45,
+        "paired": 14,
+        "hybrid": 29,
+        "linear_error": 1
+      },
+      "shift-20-0": {
+        "full": 45,
+        "paired": 7,
+        "hybrid": 13,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 45,
+        "paired": 8,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 45,
+        "paired": 8,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "shift-20-3": {
+        "full": 45,
+        "paired": 6,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 45,
+        "paired": 7,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "shift-20-5": {
+        "full": 45,
+        "paired": 9,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "shift-20-6": {
+        "full": 45,
+        "paired": 6,
+        "hybrid": 14,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 45,
+        "paired": 5,
+        "hybrid": 14,
+        "linear_error": 1
+      },
+      "shift-20-8": {
+        "full": 45,
+        "paired": 6,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "shift-20-9": {
+        "full": 45,
+        "paired": 8,
+        "hybrid": 20,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-5-0": {
+        "full": 26,
+        "paired": 5,
+        "hybrid": 14,
+        "linear_error": 0
+      },
+      "persistent-5-1": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "persistent-5-2": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "persistent-5-3": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-4": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 19,
+        "linear_error": 1
+      },
+      "persistent-5-5": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-6": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 17,
+        "linear_error": 1
+      },
+      "persistent-5-7": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "persistent-5-8": {
+        "full": 26,
+        "paired": 7,
+        "hybrid": 16,
+        "linear_error": 1
+      },
+      "persistent-5-9": {
+        "full": 26,
+        "paired": 6,
+        "hybrid": 18,
+        "linear_error": 1
+      },
+      "persistent-20-0": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 5,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 13,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 10,
+        "linear_error": 1
+      },
+      "persistent-20-3": {
+        "full": 26,
+        "paired": 3,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 8,
+        "linear_error": 1
+      },
+      "persistent-20-5": {
+        "full": 26,
+        "paired": 5,
+        "hybrid": 14,
+        "linear_error": 1
+      },
+      "persistent-20-6": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 7,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 26,
+        "paired": 2,
+        "hybrid": 8,
+        "linear_error": 1
+      },
+      "persistent-20-8": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 10,
+        "linear_error": 1
+      },
+      "persistent-20-9": {
+        "full": 26,
+        "paired": 4,
+        "hybrid": 10,
+        "linear_error": 0
+      }
+    },
+    "missed": [
+      239,
+      243,
+      244,
+      248,
+      249,
+      250,
+      252,
+      256,
+      263,
+      264,
+      265,
+      272,
+      273,
+      279,
+      280,
+      282,
+      283,
+      288,
+      289,
+      290,
+      291,
+      294,
+      295,
+      296,
+      297,
+      298,
+      301,
+      305,
+      307,
+      309,
+      312,
+      316,
+      318,
+      320,
+      321,
+      322,
+      325,
+      326
+    ],
+    "blocked": [
+      239,
+      243,
+      244,
+      248,
+      249,
+      250,
+      252,
+      256,
+      263,
+      264,
+      265,
+      272,
+      273,
+      279,
+      280,
+      282,
+      283,
+      288,
+      289,
+      290,
+      291,
+      294,
+      295,
+      296,
+      297,
+      298,
+      301,
+      305,
+      307,
+      309,
+      312,
+      316,
+      318,
+      320,
+      321,
+      322,
+      325,
+      326
+    ],
+    "absent_endpoint": [
+      239,
+      243,
+      244,
+      248,
+      249,
+      250,
+      252,
+      256,
+      263,
+      264,
+      265,
+      272,
+      273,
+      279,
+      280,
+      282,
+      283,
+      288,
+      289,
+      290,
+      291,
+      294,
+      295,
+      296,
+      297,
+      298,
+      301,
+      305,
+      307,
+      309,
+      312,
+      316,
+      318,
+      320,
+      321,
+      322,
+      325,
+      326
+    ]
+  },
+  "CADC0884-None": {
+    "bytes": 17238,
+    "eligible": 0,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    },
+    "missed": [],
+    "blocked": [],
+    "absent_endpoint": []
+  },
+  "CADC0888-None": {
+    "bytes": 17238,
+    "eligible": 55,
+    "tests": {
+      "ar1-0-0": {
+        "full": 29,
+        "paired": 23,
+        "hybrid": 29,
+        "linear_error": 29
+      },
+      "ar1-5-0": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-1": {
+        "full": 29,
+        "paired": 20,
+        "hybrid": 26,
+        "linear_error": 26
+      },
+      "ar1-5-2": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-3": {
+        "full": 29,
+        "paired": 20,
+        "hybrid": 26,
+        "linear_error": 26
+      },
+      "ar1-5-4": {
+        "full": 29,
+        "paired": 22,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-5": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 26,
+        "linear_error": 26
+      },
+      "ar1-5-6": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-7": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-8": {
+        "full": 29,
+        "paired": 21,
+        "hybrid": 27,
+        "linear_error": 27
+      },
+      "ar1-5-9": {
+        "full": 29,
+        "paired": 22,
+        "hybrid": 28,
+        "linear_error": 28
+      },
+      "ar1-20-0": {
+        "full": 29,
+        "paired": 18,
+        "hybrid": 23,
+        "linear_error": 23
+      },
+      "ar1-20-1": {
+        "full": 29,
+        "paired": 17,
+        "hybrid": 22,
+        "linear_error": 22
+      },
+      "ar1-20-2": {
+        "full": 29,
+        "paired": 15,
+        "hybrid": 18,
+        "linear_error": 18
+      },
+      "ar1-20-3": {
+        "full": 29,
+        "paired": 18,
+        "hybrid": 23,
+        "linear_error": 23
+      },
+      "ar1-20-4": {
+        "full": 29,
+        "paired": 16,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "ar1-20-5": {
+        "full": 29,
+        "paired": 19,
+        "hybrid": 24,
+        "linear_error": 24
+      },
+      "ar1-20-6": {
+        "full": 29,
+        "paired": 17,
+        "hybrid": 21,
+        "linear_error": 21
+      },
+      "ar1-20-7": {
+        "full": 29,
+        "paired": 13,
+        "hybrid": 19,
+        "linear_error": 19
+      },
+      "ar1-20-8": {
+        "full": 29,
+        "paired": 16,
+        "hybrid": 20,
+        "linear_error": 20
+      },
+      "ar1-20-9": {
+        "full": 29,
+        "paired": 16,
+        "hybrid": 21,
+        "linear_error": 21
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-0": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-1": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-2": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-3": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-4": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-5": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-6": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-7": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-8": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-5-9": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-20-0": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-3": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "shift-20-6": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-9": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 21,
+        "paired": 17,
+        "hybrid": 19,
+        "linear_error": 0
+      },
+      "persistent-5-0": {
+        "full": 21,
+        "paired": 14,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-1": {
+        "full": 21,
+        "paired": 13,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-2": {
+        "full": 21,
+        "paired": 14,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-3": {
+        "full": 21,
+        "paired": 16,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "persistent-5-4": {
+        "full": 21,
+        "paired": 16,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "persistent-5-5": {
+        "full": 21,
+        "paired": 13,
+        "hybrid": 16,
+        "linear_error": 0
+      },
+      "persistent-5-6": {
+        "full": 21,
+        "paired": 12,
+        "hybrid": 15,
+        "linear_error": 0
+      },
+      "persistent-5-7": {
+        "full": 21,
+        "paired": 13,
+        "hybrid": 15,
+        "linear_error": 0
+      },
+      "persistent-5-8": {
+        "full": 21,
+        "paired": 13,
+        "hybrid": 15,
+        "linear_error": 0
+      },
+      "persistent-5-9": {
+        "full": 21,
+        "paired": 16,
+        "hybrid": 17,
+        "linear_error": 0
+      },
+      "persistent-20-0": {
+        "full": 21,
+        "paired": 6,
+        "hybrid": 9,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 21,
+        "paired": 7,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 21,
+        "paired": 5,
+        "hybrid": 7,
+        "linear_error": 0
+      },
+      "persistent-20-3": {
+        "full": 21,
+        "paired": 10,
+        "hybrid": 11,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 21,
+        "paired": 7,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 21,
+        "paired": 8,
+        "hybrid": 11,
+        "linear_error": 0
+      },
+      "persistent-20-6": {
+        "full": 21,
+        "paired": 7,
+        "hybrid": 8,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 21,
+        "paired": 5,
+        "hybrid": 6,
+        "linear_error": 0
+      },
+      "persistent-20-8": {
+        "full": 21,
+        "paired": 9,
+        "hybrid": 10,
+        "linear_error": 0
+      },
+      "persistent-20-9": {
+        "full": 21,
+        "paired": 7,
+        "hybrid": 10,
+        "linear_error": 0
+      }
+    },
+    "missed": [
+      1567,
+      1569,
+      1605,
+      1634,
+      1690,
+      1702
+    ],
+    "blocked": [
+      1567,
+      1569,
+      1605,
+      1702
+    ],
+    "absent_endpoint": [
+      1567,
+      1569,
+      1605,
+      1702
+    ]
+  },
+  "CADC0892-None": {
+    "bytes": 15210,
+    "eligible": 33,
+    "tests": {
+      "ar1-0-0": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-0": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-1": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-2": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-3": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-4": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-5": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-6": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-7": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-8": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-5-9": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-0": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-1": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-2": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-3": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-4": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-5": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "ar1-20-6": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-7": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-8": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-9": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    },
+    "missed": [],
+    "blocked": [],
+    "absent_endpoint": []
+  },
+  "CADC0894-None": {
+    "bytes": 10140,
+    "eligible": 17,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "ar1-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-5-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-1": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-2": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-3": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-4": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-5": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-6": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-7": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-8": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-20-9": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    },
+    "missed": [],
+    "blocked": [],
+    "absent_endpoint": []
+  },
+  "CADC0872-0": {
+    "bytes": 16224,
+    "eligible": 78,
+    "tests": {
+      "ar1-0-0": {
+        "full": 22,
+        "paired": 19,
+        "hybrid": 22,
+        "linear_error": 22
+      },
+      "level-0-0": {
+        "full": 9,
+        "paired": 8,
+        "hybrid": 9,
+        "linear_error": 9
+      },
+      "shift-0-0": {
+        "full": 2,
+        "paired": 2,
+        "hybrid": 2,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 9,
+        "paired": 8,
+        "hybrid": 9,
+        "linear_error": 1
+      }
+    }
+  },
+  "CADC0873-0": {
+    "bytes": 16224,
+    "eligible": 82,
+    "tests": {
+      "ar1-0-0": {
+        "full": 34,
+        "paired": 28,
+        "hybrid": 34,
+        "linear_error": 34
+      },
+      "level-0-0": {
+        "full": 16,
+        "paired": 10,
+        "hybrid": 13,
+        "linear_error": 13
+      },
+      "shift-0-0": {
+        "full": 3,
+        "paired": 2,
+        "hybrid": 3,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 20,
+        "paired": 14,
+        "hybrid": 20,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0874-0": {
+    "bytes": 16224,
+    "eligible": 63,
+    "tests": {
+      "ar1-0-0": {
+        "full": 51,
+        "paired": 28,
+        "hybrid": 50,
+        "linear_error": 51
+      },
+      "level-0-0": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 1,
+        "linear_error": 1
+      },
+      "shift-0-0": {
+        "full": 19,
+        "paired": 7,
+        "hybrid": 18,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 23,
+        "paired": 12,
+        "hybrid": 18,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0884-0": {
+    "bytes": 17238,
+    "eligible": 0,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0888-0": {
+    "bytes": 17238,
+    "eligible": 55,
+    "tests": {
+      "ar1-0-0": {
+        "full": 11,
+        "paired": 10,
+        "hybrid": 11,
+        "linear_error": 11
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 5,
+        "paired": 5,
+        "hybrid": 5,
+        "linear_error": 1
+      }
+    }
+  },
+  "CADC0892-0": {
+    "bytes": 15210,
+    "eligible": 33,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0894-0": {
+    "bytes": 10140,
+    "eligible": 17,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0872-1": {
+    "bytes": 16224,
+    "eligible": 78,
+    "tests": {
+      "ar1-0-0": {
+        "full": 25,
+        "paired": 21,
+        "hybrid": 25,
+        "linear_error": 25
+      },
+      "level-0-0": {
+        "full": 8,
+        "paired": 7,
+        "hybrid": 8,
+        "linear_error": 8
+      },
+      "shift-0-0": {
+        "full": 1,
+        "paired": 1,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 14,
+        "paired": 12,
+        "hybrid": 13,
+        "linear_error": 1
+      }
+    }
+  },
+  "CADC0873-1": {
+    "bytes": 16224,
+    "eligible": 82,
+    "tests": {
+      "ar1-0-0": {
+        "full": 36,
+        "paired": 29,
+        "hybrid": 36,
+        "linear_error": 36
+      },
+      "level-0-0": {
+        "full": 11,
+        "paired": 6,
+        "hybrid": 9,
+        "linear_error": 9
+      },
+      "shift-0-0": {
+        "full": 1,
+        "paired": 0,
+        "hybrid": 1,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 12,
+        "paired": 9,
+        "hybrid": 12,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0874-1": {
+    "bytes": 16224,
+    "eligible": 63,
+    "tests": {
+      "ar1-0-0": {
+        "full": 47,
+        "paired": 27,
+        "hybrid": 47,
+        "linear_error": 47
+      },
+      "level-0-0": {
+        "full": 7,
+        "paired": 4,
+        "hybrid": 7,
+        "linear_error": 7
+      },
+      "shift-0-0": {
+        "full": 25,
+        "paired": 11,
+        "hybrid": 23,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 25,
+        "paired": 15,
+        "hybrid": 21,
+        "linear_error": 1
+      }
+    }
+  },
+  "CADC0884-1": {
+    "bytes": 17238,
+    "eligible": 0,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0888-1": {
+    "bytes": 17238,
+    "eligible": 55,
+    "tests": {
+      "ar1-0-0": {
+        "full": 4,
+        "paired": 4,
+        "hybrid": 4,
+        "linear_error": 4
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 2,
+        "paired": 2,
+        "hybrid": 2,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0892-1": {
+    "bytes": 15210,
+    "eligible": 33,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  },
+  "CADC0894-1": {
+    "bytes": 10140,
+    "eligible": 17,
+    "tests": {
+      "ar1-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "level-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "shift-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      },
+      "persistent-0-0": {
+        "full": 0,
+        "paired": 0,
+        "hybrid": 0,
+        "linear_error": 0
+      }
+    }
+  }
+}

@@ -1,23 +1,20 @@
 \begin{abstract}
-A telemetry recorder can preserve samples that support one anomaly detector while
-losing the context or consecutive inputs required by another. We study causal
-retention under an explicit serialized-byte cap, using original timestamps,
-training-calibrated receivers, and source-fixed event denominators. In a Mission1
-development replay of 3,248,700 observations and 11 eligible events, adaptive
-capture retains three-component PCA evidence for 11/11 events using 6.30 MiB,
-compared with 5/11 using 25.04 MiB for uniform sampling at the same 1,024-byte
-hourly cap. Removing pre-trigger capture preserves the event count but reduces
-pre-event context from 64.3\% to 1.8\%. With the trigger deliberately disabled,
-singleton background sampling retains PCA evidence for 4/11 events but AR(1)
-evidence for 0/11; an exploratory adjacent-pair control recovers 2/11 temporal
-events. A protocol-fixed Mission2 follow-up completes 148 capture arms and 36
-temporal assessments on 3,675,510 observations. Its metadata-selected channels
-contain only rare nominal annotations, so the primary anomaly-retention comparison
-has an empty denominator and is uninformative. Pair capture supplies 45,935 usable
-consecutive inputs versus zero for singleton background, but this does not establish
-fault-recovery benefit. The combined results distinguish event evidence, context,
-temporal input availability, and delivery, while exposing the need to qualify
-annotation support before interpreting a transfer experiment. They support an
-auditable evaluation framework and specific retention tradeoffs, not a novel
-optimal recorder, demonstrated anomaly generalization, or operational diagnosis.
+When bandwidth limits which measurements reach the ground, the recorder and
+the eventual fault detector may use different criteria. We measure how often
+retained observations preserve evidence available to a frozen downstream
+receiver. Mission1 development experiments showed that retaining an event
+can still lose its context. A fixed Mission2 follow-up had no eligible
+anomalies. We therefore qualified a separate OPS-SAT archive and froze a
+comparison of eight policies at equal encoded cost. A first-order forecasting
+receiver flagged 212 of 328 anomalous segments before retention. At 1,024
+bytes per active channel-hour, adaptive capture with paired background
+sampling preserved evidence for 108 of those 212 segments (50.9\%), versus
+13 (6.1\%) for capped swinging-door compression. The difference of 44.8
+percentage points held across ten reservoir seeds. A secondary control
+ranking local linear interpolation errors preserved 211/212 (99.5\%) at the
+same cost. Adaptive singleton and paired backgrounds preserved identical
+segments. Thus adaptive capture outperformed the prespecified comparator
+on this archive, while a simpler replacement policy preserved more evidence.
+These two days of curated fragments measure receiver-specific retention and
+cannot establish physical fault recovery or mission-wide alarm rates.
 \end{abstract}

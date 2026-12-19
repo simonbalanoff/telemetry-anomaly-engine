@@ -63,13 +63,18 @@ def fit_native_model(
     training_end_us,
     score_path,
     quantile=0.999,
-    components=3,
+    components=None,
 ):
     """Fit moments and score quantiles on eligible native training samples only."""
     stop = int(np.searchsorted(timestamps, training_end_us))
     eligible = ~annotation_mask(timestamps[:stop], events)
     count = 0
-    mean, scatter = np.zeros(6), np.zeros((6, 6))
+    width = values.shape[1]
+    if components is None:
+        components = min(3, width - 1)
+    if not 1 <= components < width:
+        raise ValueError("PCA needs a positive rank below the channel count")
+    mean, scatter = np.zeros(width), np.zeros((width, width))
     for first in range(0, stop, CHUNK):
         batch = np.asarray(
             values[first : min(first + CHUNK, stop)][eligible[first : first + CHUNK]],

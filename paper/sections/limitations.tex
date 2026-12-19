@@ -1,53 +1,40 @@
-\section{Discussion, Limitations, and Next Evidence}
+\section{Discussion and limitations}
 \label{sec:limitations}
-\paragraph{What is supported.}
-Mission1 shows that an unchanged event count can conceal lost pre-event context,
-and that pointwise evidence can survive while temporal input requirements fail.
-The paired control changes the available transition structure under the same cap;
-the Mission2 follow-up reproduces that structural distinction. These observations
-support evaluating the retained inputs required by a receiver, not ranking a
-recorder solely by the anomaly score that selected its samples.
+\paragraph{What an event hit means.}
+The result answers a conditional question. If a forecasting model produces
+a positive score in an anomalous segment, how often can it still do so from
+the retained originals? A single endpoint suffices. The score may reflect
+a benign change, and the metric does not require preservation of severity,
+duration or root cause. Mission1 demonstrated the distinction directly:
+removing pre-trigger context preserved event counts while reducing pre-event
+coverage from 64.3\% to 1.8\%. On OPS-SAT, the 108 paired hits amount to
+32.9\% of all 328 anomalous segments. The larger conditional percentage
+uses only those the full receiver could flag.
 
-\paragraph{What is not established.}
-The Mission1 event findings remain development results on 11 anomalies. The pair
-control was designed after inspecting them. Mission2 has no eligible anomaly
-labels in the fixed source subset and therefore cannot confirm or refute an event-
-recovery improvement. Its millions of observations and completed arm count do not
-repair that empty denominator. Correlated frames, repeated seeds, caps, and PCA
-ranks are not independent faults. We report descriptive paired counts and observed
-seed ranges without treating them as generalization confidence intervals.
+\paragraph{Dependence and transfer.}
+The Mission1 data informed the method. The initial Mission2 protocol had an
+empty denominator. Later Mission2 groups informed comparator selection.
+The separate OPS-SAT test uses a custom chronological split, short curated
+fragments, overlapping annotations and only two evaluation dates. The 36
+time clusters may share causes. Two channels had no recoverable anomalous
+segments and another had only one. The observed seed stability measures
+sensitivity to completion sampling only. Neither segment counts nor repeated
+seeds represent independent spacecraft failures.
 
-\paragraph{Data qualification and scope.}
-The six-channel synchronized interface constrained source selection, and metadata
-alone failed to establish label support. A future protocol should qualify anomaly
-coverage independently of algorithm scores or cover the complete intended target
-set with an explicit asynchronous/variable-width representation. The present
-attempt remains reported rather than being replaced after outcomes were known.
-Both sources belong to the same curated ESA collection, with anonymized identities,
-units, and timelines. Released ground telemetry is not evidence that every original
-onboard observation was available, and archive replay does not validate a physical
-acquisition or downlink system. No result establishes root-cause diagnosis or
-operator usefulness.
+\paragraph{Detector and control choices.}
+AR(1) needs a consecutive predecessor. Isolated high-error points may
+therefore have little value without neighboring samples. The local error
+control and forecasting receiver both respond to departures from local
+linear behavior. Their agreement may weaken for other detectors. A tolerance
+of 1\% of training scale and chronological truncation define the tested
+swinging-door implementation. A different tolerance or eviction rule could
+change its performance. The comparison cannot establish an optimal codec.
 
-\paragraph{Method limitations.}
-Calibration assumes that annotated training exclusions are available; operational
-training quality may differ. The pointwise receiver bank shares normalization,
-and AR(1) is a simple linear
-model selected for its consecutive-input requirement. The disabled trigger is a
-controlled stress case, not an estimated probability of onboard failure. Two-sample
-bursts are tailored to that requirement and do not protect arbitrary forecasting
-windows or unknown future models. Background phase is deterministic, context is
-counted in samples, and recorder state resets at epoch boundaries. Capacity is
-spent chronologically rather than through an optimized trigger-record eviction
-policy. Single removals do not establish interactions or an optimal allocation.
-
-\paragraph{Resources and comparison.}
-Shared recording caps permit unequal actual expenditure. The contact schedules
-are illustrative; partial wire progress is not a physical radio model, and one
-loss seed supports no uncertainty claim. Temporal availability is measured before
-delivery. Host throughput and traced allocations do not establish embedded RAM,
-latency, or flight suitability. Learned codecs, stronger temporal models, and
-established adaptive-retention methods remain direct competitors not implemented
-in this comparison. An annotation-supported frozen evaluation, engineering link
-requirements, and operator assessment are needed before broader performance or
-deployment claims.
+\paragraph{Deployment boundary.}
+Annotation-based training exclusions and stable calibration may be unavailable
+in flight. The input consists of released ground telemetry. Actual link
+framing, energy, hardware memory and human review costs were outside the
+OPS-SAT comparison. The earlier contact simulation uses illustrative
+schedules and a single loss seed. Host resource measurements do not establish
+embedded timing or memory feasibility. Nominal episodes in selected fragments
+cannot substitute for continuous operational monitoring.

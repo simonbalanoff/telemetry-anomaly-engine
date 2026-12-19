@@ -1,0 +1,3445 @@
+{
+  "training_end_us": 1001894400000000,
+  "evaluation_end_us": 1057017600000000,
+  "episode_gap_us": 300000000,
+  "summary": {
+    "eligible": [
+      "id_612",
+      "id_615",
+      "id_622",
+      "id_631",
+      "id_635",
+      "id_644"
+    ],
+    "groups_evaluated": 8,
+    "policies": {
+      "full": {
+        "bytes": null,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 34042,
+            "normal_scorable": 28963622,
+            "normal_episodes": 7521
+          },
+          "ar1": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 75059,
+            "normal_scorable": 28963606,
+            "normal_episodes": 31329
+          },
+          "persistent": {
+            "hits": [
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 175261,
+            "normal_scorable": 28963558,
+            "normal_episodes": 8210
+          }
+        }
+      },
+      "uniform": {
+        "bytes": 124144944,
+        "detectors": {
+          "pca": {
+            "hits": [],
+            "normal_positive": 5641,
+            "normal_scorable": 4763781,
+            "normal_episodes": 2779
+          },
+          "ar1": {
+            "hits": [],
+            "normal_positive": 0,
+            "normal_scorable": 0,
+            "normal_episodes": 0
+          },
+          "persistent": {
+            "hits": [],
+            "normal_positive": 0,
+            "normal_scorable": 0,
+            "normal_episodes": 0
+          }
+        }
+      },
+      "threshold": {
+        "bytes": 5364752,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 1231,
+            "normal_scorable": 17006,
+            "normal_episodes": 1118
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 3140,
+            "normal_scorable": 4806,
+            "normal_episodes": 804
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 256,
+            "normal_scorable": 256,
+            "normal_episodes": 172
+          }
+        }
+      },
+      "adaptive": {
+        "bytes": 33266624,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5488,
+            "normal_scorable": 1118886,
+            "normal_episodes": 3612
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5950,
+            "normal_scorable": 90944,
+            "normal_episodes": 2842
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 7251,
+            "normal_scorable": 69351,
+            "normal_episodes": 1483
+          }
+        }
+      },
+      "paired": {
+        "bytes": 31790708,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5405,
+            "normal_scorable": 1059286,
+            "normal_episodes": 3163
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 6817,
+            "normal_scorable": 571420,
+            "normal_episodes": 3746
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 7184,
+            "normal_scorable": 69333,
+            "normal_episodes": 1484
+          }
+        }
+      },
+      "calibrated_paired": {
+        "bytes": 40833092,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 6687,
+            "normal_scorable": 1383784,
+            "normal_episodes": 3026
+          },
+          "ar1": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 33005,
+            "normal_scorable": 875199,
+            "normal_episodes": 26680
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 11993,
+            "normal_scorable": 300208,
+            "normal_episodes": 2695
+          }
+        }
+      },
+      "calibrated_singleton": {
+        "bytes": 42299256,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 6778,
+            "normal_scorable": 1442896,
+            "normal_episodes": 3387
+          },
+          "ar1": {
+            "hits": [
+              "id_612",
+              "id_615",
+              "id_622",
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 32405,
+            "normal_scorable": 398981,
+            "normal_episodes": 26161
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 12037,
+            "normal_scorable": 299109,
+            "normal_episodes": 2695
+          }
+        }
+      }
+    }
+  },
+  "remaining_groups": {
+    "eligible": [
+      "id_631",
+      "id_635",
+      "id_644"
+    ],
+    "groups_evaluated": 7,
+    "policies": {
+      "full": {
+        "bytes": null,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 22878,
+            "normal_scorable": 25289242,
+            "normal_episodes": 7520
+          },
+          "ar1": {
+            "hits": [
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 35507,
+            "normal_scorable": 25289228,
+            "normal_episodes": 25441
+          },
+          "persistent": {
+            "hits": [
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 141254,
+            "normal_scorable": 25289186,
+            "normal_episodes": 8109
+          }
+        }
+      },
+      "uniform": {
+        "bytes": 108557928,
+        "detectors": {
+          "pca": {
+            "hits": [],
+            "normal_positive": 3734,
+            "normal_scorable": 4136206,
+            "normal_episodes": 2778
+          },
+          "ar1": {
+            "hits": [],
+            "normal_positive": 0,
+            "normal_scorable": 0,
+            "normal_episodes": 0
+          },
+          "persistent": {
+            "hits": [],
+            "normal_positive": 0,
+            "normal_scorable": 0,
+            "normal_episodes": 0
+          }
+        }
+      },
+      "threshold": {
+        "bytes": 4844144,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 1231,
+            "normal_scorable": 17006,
+            "normal_episodes": 1118
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 3140,
+            "normal_scorable": 4806,
+            "normal_episodes": 804
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 256,
+            "normal_scorable": 256,
+            "normal_episodes": 172
+          }
+        }
+      },
+      "adaptive": {
+        "bytes": 29438720,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5069,
+            "normal_scorable": 981125,
+            "normal_episodes": 3193
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5950,
+            "normal_scorable": 90944,
+            "normal_episodes": 2842
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 7251,
+            "normal_scorable": 69351,
+            "normal_episodes": 1483
+          }
+        }
+      },
+      "paired": {
+        "bytes": 28330244,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5033,
+            "normal_scorable": 936828,
+            "normal_episodes": 2977
+          },
+          "ar1": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 6187,
+            "normal_scorable": 510191,
+            "normal_episodes": 3116
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 7184,
+            "normal_scorable": 69333,
+            "normal_episodes": 1484
+          }
+        }
+      },
+      "calibrated_paired": {
+        "bytes": 35175980,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5321,
+            "normal_scorable": 1169891,
+            "normal_episodes": 2827
+          },
+          "ar1": {
+            "hits": [
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 24129,
+            "normal_scorable": 727928,
+            "normal_episodes": 20320
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 9983,
+            "normal_scorable": 234173,
+            "normal_episodes": 2396
+          }
+        }
+      },
+      "calibrated_singleton": {
+        "bytes": 36284832,
+        "detectors": {
+          "pca": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 5369,
+            "normal_scorable": 1214120,
+            "normal_episodes": 3042
+          },
+          "ar1": {
+            "hits": [
+              "id_631",
+              "id_644"
+            ],
+            "normal_positive": 24040,
+            "normal_scorable": 311172,
+            "normal_episodes": 20188
+          },
+          "persistent": {
+            "hits": [
+              "id_631"
+            ],
+            "normal_positive": 10029,
+            "normal_scorable": 233223,
+            "normal_episodes": 2396
+          }
+        }
+      }
+    }
+  },
+  "protocol_sha256": "c909e04b99f9968b1b224cd827ac25f7d33a566ed303bbe08bff280b228cd4f5",
+  "implementation_sha256": {
+    "python/retention/__init__.py": "e6c058331dd991fe856526ac29a191b7cc856f283b496e6b013b13063e9ade3e",
+    "python/retention/benchmark_metrics.py": "9b5fb0677e684ae6ecfbd3fa4cef4f4689d140036fcf85c3bb93b87cb926f6df",
+    "python/retention/burst.py": "d466406fa88d1b679fe9ae361e230a8deb99aeb6c9fc04f812122161f67cbee5",
+    "python/retention/codec.py": "63eb7c013e498cafc858415d9cefbcc0a8de17e58d6c12aa4de288d23235f8e2",
+    "python/retention/coverage.py": "223e7fb98ac30582fecbb946bdd90dea7eeb87c9280d620dfc90a8c52d677012",
+    "python/retention/diagnostics.py": "060d65d7899752a7b9af525220bde8bf013ee2b9e409daf3a8bc1407cf361af8",
+    "python/retention/downlink.py": "08217a57fc616b76eeeb623b5ee5ceac9fafe20a641b618fa1d74c26c199ddda",
+    "python/retention/evaluation.py": "e6eb02a9328b13812bc1c1ae6088d264414c5e935982af45963d78d1f0aaf889",
+    "python/retention/forecast.py": "1c0aa5508d6f9b164c5d61dd5aeb87c185a3cf04aa9f788672f86a4bd2d71d55",
+    "python/retention/mission.py": "6c7b3cdb64f1396314b8c3908559d1bb1f0c3505f31960c11cceca6aacb6d5c6",
+    "python/retention/native_metrics.py": "4948b44b7af42fa45b196f6eb5e34f5efa33f33489a1065ece8055699fbcda60",
+    "python/retention/native_model.py": "7848cbde782fbd4ba7cd8fea639e950fb09048e18f22da69f85a9825a63ef8d3",
+    "python/retention/native_source.py": "c4cbce405b7ef959705471095217ec74b783f187acc9d323676335e5a5ae34f8",
+    "python/retention/partitioned_events.py": "71b7a303bfbdb36d04aec39b98d19874c70070f8e8a2fc04d1130af2155e783f",
+    "python/retention/randomized.py": "ebc4c3722ead3f374d13ffc19bb96fc41298088a938f1735eef789a993b5358f",
+    "python/retention/receiver_bank.py": "2669ee1021b4f1d6316354e0642a96f05e79036b01913f14c5ae3e084ee42377",
+    "python/retention/recorder.py": "e3274980ef07717a2e68d49f72768767ae1312a7c5e4cb4183f5a6967abcdc7f",
+    "python/retention/stream.py": "a96fd112095a04fee4b327cecc5c8fce1aac1f465b60ca156fd81d68e062e8d9",
+    "python/persistent_detector.py": "c4a8415fc237a08a75c01201b098f3b5f5f8368aea1ece1b11772bb654c200fd",
+    "python/run_detector_study.py": "d225d24b9bc9a7d88ab6af3479d7f0ffde329048efc96fdfd1edef97a3199bb3",
+    "python/run_group_pilot.py": "8451130a8cbaca60bbc70cf91fc1ac407d5c9f42be5684237ce1043218d81ae5",
+    "python/evaluate_detectors.py": "a8720b9f2ffa5a3f7b4fdd7e010d6a7c25821c00b1c369f084439dbb14bd1358",
+    "python/prepare_mission2_bundle.py": "7eda775503d06be4254414b8c85c6253a0ff6e80de81df509b65f14b6c69c8ac",
+    "python/audit_mission_channels.py": "f463927c4c7259c342ec80d7652d78b79358ab9ab3a6e60f96ebbb84a5f06f88",
+    "python/run_retention_randomized.py": "33024b79697d11176ff4c00e2f0c1e0b7054d077321d4f9f0892be913dce279c",
+    "python/dataset.py": "9b1b9ebc58b0235dbbaee7491c299c7fd8722642ac0145f9de297f7a7336bc59"
+  },
+  "groups": {
+    "5": {
+      "channels": [
+        "channel_18",
+        "channel_19",
+        "channel_20"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 3
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "e6742890df23defe20057c89525e170e095b3672ae44399d1130ddeca8cca44e",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_18.zip": "4add8e578370b9a54fa0cf6e6b4df82243526ba84aca86229382be2fdb40a72c",
+        "channel_19.zip": "a5319ee5d7eb464bd83136bf818fcb498459ce20d750e21c50cde2c17b79ec4d",
+        "channel_20.zip": "d76b08bea9d2bdce3a445603ab09d3a6596dfdf4e2760493de36b6f100935038"
+      },
+      "eligible": {
+        "id_631": 240
+      },
+      "excluded": [],
+      "normal_samples": 3553907,
+      "training_windows": 3610060,
+      "calibrated_trigger": 6.217204980510849,
+      "thresholds": {
+        "pca": 8.96187085063356,
+        "ar1": 6.120827727647991,
+        "persistent": 5.548269982020624
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 3553907,
+              "normal_positive": 7247,
+              "normal_episodes": 5468,
+              "event_scorable": {
+                "id_631": 240
+              },
+              "event_positive": {
+                "id_631": 2
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 3553905,
+              "normal_positive": 12516,
+              "normal_episodes": 3994,
+              "event_scorable": {
+                "id_631": 240
+              },
+              "event_positive": {
+                "id_631": 57
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 3553899,
+              "normal_positive": 16651,
+              "normal_episodes": 1972,
+              "event_scorable": {
+                "id_631": 240
+              },
+              "event_positive": {
+                "id_631": 76
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15587016,
+          "sha256": "8383a97bf088794578de17301c93e0e9b78a606bd5ed3a5c2ab091a185caa9ad",
+          "samples": 627767,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 607006,
+              "normal_positive": 1261,
+              "normal_episodes": 1182,
+              "event_scorable": {
+                "id_631": 41
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 1435584,
+          "sha256": "427e3121d43dc9aacf357257742505ba9086fdc0fced7d29b082125401ff3d8f",
+          "samples": 38124,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 15170,
+              "normal_positive": 873,
+              "normal_episodes": 833,
+              "event_scorable": {
+                "id_631": 41
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 4806,
+              "normal_positive": 3140,
+              "normal_episodes": 804,
+              "event_scorable": {
+                "id_631": 20
+              },
+              "event_positive": {
+                "id_631": 17
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 162000000
+              },
+              "normal_scorable": 256,
+              "normal_positive": 256,
+              "normal_episodes": 172,
+              "event_scorable": {
+                "id_631": 1
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 6206184,
+          "sha256": "be93e14fe2d16f1d7aecd7b815dffd6a44a43b99d11c2698333bf99400bb203a",
+          "samples": 236899,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 211897,
+              "normal_positive": 2980,
+              "normal_episodes": 2439,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 76248,
+              "normal_positive": 5736,
+              "normal_episodes": 2695,
+              "event_scorable": {
+                "id_631": 25
+              },
+              "event_positive": {
+                "id_631": 20
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 58286,
+              "normal_positive": 7008,
+              "normal_episodes": 1367,
+              "event_scorable": {
+                "id_631": 25
+              },
+              "event_positive": {
+                "id_631": 24
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 5834784,
+          "sha256": "4e10c43b4e75e0e58d7e3dccd647eb1f818085cecc1a75b54c4445131c821bd3",
+          "samples": 221424,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 197218,
+              "normal_positive": 2950,
+              "normal_episodes": 2396,
+              "event_scorable": {
+                "id_631": 32
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 133686,
+              "normal_positive": 5761,
+              "normal_episodes": 2757,
+              "event_scorable": {
+                "id_631": 28
+              },
+              "event_positive": {
+                "id_631": 19
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 58272,
+              "normal_positive": 6941,
+              "normal_episodes": 1368,
+              "event_scorable": {
+                "id_631": 24
+              },
+              "event_positive": {
+                "id_631": 23
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5514552,
+          "sha256": "8ec70ecd67cc87317a06fe4815cdab816cdc347cfcc58a759aa1a05286c59bac",
+          "samples": 208081,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 183969,
+              "normal_positive": 2507,
+              "normal_episodes": 2017,
+              "event_scorable": {
+                "id_631": 32
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 121168,
+              "normal_positive": 5660,
+              "normal_episodes": 2525,
+              "event_scorable": {
+                "id_631": 28
+              },
+              "event_positive": {
+                "id_631": 19
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 48470,
+              "normal_positive": 6938,
+              "normal_episodes": 1316,
+              "event_scorable": {
+                "id_631": 24
+              },
+              "event_positive": {
+                "id_631": 23
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5887056,
+          "sha256": "7b0d099bc0c9717df0d0004d6c4246fd171a717eae380d80fbcbc349544c0f8f",
+          "samples": 223602,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {
+                "id_631": 90000000
+              },
+              "normal_scorable": 198693,
+              "normal_positive": 2545,
+              "normal_episodes": 2067,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 63465,
+              "normal_positive": 5630,
+              "normal_episodes": 2457,
+              "event_scorable": {
+                "id_631": 25
+              },
+              "event_positive": {
+                "id_631": 20
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 18000000
+              },
+              "normal_scorable": 48538,
+              "normal_positive": 6999,
+              "normal_episodes": 1316,
+              "event_scorable": {
+                "id_631": 25
+              },
+              "event_positive": {
+                "id_631": 24
+              }
+            }
+          }
+        }
+      }
+    },
+    "9": {
+      "channels": [
+        "channel_12",
+        "channel_13",
+        "channel_14"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 3
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "eac53c86a7ce352a8dea825b6d78335c85c6c24949fd2a17d3d039afc32f0b2b",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_12.zip": "f9ad11a10da51da8c043df978249f000c4e0143b18b14645c890826c2da90c69",
+        "channel_13.zip": "81e46e8c6cee30c569b64517a6d19f806fda338afd96f2e34c1bcbd010aafa41",
+        "channel_14.zip": "bf804273ce62907509d37019e6b644bf324808a390531c0733d33144f515095b"
+      },
+      "eligible": {
+        "id_631": 323
+      },
+      "excluded": [],
+      "normal_samples": 3559708,
+      "training_windows": 3625186,
+      "calibrated_trigger": 7.78788184856064,
+      "thresholds": {
+        "pca": 10.35501197505166,
+        "ar1": 12.982371137116958,
+        "persistent": 5.954623161575967
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3559708,
+              "normal_positive": 3492,
+              "normal_episodes": 525,
+              "event_scorable": {
+                "id_631": 323
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 3559706,
+              "normal_positive": 422,
+              "normal_episodes": 250,
+              "event_scorable": {
+                "id_631": 323
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3559700,
+              "normal_positive": 752,
+              "normal_episodes": 362,
+              "event_scorable": {
+                "id_631": 323
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15587016,
+          "sha256": "e46d1a363e458208106cf5146fb12a50461cdbdf3d5c364073caf6c5775745a0",
+          "samples": 627767,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 607977,
+              "normal_positive": 607,
+              "normal_episodes": 497,
+              "event_scorable": {
+                "id_631": 55
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 866112,
+          "sha256": "3128f0fa053ed947ba1e50f81fe076e2ec1fded4e05da89c4d7daeb97175afdd",
+          "samples": 14396,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 1836,
+              "normal_positive": 358,
+              "normal_episodes": 285,
+              "event_scorable": {
+                "id_631": 2
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 4637688,
+          "sha256": "24b506decf330395f8bf7764bb4c5983a8a5e779945d3927bfe818c6cb90a3e8",
+          "samples": 171545,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 148646,
+              "normal_positive": 1700,
+              "normal_episodes": 365,
+              "event_scorable": {
+                "id_631": 29
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 14603,
+              "normal_positive": 214,
+              "normal_episodes": 147,
+              "event_scorable": {
+                "id_631": 16
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 11011,
+              "normal_positive": 236,
+              "normal_episodes": 114,
+              "event_scorable": {
+                "id_631": 13
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 4268112,
+          "sha256": "863d8f859828baa7aefe6dacf90b989fa04e105cfafb382583a3358d8ef79d63",
+          "samples": 156146,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 133806,
+              "normal_positive": 1690,
+              "normal_episodes": 347,
+              "event_scorable": {
+                "id_631": 27
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 73565,
+              "normal_positive": 229,
+              "normal_episodes": 162,
+              "event_scorable": {
+                "id_631": 21
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 11005,
+              "normal_positive": 236,
+              "normal_episodes": 114,
+              "event_scorable": {
+                "id_631": 13
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4024656,
+          "sha256": "9df0b02f7066a335ebd9337fd8b1f8b72ddde72bede4bae5ff3d9b915089e813",
+          "samples": 146002,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 124300,
+              "normal_positive": 978,
+              "normal_episodes": 228,
+              "event_scorable": {
+                "id_631": 27
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 64576,
+              "normal_positive": 250,
+              "normal_episodes": 181,
+              "event_scorable": {
+                "id_631": 21
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3889,
+              "normal_positive": 110,
+              "normal_episodes": 50,
+              "event_scorable": {
+                "id_631": 13
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4394664,
+          "sha256": "8481ec360a800aa545c865fef830ed1828ade66d15ad1724306feec0a1b92e7e",
+          "samples": 161419,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 139175,
+              "normal_positive": 982,
+              "normal_episodes": 255,
+              "event_scorable": {
+                "id_631": 29
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 450000000
+              },
+              "normal_scorable": 5413,
+              "normal_positive": 238,
+              "normal_episodes": 169,
+              "event_scorable": {
+                "id_631": 16
+              },
+              "event_positive": {
+                "id_631": 1
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3883,
+              "normal_positive": 110,
+              "normal_episodes": 50,
+              "event_scorable": {
+                "id_631": 13
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "10": {
+      "channels": [
+        "channel_9",
+        "channel_10",
+        "channel_11"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 3
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "58cba4c81f6b934dac1ce7866845b6fe6f54ab0ef52e8be2785a1c3d8ae69e7a",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_9.zip": "0de5e1ccb153537943412666818e608c6d49fcd0f388d39179e1914942cb619b",
+        "channel_10.zip": "df34c2d51e4b6fe1307220d976a87a1de865e67d8a003112b3be481181d4ff72",
+        "channel_11.zip": "30b4cbe29769dd761cd92ee84e6c96cc54a015c6292e1a2b8826218b1ce9b8f2"
+      },
+      "eligible": {
+        "id_631": 168
+      },
+      "excluded": [],
+      "normal_samples": 3555189,
+      "training_windows": 3632118,
+      "calibrated_trigger": 0.022395015503190174,
+      "thresholds": {
+        "pca": 3.9691082762222263,
+        "ar1": 6.667091961004717,
+        "persistent": 4.189620506841398
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3555189,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 168
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 3555187,
+              "normal_positive": 5786,
+              "normal_episodes": 4658,
+              "event_scorable": {
+                "id_631": 168
+              },
+              "event_positive": {
+                "id_631": 9
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 216000000
+              },
+              "normal_scorable": 3555181,
+              "normal_positive": 4918,
+              "normal_episodes": 2459,
+              "event_scorable": {
+                "id_631": 168
+              },
+              "event_positive": {
+                "id_631": 6
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15587016,
+          "sha256": "fe536cf6973447855eb66aac8cf19ceb02061bd98b97badc601a24dfb75f9aeb",
+          "samples": 627767,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 607219,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 28
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 520608,
+          "sha256": "ce3f1728dbb44323c0df5f0b0ed94fa409c18e3ee6cddd4584cb0565b0e87343",
+          "samples": 0,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3827904,
+          "sha256": "23166b1d6760a89cc018bc2cb08dedf9e86ef8f3e9d4505ed2a42aee5c3aa1e8",
+          "samples": 137804,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 133306,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 7
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3460464,
+          "sha256": "ab235e5dd0c1262976e6a97f7574eb78773437b4ca86e860fa2ac8663ac0add8",
+          "samples": 122494,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 118511,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 6
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 59253,
+              "normal_positive": 108,
+              "normal_episodes": 108,
+              "event_scorable": {
+                "id_631": 3
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 0
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5195280,
+          "sha256": "14a553229abe4cc5ed759261a0b5f1e21225ae39ee12da97c4d80f20660ff49b",
+          "samples": 194778,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 173987,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 33
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 111457,
+              "normal_positive": 2847,
+              "normal_episodes": 2456,
+              "event_scorable": {
+                "id_631": 29
+              },
+              "event_positive": {
+                "id_631": 4
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 216000000
+              },
+              "normal_scorable": 40337,
+              "normal_positive": 722,
+              "normal_episodes": 364,
+              "event_scorable": {
+                "id_631": 21
+              },
+              "event_positive": {
+                "id_631": 2
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5559072,
+          "sha256": "da4186deb2302428c7d80447c06b1b888af75f0924547873e92935b166bd64e6",
+          "samples": 209936,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 188574,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_631": 35
+              },
+              "event_positive": {
+                "id_631": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_631": 0
+              },
+              "normal_scorable": 53305,
+              "normal_positive": 2814,
+              "normal_episodes": 2419,
+              "event_scorable": {
+                "id_631": 28
+              },
+              "event_positive": {
+                "id_631": 4
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_631": 216000000
+              },
+              "normal_scorable": 40328,
+              "normal_positive": 723,
+              "normal_episodes": 364,
+              "event_scorable": {
+                "id_631": 22
+              },
+              "event_positive": {
+                "id_631": 2
+              }
+            }
+          }
+        }
+      }
+    },
+    "11": {
+      "channels": [
+        "channel_73",
+        "channel_81"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 2
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "4b317fe5a04896c9fc34b4ee95f25601e8d5a421f08b14c36e48acaccc8a77f1",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_73.zip": "36ef914570485b834d531011600945804ecae72beb22dadd7d427032487a2b14",
+        "channel_81.zip": "a6fe6b23d1b25cdb5a5e3171e221d28c38353301e6af2f4783e810a925160cbd"
+      },
+      "eligible": {
+        "id_635": 6030,
+        "id_644": 2367
+      },
+      "excluded": [],
+      "normal_samples": 3654676,
+      "training_windows": 3707011,
+      "calibrated_trigger": 1.6991448302364809,
+      "thresholds": {
+        "pca": 0.2057177050973935,
+        "ar1": 9.327835014978145,
+        "persistent": 1.5844333385124285
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3654676,
+              "normal_positive": 1993,
+              "normal_episodes": 433,
+              "event_scorable": {
+                "id_635": 6030,
+                "id_644": 2367
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_644": 15246027000
+              },
+              "normal_scorable": 3654674,
+              "normal_positive": 4389,
+              "normal_episodes": 4372,
+              "event_scorable": {
+                "id_635": 6030,
+                "id_644": 2367
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 6
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {
+                "id_644": 25884045000
+              },
+              "normal_scorable": 3654668,
+              "normal_positive": 5199,
+              "normal_episodes": 1720,
+              "event_scorable": {
+                "id_635": 6030,
+                "id_644": 2367
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 3
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15525768,
+          "sha256": "6ee8fd103a6dc26730d6666aaeb208642296cf50140f4d8765fc118b43d50287",
+          "samples": 750258,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 746005,
+              "normal_positive": 401,
+              "normal_episodes": 336,
+              "event_scorable": {
+                "id_635": 1231,
+                "id_644": 483
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 520768,
+          "sha256": "f27a3b6c93d8631b47f38f460c72e9325e69330f8f7fec14425a2a1c10d994cd",
+          "samples": 8,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3584728,
+          "sha256": "8aaafdf4590c4db4f2bb03b1ceae1cfa401232b9abb03fc87243118c172fdad7",
+          "samples": 153206,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 152285,
+              "normal_positive": 83,
+              "normal_episodes": 83,
+              "event_scorable": {
+                "id_635": 251,
+                "id_644": 98
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 36,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 21,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3584688,
+          "sha256": "aeb3aaa799a5746c3e7cd14b79fffbcf5d2f1a698fbd411a95971bb411ba0250",
+          "samples": 153204,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 152286,
+              "normal_positive": 81,
+              "normal_episodes": 62,
+              "event_scorable": {
+                "id_635": 250,
+                "id_644": 98
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 76158,
+              "normal_positive": 33,
+              "normal_episodes": 33,
+              "event_scorable": {
+                "id_635": 125,
+                "id_644": 49
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 21,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 0
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4660088,
+          "sha256": "04dd25566ef39c7ce6f215e12475c8e7f48f2acef089593d97f5c400695bfe33",
+          "samples": 206974,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 205769,
+              "normal_positive": 151,
+              "normal_episodes": 79,
+              "event_scorable": {
+                "id_635": 250,
+                "id_644": 174
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_644": 15246027000
+              },
+              "normal_scorable": 126534,
+              "normal_positive": 4129,
+              "normal_episodes": 4116,
+              "event_scorable": {
+                "id_635": 125,
+                "id_644": 120
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 6
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 38558,
+              "normal_positive": 167,
+              "normal_episodes": 58,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 54
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4659768,
+          "sha256": "b995242085207d8dd063fe2d135ab23a780cc22e229a65cf2125b8e7da9d5b91",
+          "samples": 206958,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 205750,
+              "normal_positive": 151,
+              "normal_episodes": 97,
+              "event_scorable": {
+                "id_635": 251,
+                "id_644": 172
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_644": 15246027000
+              },
+              "normal_scorable": 51401,
+              "normal_positive": 4128,
+              "normal_episodes": 4115,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 72
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 6
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 38288,
+              "normal_positive": 162,
+              "normal_episodes": 58,
+              "event_scorable": {
+                "id_635": 0,
+                "id_644": 54
+              },
+              "event_positive": {
+                "id_635": 0,
+                "id_644": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "12": {
+      "channels": [
+        "channel_74",
+        "channel_82"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 2
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "01672a5b3906a19441dabb20759553dc6ced5d0ee6b10ace825f972cb5ebb786",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_74.zip": "f3d985012c15beb480fb15da0b84267ffb6f8c3882800435645c30f99e94a51c",
+        "channel_82.zip": "6bc32aacec615f45eff661fe92a9007d74118697fc5cfe3eee03c750525e6b7d"
+      },
+      "eligible": {
+        "id_635": 6030
+      },
+      "excluded": [],
+      "normal_samples": 3651081,
+      "training_windows": 3701005,
+      "calibrated_trigger": 0.2540935438046447,
+      "thresholds": {
+        "pca": 0.018597642367564053,
+        "ar1": 7.693448035707888,
+        "persistent": 5.157353281556885
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3651081,
+              "normal_positive": 3369,
+              "normal_episodes": 885,
+              "event_scorable": {
+                "id_635": 6030
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3651079,
+              "normal_positive": 4098,
+              "normal_episodes": 3871,
+              "event_scorable": {
+                "id_635": 6030
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3651073,
+              "normal_positive": 4493,
+              "normal_episodes": 1492,
+              "event_scorable": {
+                "id_635": 6030
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15525768,
+          "sha256": "592d000ec25e45deea150265ef4c9fdc35d116706b7fdf66b32a00d71c1b0ea9",
+          "samples": 750258,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 745271,
+              "normal_positive": 704,
+              "normal_episodes": 641,
+              "event_scorable": {
+                "id_635": 1231
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 520708,
+          "sha256": "3a08697fd18300d577f376c04a3c206b41964cccb89b344a0451fc2d6f40e093",
+          "samples": 5,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3583468,
+          "sha256": "3946261d83c5029bfbbfd83861d9555f7c146c146d1964d1c3929dde18764a7d",
+          "samples": 153143,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 152105,
+              "normal_positive": 128,
+              "normal_episodes": 128,
+              "event_scorable": {
+                "id_635": 251
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 8,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 5,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3583448,
+          "sha256": "79c3f2c00ab839656e0165def0a62df28ec2c79588da701bdbf99f76a894725d",
+          "samples": 153142,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 152107,
+              "normal_positive": 140,
+              "normal_episodes": 83,
+              "event_scorable": {
+                "id_635": 250
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 76057,
+              "normal_positive": 56,
+              "normal_episodes": 56,
+              "event_scorable": {
+                "id_635": 125
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 5,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 4485168,
+          "sha256": "31bc03893c33240ba6cd227ae9d7e797dc7f47d56e51c053213a181ae501ccb9",
+          "samples": 198228,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 196680,
+              "normal_positive": 1380,
+              "normal_episodes": 396,
+              "event_scorable": {
+                "id_635": 250
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 118181,
+              "normal_positive": 3080,
+              "normal_episodes": 2879,
+              "event_scorable": {
+                "id_635": 125
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 32623,
+              "normal_positive": 1580,
+              "normal_episodes": 531,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 4485408,
+          "sha256": "8fca8e86fbaea9dee8a1f538104c47dffbd7ee528b658dd3de64a36292950874",
+          "samples": 198240,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 196683,
+              "normal_positive": 1380,
+              "normal_episodes": 433,
+              "event_scorable": {
+                "id_635": 251
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 43041,
+              "normal_positive": 3067,
+              "normal_episodes": 2865,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 32452,
+              "normal_positive": 1575,
+              "normal_episodes": 531,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "14": {
+      "channels": [
+        "channel_70",
+        "channel_71",
+        "channel_72",
+        "channel_78",
+        "channel_79",
+        "channel_80"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 6
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "a8b4064225211ad4cc03c202772109282689f75ea2afc83aca2960b3be0ee3f0",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_70.zip": "71746aa538d7cc037ba470d0e05c742f54a451a4f80662c21551a4b5c11b6e20",
+        "channel_71.zip": "666dfd061dfcedc027d70b85bb2e44d083c9f18a4212b555f99d6714705b76c4",
+        "channel_72.zip": "19b750372b54afc270502386903fafa86229d8405f3fbc6975ab13d10276f0e7",
+        "channel_78.zip": "d8369970c9cba71af982aaac5ddcaa72089b2ca4916e63b47b1b40dd12889313",
+        "channel_79.zip": "b4dc13dc6ec72b08bb0c6583ef1df97b19147b8b070abcf23d4e19299be6f678",
+        "channel_80.zip": "1eacf53e7b43a50ac9e60dd32a416f4909b2584769e33709aef5994a0589a816"
+      },
+      "eligible": {
+        "id_635": 6059
+      },
+      "excluded": [],
+      "normal_samples": 3657286,
+      "training_windows": 3707627,
+      "calibrated_trigger": 2.213278097331065,
+      "thresholds": {
+        "pca": 0.02169686243799369,
+        "ar1": 15.033129368297365,
+        "persistent": 0.5114896126564459
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657286,
+              "normal_positive": 3546,
+              "normal_episodes": 114,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657284,
+              "normal_positive": 4126,
+              "normal_episodes": 4126,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657278,
+              "normal_positive": 58255,
+              "normal_episodes": 53,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15372672,
+          "sha256": "2e96568fa2b14ea275f1d175eaaa543cee4ec8f56cca96ab94e13671e67c28ed",
+          "samples": 413408,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 411358,
+              "normal_positive": 400,
+              "normal_episodes": 65,
+              "event_scorable": {
+                "id_635": 682
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 490200,
+          "sha256": "21a011aa13fa0c12eb3afe120f52c240833221089a9bdd98ffa2396bb226b9d4",
+          "samples": 6,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3799608,
+          "sha256": "84c9fa3ebba9fc3bd744aaf914d7819843c698fb63992127d692249290395806",
+          "samples": 91934,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 91446,
+              "normal_positive": 95,
+              "normal_episodes": 95,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 28,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 16,
+              "normal_positive": 4,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3799608,
+          "sha256": "51c10771883f716cb40122ba61336ef205f58e647919ca794c938a8583890176",
+          "samples": 91934,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 91452,
+              "normal_positive": 91,
+              "normal_episodes": 47,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 45739,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 76
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 18,
+              "normal_positive": 4,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5633448,
+          "sha256": "1d544774d561255b520fc365bd3daaef3c0ac545dca100c632f6e8f804a9366b",
+          "samples": 142874,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 142207,
+              "normal_positive": 185,
+              "normal_episodes": 61,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 92651,
+              "normal_positive": 4059,
+              "normal_episodes": 4059,
+              "event_scorable": {
+                "id_635": 76
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 34885,
+              "normal_positive": 253,
+              "normal_episodes": 43,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5634816,
+          "sha256": "a7c7d7072102a0b98c83835e5461d0103e6ba93bae15319f9953c22263b31762",
+          "samples": 142912,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 142239,
+              "normal_positive": 189,
+              "normal_episodes": 104,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 46915,
+              "normal_positive": 4059,
+              "normal_episodes": 4059,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 34600,
+              "normal_positive": 251,
+              "normal_episodes": 43,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "27": {
+      "channels": [
+        "channel_96",
+        "channel_97",
+        "channel_98"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 3
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "ff4cc6eddd3d6c591ec61f303e6c541cefd20b1cc11eb6b5edb9b46c8ccb6726",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_96.zip": "81cd7c2ef5da06d9898045abf82829b23bb4e57f059c9198427387fef47c4921",
+        "channel_97.zip": "2703c8ed55656e454f43efbaf4d6aea379b8112a6de74ceab00767ba58e8daea",
+        "channel_98.zip": "57f37bb196179e9643e69954c654c7d86236ed5c1d79c70e7bcf5672ffefb6e0"
+      },
+      "eligible": {
+        "id_612": 404,
+        "id_615": 303,
+        "id_622": 403
+      },
+      "excluded": [],
+      "normal_samples": 3674380,
+      "training_windows": 3711748,
+      "calibrated_trigger": 0.00010983877334971898,
+      "thresholds": {
+        "pca": 2.143805031898599,
+        "ar1": 0.6102642686415802,
+        "persistent": 0.6102113668881574
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3674380,
+              "normal_positive": 11164,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_612": 404,
+                "id_615": 303,
+                "id_622": 403
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 3674378,
+              "normal_positive": 39552,
+              "normal_episodes": 5888,
+              "event_scorable": {
+                "id_612": 404,
+                "id_615": 303,
+                "id_622": 403
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3674372,
+              "normal_positive": 34007,
+              "normal_episodes": 101,
+              "event_scorable": {
+                "id_612": 404,
+                "id_615": 303,
+                "id_622": 403
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15587016,
+          "sha256": "dd95e64de054359e5b221c17b2cecc7bb565be0f6d9b911b630daa2712579815",
+          "samples": 627767,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 627575,
+              "normal_positive": 1907,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_612": 69,
+                "id_615": 52,
+                "id_622": 68
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 520608,
+          "sha256": "ce3f1728dbb44323c0df5f0b0ed94fa409c18e3ee6cddd4584cb0565b0e87343",
+          "samples": 0,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3827904,
+          "sha256": "5b35e5a042d5f3625c304112525c7ce8d33f1cc4ee261a88d8215202c3fa7b39",
+          "samples": 137804,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 137761,
+              "normal_positive": 419,
+              "normal_episodes": 419,
+              "event_scorable": {
+                "id_612": 15,
+                "id_615": 12,
+                "id_622": 15
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3460464,
+          "sha256": "5f318c1b1826b869f35333047c8c3f87d9760644ea63b19177d7d040922dc4de",
+          "samples": 122494,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 122458,
+              "normal_positive": 372,
+              "normal_episodes": 186,
+              "event_scorable": {
+                "id_612": 14,
+                "id_615": 10,
+                "id_622": 12
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 61229,
+              "normal_positive": 630,
+              "normal_episodes": 630,
+              "event_scorable": {
+                "id_612": 7,
+                "id_615": 5,
+                "id_622": 6
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5657112,
+          "sha256": "cba73c1529a0a75f4d3455d80bf411ae766cae3300caceb4eac31f0a1dc679a5",
+          "samples": 214021,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 213893,
+              "normal_positive": 1366,
+              "normal_episodes": 199,
+              "event_scorable": {
+                "id_612": 37,
+                "id_615": 41,
+                "id_622": 37
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 147271,
+              "normal_positive": 8876,
+              "normal_episodes": 6360,
+              "event_scorable": {
+                "id_612": 29,
+                "id_615": 34,
+                "id_622": 29
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 66035,
+              "normal_positive": 2010,
+              "normal_episodes": 299,
+              "event_scorable": {
+                "id_612": 17,
+                "id_615": 23,
+                "id_622": 17
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 6014424,
+          "sha256": "c63088d601ec1113268a12de0c9d3f081620bb94bc95b4c356c188dacf0948e8",
+          "samples": 228909,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 228776,
+              "normal_positive": 1409,
+              "normal_episodes": 345,
+              "event_scorable": {
+                "id_612": 40,
+                "id_615": 41,
+                "id_622": 39
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              },
+              "normal_scorable": 87809,
+              "normal_positive": 8365,
+              "normal_episodes": 5973,
+              "event_scorable": {
+                "id_612": 23,
+                "id_615": 29,
+                "id_622": 23
+              },
+              "event_positive": {
+                "id_612": 2,
+                "id_615": 3,
+                "id_622": 2
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 65886,
+              "normal_positive": 2008,
+              "normal_episodes": 299,
+              "event_scorable": {
+                "id_612": 17,
+                "id_615": 23,
+                "id_622": 17
+              },
+              "event_positive": {
+                "id_612": 0,
+                "id_615": 0,
+                "id_622": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "31": {
+      "channels": [
+        "channel_75",
+        "channel_76",
+        "channel_77",
+        "channel_83",
+        "channel_84",
+        "channel_85"
+      ],
+      "config": {
+        "epoch_us": 3600000000,
+        "budget_bytes": 1024,
+        "threshold": 6.0,
+        "pre_trigger_samples": 8,
+        "post_trigger_samples": 4,
+        "background_fraction": 0.2,
+        "channels": 6
+      },
+      "environment": {
+        "python": "3.12.2",
+        "numpy": "2.5.4",
+        "pandas": "2.2.3"
+      },
+      "replay_report_sha256": "2fbf592cea7d9fa700e2aac2ed652908692a52d030f73d71fc91f1986b0f44ed",
+      "source_sha256": {
+        "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+        "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+        "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5",
+        "channel_75.zip": "b640f04a0fef4a341ee71a4aa2bd51be85c7d176973e8fa0e620818651b1ec63",
+        "channel_76.zip": "3f7e1fecd15b3e11e3c563f3b8ce46909c264b2d39200643f199bb1475af6d83",
+        "channel_77.zip": "3215d7d549ad6d3ba3ec13ebe32dacec6c9e2c321279252e31656215de807249",
+        "channel_83.zip": "d75c8bfa4fbe3a2c0f5ff3c460cfa6bc502156232ea6176a04eef184d24102f3",
+        "channel_84.zip": "ebbfccc59a3803f96e26bec76fdd4b5e812ad4d3468e93c07ec0e5d274448980",
+        "channel_85.zip": "79236787c9a0e09fef1495d0a8996861482cbc6e1d12be4633c16528aeade9e1"
+      },
+      "eligible": {
+        "id_635": 6059
+      },
+      "excluded": [],
+      "normal_samples": 3657395,
+      "training_windows": 3707627,
+      "calibrated_trigger": 2.137608911888354,
+      "thresholds": {
+        "pca": 0.007160132768996884,
+        "ar1": 14.759536926019763,
+        "persistent": 0.5607716800818209
+      },
+      "policies": {
+        "full": {
+          "bytes": null,
+          "sha256": null,
+          "samples": 3675510,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657395,
+              "normal_positive": 3231,
+              "normal_episodes": 95,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657393,
+              "normal_positive": 4170,
+              "normal_episodes": 4170,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 3657387,
+              "normal_positive": 50986,
+              "normal_episodes": 51,
+              "event_scorable": {
+                "id_635": 6059
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "uniform": {
+          "bytes": 15372672,
+          "sha256": "2056ab99eb5720242a6a5d357c7140e196079748c01130bebbf963c95024b01b",
+          "samples": 413408,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 411370,
+              "normal_positive": 361,
+              "normal_episodes": 57,
+              "event_scorable": {
+                "id_635": 682
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "threshold": {
+          "bytes": 490164,
+          "sha256": "153d00a313c4bae08fd82e5f3abb30ee0416df812f38ae249bec9352ccd22080",
+          "samples": 5,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 0,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "bytes": 3799140,
+          "sha256": "887cd28a328805e4f473a54de9b2ebc9862ee8cc7909aa7b2ea2c92f6bc9eeb5",
+          "samples": 91921,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 91440,
+              "normal_positive": 83,
+              "normal_episodes": 83,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 21,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 12,
+              "normal_positive": 3,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "paired": {
+          "bytes": 3799140,
+          "sha256": "6041c816a08ed49f9741d608b7d0b430cb95e60b487ba20628ec15c770890cbb",
+          "samples": 91921,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 91448,
+              "normal_positive": 81,
+              "normal_episodes": 42,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 45733,
+              "normal_positive": 0,
+              "normal_episodes": 0,
+              "event_scorable": {
+                "id_635": 76
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 12,
+              "normal_positive": 3,
+              "normal_episodes": 1,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_paired": {
+          "bytes": 5662788,
+          "sha256": "5f589f675ae2ad099e5c5629654aefc120dd67144db2ac98faf8368538441625",
+          "samples": 143689,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 142979,
+              "normal_positive": 120,
+              "normal_episodes": 46,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 93361,
+              "normal_positive": 4104,
+              "normal_episodes": 4104,
+              "event_scorable": {
+                "id_635": 76
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 35411,
+              "normal_positive": 213,
+              "normal_episodes": 34,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        },
+        "calibrated_singleton": {
+          "bytes": 5664048,
+          "sha256": "66f9159f5fc4f1f6c47b15c2df555404ece85a728e2f70874149857272fae3f2",
+          "samples": 143724,
+          "detectors": {
+            "pca": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 143006,
+              "normal_positive": 122,
+              "normal_episodes": 86,
+              "event_scorable": {
+                "id_635": 152
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "ar1": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 47632,
+              "normal_positive": 4104,
+              "normal_episodes": 4104,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            },
+            "persistent": {
+              "first_hit_delay_us": {},
+              "normal_scorable": 35134,
+              "normal_positive": 209,
+              "normal_episodes": 34,
+              "event_scorable": {
+                "id_635": 0
+              },
+              "event_positive": {
+                "id_635": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

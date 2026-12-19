@@ -1,0 +1,1728 @@
+{
+  "format": "TAE-ANNOTATION-COVERAGE",
+  "version": 1,
+  "source_sha256": {
+    "channels.csv": "ddd4e30be399ca28aa963b8b6d3f84c7ef10afb512e5cb4a7f11636a986cca98",
+    "labels.csv": "4e0c27e566c3d1585cd527f57a19617aba97afec5dca6cf87f94135ad64d2794",
+    "anomaly_types.csv": "3da0dd5f6640a277549e56852d1e41cf16842c0d4997307f16e33f7270a8e5a5"
+  },
+  "auditor_sha256": "a9048adb70454ef9a2d3be60d4acb40b01d3b93c9fe7106f90ce4a2a69aefad2",
+  "training_end_us": 1001894400000000,
+  "evaluation_end_us": 1057017600000000,
+  "groups": [
+    {
+      "group": 1,
+      "channels": [
+        "channel_25",
+        "channel_26",
+        "channel_27",
+        "channel_28"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_558",
+        "id_60",
+        "id_603",
+        "id_605",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_60",
+        "id_603",
+        "id_605",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 2,
+      "channels": [
+        "channel_21",
+        "channel_22",
+        "channel_23",
+        "channel_24"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 3,
+      "channels": [
+        "channel_92",
+        "channel_93",
+        "channel_94",
+        "channel_95"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 4,
+      "channels": [
+        "channel_47"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 5,
+      "channels": [
+        "channel_18",
+        "channel_19",
+        "channel_20"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_602",
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 6,
+      "channels": [
+        "channel_6",
+        "channel_7",
+        "channel_8"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 7,
+      "channels": [
+        "channel_1",
+        "channel_2",
+        "channel_3"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 8,
+      "channels": [
+        "channel_15",
+        "channel_16",
+        "channel_17"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_558",
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 9,
+      "channels": [
+        "channel_12",
+        "channel_13",
+        "channel_14"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 10,
+      "channels": [
+        "channel_9",
+        "channel_10",
+        "channel_11"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 11,
+      "channels": [
+        "channel_73",
+        "channel_81"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_630",
+        "id_632",
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637",
+        "id_641",
+        "id_643",
+        "id_644"
+      ],
+      "training_intersecting_ids": [
+        "id_630",
+        "id_632",
+        "id_634",
+        "id_636",
+        "id_637",
+        "id_641",
+        "id_643"
+      ],
+      "evaluation_contained_ids": [
+        "id_635",
+        "id_644"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 12,
+      "channels": [
+        "channel_74",
+        "channel_82"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_634",
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 13,
+      "channels": [
+        "channel_86",
+        "channel_87",
+        "channel_88",
+        "channel_89",
+        "channel_90",
+        "channel_91"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": true,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 14,
+      "channels": [
+        "channel_70",
+        "channel_71",
+        "channel_72",
+        "channel_78",
+        "channel_79",
+        "channel_80"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": true,
+      "qualified_pilot_candidate": true,
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 15,
+      "channels": [
+        "channel_60"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 16,
+      "channels": [
+        "channel_48",
+        "channel_49"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 17,
+      "channels": [
+        "channel_61",
+        "channel_62"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 18,
+      "channels": [
+        "channel_58",
+        "channel_59"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 19,
+      "channels": [
+        "channel_5"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 20,
+      "channels": [
+        "channel_29",
+        "channel_30",
+        "channel_31",
+        "channel_32",
+        "channel_33",
+        "channel_34",
+        "channel_35",
+        "channel_36",
+        "channel_37",
+        "channel_38",
+        "channel_39",
+        "channel_40",
+        "channel_41",
+        "channel_42",
+        "channel_43",
+        "channel_44",
+        "channel_45",
+        "channel_46"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 21,
+      "channels": [
+        "channel_4"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 23,
+      "channels": [
+        "channel_56",
+        "channel_57"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 24,
+      "channels": [
+        "channel_99"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 26,
+      "channels": [
+        "channel_50",
+        "channel_51",
+        "channel_52",
+        "channel_53",
+        "channel_54",
+        "channel_55"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": true,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 27,
+      "channels": [
+        "channel_96",
+        "channel_97",
+        "channel_98"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [
+        "id_612",
+        "id_615",
+        "id_622"
+      ],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [
+        "id_612",
+        "id_615",
+        "id_622"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 31,
+      "channels": [
+        "channel_75",
+        "channel_76",
+        "channel_77",
+        "channel_83",
+        "channel_84",
+        "channel_85"
+      ],
+      "numeric_target": true,
+      "six_channel_interface": true,
+      "qualified_pilot_candidate": true,
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 32,
+      "channels": [
+        "channel_100"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 35,
+      "channels": [
+        "channel_63",
+        "channel_64",
+        "channel_65"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    {
+      "group": 36,
+      "channels": [
+        "channel_66",
+        "channel_67",
+        "channel_68",
+        "channel_69"
+      ],
+      "numeric_target": false,
+      "six_channel_interface": false,
+      "qualified_pilot_candidate": false,
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    }
+  ],
+  "channels": {
+    "channel_1": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_2": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_3": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_4": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_5": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_6": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_7": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_8": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_9": {
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_10": {
+      "all_anomaly_ids": [
+        "id_624"
+      ],
+      "training_intersecting_ids": [
+        "id_624"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_11": {
+      "all_anomaly_ids": [
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_626",
+        "id_628",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_626",
+        "id_628"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_12": {
+      "all_anomaly_ids": [
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_628",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_628"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_13": {
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_14": {
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_15": {
+      "all_anomaly_ids": [
+        "id_558",
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_619",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_16": {
+      "all_anomaly_ids": [
+        "id_602",
+        "id_605",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_605",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_17": {
+      "all_anomaly_ids": [
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_60",
+        "id_602",
+        "id_605",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_18": {
+      "all_anomaly_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_19": {
+      "all_anomaly_ids": [
+        "id_602",
+        "id_623",
+        "id_624",
+        "id_626",
+        "id_631",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_623",
+        "id_624",
+        "id_626",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_20": {
+      "all_anomaly_ids": [
+        "id_602",
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629",
+        "id_631"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_618",
+        "id_619",
+        "id_621",
+        "id_623",
+        "id_624",
+        "id_625",
+        "id_626",
+        "id_627",
+        "id_628",
+        "id_629"
+      ],
+      "evaluation_contained_ids": [
+        "id_631"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_21": {
+      "all_anomaly_ids": [
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_22": {
+      "all_anomaly_ids": [
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_23": {
+      "all_anomaly_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_24": {
+      "all_anomaly_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_602",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_25": {
+      "all_anomaly_ids": [
+        "id_558",
+        "id_60",
+        "id_603",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "training_intersecting_ids": [
+        "id_558",
+        "id_60",
+        "id_603",
+        "id_633",
+        "id_639",
+        "id_640"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_26": {
+      "all_anomaly_ids": [
+        "id_605",
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_605",
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_27": {
+      "all_anomaly_ids": [
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_28": {
+      "all_anomaly_ids": [
+        "id_633",
+        "id_639"
+      ],
+      "training_intersecting_ids": [
+        "id_633",
+        "id_639"
+      ],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_29": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_30": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_31": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_32": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_33": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_34": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_35": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_36": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_37": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_38": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_39": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_40": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_41": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_42": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_43": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_44": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_45": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_46": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_47": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_48": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_49": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_50": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_51": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_52": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_53": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_54": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_55": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_56": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_57": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_58": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_59": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_60": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_61": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_62": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_63": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_64": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_65": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_66": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_67": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_68": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_69": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_70": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_71": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_72": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_73": {
+      "all_anomaly_ids": [
+        "id_632",
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637",
+        "id_641"
+      ],
+      "training_intersecting_ids": [
+        "id_632",
+        "id_634",
+        "id_636",
+        "id_637",
+        "id_641"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_74": {
+      "all_anomaly_ids": [
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_634",
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_75": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_76": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_77": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_78": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_79": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_80": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_81": {
+      "all_anomaly_ids": [
+        "id_630",
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637",
+        "id_643",
+        "id_644"
+      ],
+      "training_intersecting_ids": [
+        "id_630",
+        "id_634",
+        "id_636",
+        "id_637",
+        "id_643"
+      ],
+      "evaluation_contained_ids": [
+        "id_635",
+        "id_644"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_82": {
+      "all_anomaly_ids": [
+        "id_634",
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_634",
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_83": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_84": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_85": {
+      "all_anomaly_ids": [
+        "id_635",
+        "id_636",
+        "id_637"
+      ],
+      "training_intersecting_ids": [
+        "id_636",
+        "id_637"
+      ],
+      "evaluation_contained_ids": [
+        "id_635"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_86": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_87": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_88": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_89": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_90": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_91": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_92": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_93": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_94": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_95": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_96": {
+      "all_anomaly_ids": [
+        "id_622"
+      ],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [
+        "id_622"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_97": {
+      "all_anomaly_ids": [
+        "id_612",
+        "id_615"
+      ],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [
+        "id_612",
+        "id_615"
+      ],
+      "evaluation_boundary_ids": []
+    },
+    "channel_98": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_99": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    },
+    "channel_100": {
+      "all_anomaly_ids": [],
+      "training_intersecting_ids": [],
+      "evaluation_contained_ids": [],
+      "evaluation_boundary_ids": []
+    }
+  },
+  "interpretation": "Label-informed annotation inventory, not measured detector performance or sample-level eligibility. Shared event IDs are not independent faults."
+}

@@ -19,7 +19,7 @@
 \title{Preserving Fault Evidence under Telemetry Budgets:\\
 Causal Retention and Receiver Requirements}
 \author{Simon Balanoff}
-\date{Technical Report, Version 1.1\\[0.25em]November 15, 2026}
+\date{Technical Report, Version 1.2\\[0.25em]December 19, 2026}
 \begin{document}
 \maketitle
 \input{sections/abstract}
@@ -31,22 +31,21 @@ Causal Retention and Receiver Requirements}
 \input{sections/native-study}
 \input{sections/mission2-study}
 \input{sections/delivery-study}
+\clearpage
+\input{sections/transfer}
 \input{sections/limitations}
 \section{Conclusion}
-A recorder should be judged by the evidence available to a receiver after retention
-and delivery, including context and original temporal inputs. Mission1 development
-results show why high pointwise event coverage alone is insufficient: pre-context
-can disappear without changing the event count, and singleton background samples
-can supply no usable AR(1) transitions. Adjacent-pair capture partially addresses
-that observed failure while trading temporal spread for consecutive inputs.
-
-The frozen Mission2 follow-up validates execution and input availability on a
-second source but has no anomaly-label support for its primary comparison. It
-therefore contributes no estimate of cross-mission fault recovery. Reporting this
-empty denominator is part of the result, not a reason to substitute a favorable
-group. The resulting contribution is an auditable retention study and a concrete
-receiver-input tradeoff, with annotation-supported evaluation and operational
-validation still required before claims of general diagnostic benefit.
+Under a fixed byte cost, a recorder triggered by first differences preserved
+forecasting evidence for 108 of 212 recoverable OPS-SAT segments, compared
+with 13 for the prespecified capped swinging-door control. This advantage
+survived aggregation into overlapping time clusters. Changing singleton
+background capture to pairs preserved no additional segment at the primary
+cap. The strongest secondary result came from ranking buffered points by
+local interpolation error, which retained 211 of 212. These findings motivate
+evaluating replacement as well as trigger rules when a later receiver
+requires consecutive measurements. A longer independent replay with
+different receivers would test whether the timing pattern and the ranking
+transfer beyond these fragments.
 \input{sections/reproducibility}
 \bibliographystyle{plainnat}
 \bibliography{references}

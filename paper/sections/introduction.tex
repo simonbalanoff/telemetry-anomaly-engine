@@ -15,26 +15,17 @@ pre-event trajectory. Conversely, recording every unusual interval can spend the
 budget on harmless changes. Evidence retention therefore requires more than an
 anomaly score or a count of events with at least one retained sample.
 
-We ask: \emph{under a declared byte cap and bounded recorder state, how do capture
-choices affect pointwise evidence, temporal inputs, and surrounding context?}
-``Fault evidence'' denotes measurements supporting subsequent assessment; it does
-not mean a validated physical fault or root-cause diagnosis. All empirical inputs
-are released, already downlinked telemetry, not a complete reconstruction of what
-an onboard instrument could have acquired.
+We ask the following question. \emph{Can an adaptive telemetry recorder
+preserve evidence of spacecraft faults under severe bandwidth constraints,
+even when the downstream fault detector differs from the onboard capture
+trigger?} We define evidence through measurements that permit a downstream
+score on a labeled event. The score alone cannot establish a physical
+cause. All inputs are released, already downlinked telemetry.
 
-The report makes three contributions. First, it specifies auditable application-
-byte accounting and decoded-packet assessment with fixed source eligibility and
-explicit receiver input requirements. Second, it measures how seeded sampling,
-component removals, capture/receiver mismatch, and illustrative delivery change
-those outcomes in Mission1 development data. Third, it records a frozen Mission2
-follow-up, including the empty anomaly denominator that prevents a performance
-claim and the separate measurement of temporal input availability.
-
-The distinction between phases is central. The adjacent-pair background control
-was designed after observing a Mission1 temporal failure. Mission2 channel
-selection, splits, settings, and primary analysis were committed before evaluation,
-with receiver recalibration confined to training data. The selected Mission2 group
-has no anomaly labels, so that follow-up cannot confirm the Mission1 event result.
-It is retained as an uninformative primary comparison rather than replaced by a
-more favorable subset. Triggered buffering and anomaly-guided downlink are
-established precedents; neither is claimed as an invention of this work.
+The study proceeds in stages. Mission1 motivates measurements of context,
+receiver mismatch and temporal availability. The original Mission2 protocol
+exposes an empty anomaly denominator. A subsequent exploratory comparison
+informed the selection of controls. Finally, on separately qualified OPS-SAT
+data, we compare eight policies at equal actual expenditure. The primary
+contrast was fixed before evaluating those data. Reporting all controls
+also reveals when a simpler method preserves more evidence.

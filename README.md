@@ -1,25 +1,51 @@
 # Preserving Fault Evidence under Telemetry Budgets
 
-**Simon Balanoff · Causal telemetry retention · Technical report v1.1**
+**Simon Balanoff · Causal telemetry retention · Technical report v1.2**
 
 [Read the paper](paper/draft.pdf) · [Results](#results) ·
 [Reproduce](#reproduce) · [LaTeX source](paper/main.tex)
 
-When a spacecraft cannot transmit every measurement, **which observations should
-it keep so that a future fault can still be investigated?**
+**Research question**
+
+Can an adaptive telemetry recorder preserve evidence of spacecraft faults under
+severe bandwidth constraints, even when the downstream fault detector differs
+from the onboard capture trigger?
+
+[Selected recorder and baselines](protocols/matched-design.md) ·
+[Equal-cost development results](docs/results/matched-group27.md) ·
+[OPS-SAT qualification](docs/datasets/opssat.md) ·
+[Frozen independent protocol](protocols/opssat-v1.md)
 
 This project studies a causal recorder that retains original measurements,
 pre-trigger context, and background observations under a fixed serialized-byte
 budget. Capture decisions use only observations available so far; event labels
 are reserved for evaluation.
 
-**Initial finding:** on 11 Mission1 validation events, the adaptive recorder
-preserves downstream PCA evidence for **11/11 events using 6.30 MiB**, compared
-with **5/11 using 25.04 MiB** for uniform sampling, under the same hourly byte cap.
-These are development results on one mission; independent-mission performance
-and diagnostic usefulness remain untested.
+**Independent OPS-SAT result.** At 1,024 bytes per active channel-hour,
+adaptive paired capture preserved forecasting evidence for **108 of 212**
+recoverable segments (50.9%). Capped swinging door preserved **13** (6.1%).
+The strongest secondary control, local linear interpolation error, preserved
+**211** (99.5%) at the same cost. Paired and singleton adaptive capture
+retained the same segments.
+
+[Full results and limitations](docs/results/opssat.md) ·
+[All 320 comparisons](docs/results/opssat-arms.csv)
+
+![OPS-SAT retention by cost and time within the hour](docs/results/opssat.png)
 
 <a href="paper/draft.pdf"><img src="paper/preview.jpg" alt="First page of the research paper by Simon Balanoff; click to read the PDF" width="320"></a>
+
+## Exploratory follow-up after the frozen study
+
+The [replacement recorder study](docs/results/replacement/README.md) revisits
+the same OPS-SAT data. At equal cost, protecting short windows kept 208 of
+212 forecast hits and 71 of 90 mean shifts. Ranking individual interpolation
+errors kept 211 forecast hits but only three mean shifts. This is a design
+tradeoff observed after inspecting the original results. Version 1.2 of the
+paper remains the frozen comparison.
+
+[Detector comparison](docs/results/replacement/detectors.pdf) ·
+[Machine-readable results](docs/results/replacement/arms.csv)
 
 ## Research approach
 
@@ -37,6 +63,8 @@ capture, reservoir sampling, and randomized-phase sampling. Component ablations
 remove pre-trigger capture, post-trigger capture, or background reservation.
 
 ## Results
+
+### Mission1 development
 
 The native replay covers **3,248,700 observations from 2008–2010**, with receivers
 calibrated on **8,713,221 eligible training observations** from before 2008.
@@ -144,10 +172,27 @@ primary result remain in the record.
 [Committed study protocol](protocols/mission2-study-v1.md) ·
 [Reproduction workflow](docs/benchmark.md)
 
-The next evaluation needs declared anomaly-label support or a representation
-covering the complete intended target set. Stronger established comparisons,
-validated link requirements, and engineering assessment of diagnostic usefulness
-also remain open. The current codec requires six synchronized native channels.
+The later OPS-SAT study checked label coverage before scoring. Validated link
+requirements and engineering assessment of diagnostic usefulness remain open.
+
+## Exploratory Mission2 Group 27 replay
+
+The [variable-channel pilot](docs/results/group27.md) supports synchronized
+groups of two through six channels. On Group 27 the original trigger never
+fired. A subsequent training-calibrated trigger with paired background capture
+preserved all seven forecasting positives across three annotated events.
+The full archive had a higher positive rate outside those events, so this
+result establishes evidence preservation only. The pilot was label-informed
+and is separate from the frozen study.
+
+## Eight-group Mission2 detector comparison
+
+The [expanded replay](docs/results/mission2-detectors.md) covers six distinct
+events across eight groups. Both calibrated policies preserved all five events
+flagged by AR(1) in the full archive. A flatline rule developed after inspecting
+the missed event flagged the sixth. The combined detectors also produced 26,682
+unannotated episodes across the eight groups under calibrated paired capture.
+This retrospective result leaves alarm workload and independent validation open.
 
 [Method and byte contract](docs/retention-research.md) ·
 [Implementation roadmap](docs/roadmap.md) · [Research plan](paper/research-plan.md) · [Development](docs/development.md) ·

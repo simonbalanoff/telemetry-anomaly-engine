@@ -1,0 +1,108 @@
+{
+  "doi": "10.5281/zenodo.15108715",
+  "segments_sha256": "d5201e9e751eb2a53a0ff7c11567dc4239f594ea4b479b2aa66fe67ddcbcb9ba",
+  "cutoff_us": 1654041600000000,
+  "published_split_overlaps_in_time": true,
+  "observations": 303493,
+  "evaluation_samples": 258132,
+  "evaluation_days": 2,
+  "evaluation_anomaly_segments": 328,
+  "overlap_clusters": 36,
+  "evaluation_nominal_segments": 769,
+  "channels": {
+    "CADC0872": {
+      "training_samples": 14709,
+      "evaluation_samples": 52110,
+      "clean_samples": 10578,
+      "training_pairs": 10525,
+      "smoke_bytes_per_policy": 56398,
+      "status": "eligible",
+      "active_hours": 16,
+      "nominal_segments": 140,
+      "anomaly_segments": 78,
+      "anomaly_segments_with_pair": 78
+    },
+    "CADC0873": {
+      "training_samples": 15987,
+      "evaluation_samples": 52302,
+      "clean_samples": 14297,
+      "training_pairs": 14219,
+      "smoke_bytes_per_policy": 64290,
+      "status": "eligible",
+      "active_hours": 16,
+      "nominal_segments": 138,
+      "anomaly_segments": 82,
+      "anomaly_segments_with_pair": 82
+    },
+    "CADC0874": {
+      "training_samples": 6896,
+      "evaluation_samples": 51823,
+      "clean_samples": 6599,
+      "training_pairs": 6569,
+      "smoke_bytes_per_policy": 29580,
+      "status": "eligible",
+      "active_hours": 16,
+      "nominal_segments": 32,
+      "anomaly_segments": 63,
+      "anomaly_segments_with_pair": 63
+    },
+    "CADC0884": {
+      "training_samples": 1202,
+      "evaluation_samples": 10608,
+      "clean_samples": 1202,
+      "training_pairs": 1196,
+      "smoke_bytes_per_policy": 6298,
+      "status": "eligible",
+      "active_hours": 17,
+      "nominal_segments": 110,
+      "anomaly_segments": 0,
+      "anomaly_segments_with_pair": 0
+    },
+    "CADC0886": {
+      "training_samples": 373,
+      "evaluation_samples": 0,
+      "status": "training only"
+    },
+    "CADC0888": {
+      "training_samples": 1281,
+      "evaluation_samples": 10359,
+      "clean_samples": 1123,
+      "training_pairs": 1117,
+      "smoke_bytes_per_policy": 5304,
+      "status": "eligible",
+      "active_hours": 17,
+      "nominal_segments": 139,
+      "anomaly_segments": 55,
+      "anomaly_segments_with_pair": 55
+    },
+    "CADC0890": {
+      "training_samples": 549,
+      "evaluation_samples": 0,
+      "status": "training only"
+    },
+    "CADC0892": {
+      "training_samples": 879,
+      "evaluation_samples": 48903,
+      "clean_samples": 852,
+      "training_pairs": 850,
+      "smoke_bytes_per_policy": 3042,
+      "status": "eligible",
+      "active_hours": 15,
+      "nominal_segments": 159,
+      "anomaly_segments": 33,
+      "anomaly_segments_with_pair": 33
+    },
+    "CADC0894": {
+      "training_samples": 3485,
+      "evaluation_samples": 32027,
+      "clean_samples": 3288,
+      "training_pairs": 3281,
+      "smoke_bytes_per_policy": 9126,
+      "status": "eligible",
+      "active_hours": 10,
+      "nominal_segments": 51,
+      "anomaly_segments": 17,
+      "anomaly_segments_with_pair": 17
+    }
+  }
+}
