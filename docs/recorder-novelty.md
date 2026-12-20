@@ -2,6 +2,8 @@
 
 Targeted literature review, 19 December 2026 · [Method note](../paper/recorder.pdf) · [Exploratory results](results/replacement/README.md)
 
+The [subsequent transfer study](results/transfer/README.md) tests the proposed comparisons below. The assessment records the evidence available before that experiment.
+
 ## Assessment
 
 The strongest contribution is a measured tradeoff between isolated evidence and consecutive evidence under the same serialized byte cap. The design makes this tradeoff explicit by protecting a bounded union of overlapping neighborhoods before admitting individual points. The [method note](../paper/recorder.tex) connects this choice to the number of complete receiver inputs and the cost in displaced samples.

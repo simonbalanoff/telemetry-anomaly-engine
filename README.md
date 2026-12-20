@@ -1,6 +1,16 @@
 # Preserving Fault Evidence under Telemetry Budgets
 
-**Simon Balanoff · Causal telemetry retention · Technical report v1.2**
+**Simon Balanoff · Causal telemetry retention**
+
+[Transfer study](paper/transfer.pdf) · [External results and reproduction](docs/results/transfer/README.md) ·
+[Frozen analysis plan](protocols/transfer.md)
+
+The hybrid recorder averaged **83.0%** retention against **78.6%** for
+ranked snapshots on 55 informative SMAP and MSL channels at 1,024 bytes
+per 300 observations. The 95% interval for the difference ranged from
+−2.0 to +11.1 percentage points. The study did not establish superiority.
+
+**Earlier technical report v1.2**
 
 [Read the paper](paper/draft.pdf) · [Results](#results) ·
 [Reproduce](#reproduce) · [LaTeX source](paper/main.tex)

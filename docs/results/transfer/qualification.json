@@ -1,0 +1,1067 @@
+{
+  "sources": {
+    "data.zip": "6084d3ee3906381f2c98aa3773b6b2d77c82413503faa78f962196582e873733",
+    "labels.csv": "057ce2d6c8875982bf4e5404aefea14efdcbce413d80826d2b737c95b59b7539"
+  },
+  "channels": {
+    "P-1": {
+      "mission": "SMAP",
+      "training": 2872,
+      "test": 8505,
+      "intervals": [
+        [
+          2149,
+          2349
+        ],
+        [
+          3539,
+          3779
+        ],
+        [
+          4536,
+          4844
+        ]
+      ],
+      "status": "eligible"
+    },
+    "S-1": {
+      "mission": "SMAP",
+      "training": 2818,
+      "test": 7331,
+      "intervals": [
+        [
+          5300,
+          5747
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-1": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8516,
+      "intervals": [
+        [
+          5000,
+          5030
+        ],
+        [
+          5610,
+          6086
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-2": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8532,
+      "intervals": [
+        [
+          5598,
+          6995
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-3": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8307,
+      "intervals": [
+        [
+          5094,
+          8306
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-4": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8354,
+      "intervals": [
+        [
+          5450,
+          8261
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-5": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8294,
+      "intervals": [
+        [
+          5600,
+          5920
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-6": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8300,
+      "intervals": [
+        [
+          5610,
+          5675
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-7": {
+      "mission": "SMAP",
+      "training": 2769,
+      "test": 8310,
+      "intervals": [
+        [
+          5394,
+          5674
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-8": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8532,
+      "intervals": [
+        [
+          5400,
+          6022
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-9": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8302,
+      "intervals": [
+        [
+          5550,
+          5900
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-10": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8505,
+      "intervals": [
+        [
+          5000,
+          5050
+        ],
+        [
+          5601,
+          5871
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-11": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8514,
+      "intervals": [
+        [
+          5000,
+          5050
+        ],
+        [
+          5614,
+          5857
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-12": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8512,
+      "intervals": [
+        [
+          5000,
+          5050
+        ],
+        [
+          5610,
+          6141
+        ]
+      ],
+      "status": "eligible"
+    },
+    "E-13": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8640,
+      "intervals": [
+        [
+          5309,
+          5410
+        ],
+        [
+          5600,
+          5640
+        ],
+        [
+          6449,
+          6569
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-1": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8640,
+      "intervals": [
+        [
+          4690,
+          4774
+        ]
+      ],
+      "status": "constant training"
+    },
+    "D-1": {
+      "mission": "SMAP",
+      "training": 2849,
+      "test": 8509,
+      "intervals": [
+        [
+          5250,
+          8508
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-2": {
+      "mission": "SMAP",
+      "training": 2821,
+      "test": 8209,
+      "intervals": [],
+      "status": "duplicate labels"
+    },
+    "P-3": {
+      "mission": "SMAP",
+      "training": 2855,
+      "test": 8493,
+      "intervals": [
+        [
+          5401,
+          6736
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-2": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8595,
+      "intervals": [
+        [
+          4319,
+          8536
+        ]
+      ],
+      "status": "constant training"
+    },
+    "D-3": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8640,
+      "intervals": [
+        [
+          5225,
+          8500
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-4": {
+      "mission": "SMAP",
+      "training": 2833,
+      "test": 8473,
+      "intervals": [
+        [
+          5225,
+          8472
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-2": {
+      "mission": "SMAP",
+      "training": 2648,
+      "test": 7914,
+      "intervals": [
+        [
+          4450,
+          4560
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-3": {
+      "mission": "SMAP",
+      "training": 2736,
+      "test": 8205,
+      "intervals": [
+        [
+          4575,
+          4760
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-4": {
+      "mission": "SMAP",
+      "training": 2690,
+      "test": 8080,
+      "intervals": [
+        [
+          4550,
+          4660
+        ]
+      ],
+      "status": "eligible"
+    },
+    "G-1": {
+      "mission": "SMAP",
+      "training": 2820,
+      "test": 8469,
+      "intervals": [
+        [
+          4770,
+          4890
+        ]
+      ],
+      "status": "eligible"
+    },
+    "G-2": {
+      "mission": "SMAP",
+      "training": 2478,
+      "test": 7361,
+      "intervals": [
+        [
+          4030,
+          4070
+        ]
+      ],
+      "status": "constant training"
+    },
+    "D-5": {
+      "mission": "SMAP",
+      "training": 2561,
+      "test": 7628,
+      "intervals": [
+        [
+          4800,
+          4850
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-6": {
+      "mission": "SMAP",
+      "training": 2594,
+      "test": 7884,
+      "intervals": [
+        [
+          4870,
+          4950
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-7": {
+      "mission": "SMAP",
+      "training": 2583,
+      "test": 7642,
+      "intervals": [
+        [
+          4940,
+          7641
+        ]
+      ],
+      "status": "constant training"
+    },
+    "F-1": {
+      "mission": "SMAP",
+      "training": 2869,
+      "test": 8584,
+      "intervals": [
+        [
+          5392,
+          5492
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-4": {
+      "mission": "SMAP",
+      "training": 2609,
+      "test": 7783,
+      "intervals": [
+        [
+          950,
+          1080
+        ],
+        [
+          2150,
+          2350
+        ],
+        [
+          4770,
+          4880
+        ]
+      ],
+      "status": "constant training"
+    },
+    "G-3": {
+      "mission": "SMAP",
+      "training": 2624,
+      "test": 7907,
+      "intervals": [
+        [
+          4200,
+          4250
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-1": {
+      "mission": "SMAP",
+      "training": 2875,
+      "test": 8612,
+      "intervals": [
+        [
+          2399,
+          3898
+        ],
+        [
+          6550,
+          6585
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-2": {
+      "mission": "SMAP",
+      "training": 2855,
+      "test": 8625,
+      "intervals": [
+        [
+          6840,
+          8624
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-8": {
+      "mission": "SMAP",
+      "training": 2602,
+      "test": 7874,
+      "intervals": [
+        [
+          4370,
+          4420
+        ]
+      ],
+      "status": "constant training"
+    },
+    "D-9": {
+      "mission": "SMAP",
+      "training": 2583,
+      "test": 7406,
+      "intervals": [
+        [
+          6250,
+          7405
+        ]
+      ],
+      "status": "constant training"
+    },
+    "F-2": {
+      "mission": "SMAP",
+      "training": 2861,
+      "test": 8626,
+      "intervals": [
+        [
+          5669,
+          8625
+        ]
+      ],
+      "status": "eligible"
+    },
+    "G-4": {
+      "mission": "SMAP",
+      "training": 2551,
+      "test": 7632,
+      "intervals": [
+        [
+          4690,
+          4720
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-3": {
+      "mission": "SMAP",
+      "training": 2876,
+      "test": 8579,
+      "intervals": [
+        [
+          2098,
+          2180
+        ],
+        [
+          5200,
+          5300
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-11": {
+      "mission": "SMAP",
+      "training": 2611,
+      "test": 7431,
+      "intervals": [
+        [
+          4270,
+          4330
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-12": {
+      "mission": "SMAP",
+      "training": 312,
+      "test": 7918,
+      "intervals": [
+        [
+          5178,
+          7917
+        ]
+      ],
+      "status": "constant training"
+    },
+    "B-1": {
+      "mission": "SMAP",
+      "training": 2435,
+      "test": 8044,
+      "intervals": [
+        [
+          5060,
+          5130
+        ]
+      ],
+      "status": "constant training"
+    },
+    "G-6": {
+      "mission": "SMAP",
+      "training": 2881,
+      "test": 8640,
+      "intervals": [
+        [
+          5600,
+          5700
+        ]
+      ],
+      "status": "eligible"
+    },
+    "G-7": {
+      "mission": "SMAP",
+      "training": 2446,
+      "test": 8029,
+      "intervals": [
+        [
+          3650,
+          3750
+        ],
+        [
+          5050,
+          5100
+        ],
+        [
+          7560,
+          7675
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-7": {
+      "mission": "SMAP",
+      "training": 2853,
+      "test": 8071,
+      "intervals": [
+        [
+          4950,
+          6600
+        ]
+      ],
+      "status": "eligible"
+    },
+    "R-1": {
+      "mission": "SMAP",
+      "training": 2874,
+      "test": 7244,
+      "intervals": [
+        [
+          4510,
+          4590
+        ]
+      ],
+      "status": "constant training"
+    },
+    "A-5": {
+      "mission": "SMAP",
+      "training": 705,
+      "test": 4693,
+      "intervals": [
+        [
+          2750,
+          2800
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-6": {
+      "mission": "SMAP",
+      "training": 682,
+      "test": 4453,
+      "intervals": [
+        [
+          1890,
+          1930
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-7": {
+      "mission": "SMAP",
+      "training": 2879,
+      "test": 8631,
+      "intervals": [
+        [
+          6200,
+          8600
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-13": {
+      "mission": "SMAP",
+      "training": 1490,
+      "test": 7663,
+      "intervals": [
+        [
+          5070,
+          5230
+        ]
+      ],
+      "status": "constant training"
+    },
+    "A-8": {
+      "mission": "SMAP",
+      "training": 762,
+      "test": 8375,
+      "intervals": [
+        [
+          4569,
+          8374
+        ]
+      ],
+      "status": "eligible"
+    },
+    "A-9": {
+      "mission": "SMAP",
+      "training": 762,
+      "test": 8434,
+      "intervals": [
+        [
+          4569,
+          8433
+        ]
+      ],
+      "status": "eligible"
+    },
+    "F-3": {
+      "mission": "SMAP",
+      "training": 2880,
+      "test": 8376,
+      "intervals": [
+        [
+          5600,
+          5640
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-6": {
+      "mission": "MSL",
+      "training": 1565,
+      "test": 2049,
+      "intervals": [
+        [
+          1850,
+          2030
+        ]
+      ],
+      "status": "constant training"
+    },
+    "M-1": {
+      "mission": "MSL",
+      "training": 2209,
+      "test": 2277,
+      "intervals": [
+        [
+          1110,
+          2250
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-2": {
+      "mission": "MSL",
+      "training": 2208,
+      "test": 2277,
+      "intervals": [
+        [
+          1110,
+          2250
+        ]
+      ],
+      "status": "eligible"
+    },
+    "S-2": {
+      "mission": "MSL",
+      "training": 926,
+      "test": 1827,
+      "intervals": [
+        [
+          900,
+          910
+        ]
+      ],
+      "status": "constant training"
+    },
+    "P-10": {
+      "mission": "MSL",
+      "training": 4308,
+      "test": 6100,
+      "intervals": [
+        [
+          4590,
+          4720
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-4": {
+      "mission": "MSL",
+      "training": 2272,
+      "test": 2217,
+      "intervals": [
+        [
+          1172,
+          1240
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-5": {
+      "mission": "MSL",
+      "training": 2272,
+      "test": 2218,
+      "intervals": [
+        [
+          1200,
+          1225
+        ]
+      ],
+      "status": "constant training"
+    },
+    "F-7": {
+      "mission": "MSL",
+      "training": 2511,
+      "test": 5054,
+      "intervals": [
+        [
+          1250,
+          1450
+        ],
+        [
+          2670,
+          2790
+        ],
+        [
+          3325,
+          3425
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-3": {
+      "mission": "MSL",
+      "training": 2037,
+      "test": 2127,
+      "intervals": [
+        [
+          1250,
+          1500
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-4": {
+      "mission": "MSL",
+      "training": 2076,
+      "test": 2038,
+      "intervals": [
+        [
+          1250,
+          1500
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-5": {
+      "mission": "MSL",
+      "training": 2032,
+      "test": 2303,
+      "intervals": [
+        [
+          1250,
+          1550
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-15": {
+      "mission": "MSL",
+      "training": 3682,
+      "test": 2856,
+      "intervals": [
+        [
+          1390,
+          1410
+        ]
+      ],
+      "status": "eligible"
+    },
+    "C-1": {
+      "mission": "MSL",
+      "training": 2158,
+      "test": 2264,
+      "intervals": [
+        [
+          550,
+          750
+        ],
+        [
+          2100,
+          2210
+        ]
+      ],
+      "status": "eligible"
+    },
+    "C-2": {
+      "mission": "MSL",
+      "training": 764,
+      "test": 2051,
+      "intervals": [
+        [
+          290,
+          390
+        ],
+        [
+          1540,
+          1575
+        ]
+      ],
+      "status": "constant training"
+    },
+    "T-12": {
+      "mission": "MSL",
+      "training": 1145,
+      "test": 2430,
+      "intervals": [
+        [
+          630,
+          750
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-13": {
+      "mission": "MSL",
+      "training": 1145,
+      "test": 2430,
+      "intervals": [
+        [
+          690,
+          790
+        ],
+        [
+          1900,
+          2050
+        ]
+      ],
+      "status": "eligible"
+    },
+    "F-4": {
+      "mission": "MSL",
+      "training": 2244,
+      "test": 3422,
+      "intervals": [
+        [
+          2700,
+          2770
+        ]
+      ],
+      "status": "eligible"
+    },
+    "F-5": {
+      "mission": "MSL",
+      "training": 2598,
+      "test": 3922,
+      "intervals": [
+        [
+          3550,
+          3700
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-14": {
+      "mission": "MSL",
+      "training": 3675,
+      "test": 2625,
+      "intervals": [
+        [
+          1630,
+          1650
+        ],
+        [
+          1800,
+          2000
+        ]
+      ],
+      "status": "constant training"
+    },
+    "T-9": {
+      "mission": "MSL",
+      "training": 439,
+      "test": 1096,
+      "intervals": [
+        [
+          780,
+          810
+        ],
+        [
+          890,
+          970
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-14": {
+      "mission": "MSL",
+      "training": 2880,
+      "test": 6100,
+      "intervals": [
+        [
+          4575,
+          4755
+        ]
+      ],
+      "status": "eligible"
+    },
+    "T-8": {
+      "mission": "MSL",
+      "training": 748,
+      "test": 1519,
+      "intervals": [
+        [
+          870,
+          930
+        ],
+        [
+          1330,
+          1370
+        ]
+      ],
+      "status": "eligible"
+    },
+    "P-11": {
+      "mission": "MSL",
+      "training": 3969,
+      "test": 3535,
+      "intervals": [
+        [
+          1238,
+          1344
+        ],
+        [
+          1778,
+          1898
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-15": {
+      "mission": "MSL",
+      "training": 2074,
+      "test": 2158,
+      "intervals": [
+        [
+          1500,
+          2140
+        ]
+      ],
+      "status": "eligible"
+    },
+    "D-16": {
+      "mission": "MSL",
+      "training": 1451,
+      "test": 2191,
+      "intervals": [
+        [
+          600,
+          1250
+        ]
+      ],
+      "status": "eligible"
+    },
+    "M-7": {
+      "mission": "MSL",
+      "training": 1587,
+      "test": 2156,
+      "intervals": [
+        [
+          940,
+          1040
+        ]
+      ],
+      "status": "eligible"
+    },
+    "F-8": {
+      "mission": "MSL",
+      "training": 3342,
+      "test": 2487,
+      "intervals": [
+        [
+          1950,
+          2486
+        ]
+      ],
+      "status": "eligible"
+    }
+  }
+}

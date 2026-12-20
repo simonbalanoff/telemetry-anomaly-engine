@@ -3,7 +3,7 @@
 **Exploratory follow-up.** The frozen [OPS-SAT comparison](../opssat.md)
 motivated this design. The same seven channels and two days of June data
 were reused. The new result measures a tradeoff on an observed archive.
-Independent validation of the new recorder is still outstanding.
+The subsequent [SMAP and MSL transfer study](../transfer/README.md) evaluates this recorder on processed, indexed telemetry.
 
 At 1,024 bytes per active channel-hour, keeping seven-sample windows around
 large changes cost three forecast hits compared with ranking individual

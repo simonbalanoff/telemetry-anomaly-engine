@@ -1,4 +1,4 @@
-.PHONY: pdf preview check-preview clean recorder
+.PHONY: pdf preview check-preview clean recorder transfer
 
 pdf:
 	mkdir -p build
@@ -17,3 +17,8 @@ recorder:
 	mkdir -p build
 	tectonic --keep-logs --outdir build recorder.tex
 	cp build/recorder.pdf recorder.pdf
+
+transfer:
+	mkdir -p build
+	tectonic --keep-logs --outdir build transfer.tex
+	cp build/transfer.pdf transfer.pdf

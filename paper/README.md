@@ -1,4 +1,8 @@
-# Research report
+# Research reports
+
+[Transfer study](transfer.pdf) · [Source](transfer.tex) · [Protocol](../protocols/transfer.md) · [Results and build instructions](../docs/results/transfer/README.md)
+
+The seven-page follow-up covers the protected-window recorder, OPS-SAT ablations and the SMAP and MSL transfer test. Build it with `make -C paper transfer` from the root. The earlier report below retains its original snapshot.
 
 **Preserving Fault Evidence under Telemetry Budgets: Causal Retention and Receiver Requirements**
 
