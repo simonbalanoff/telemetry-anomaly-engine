@@ -1,5 +1,15 @@
 # Research reports
 
+**[Consolidated research paper](consolidated.pdf)** · [PHM abstract](abstract-phm.pdf) ·
+[Evidence audit](audit.md) · [Reproduction guide](../REPRODUCE.md)
+
+The [follow-up analysis](../docs/results/followup/README.md) explains the
+46 channel ties, decomposes alarm fragmentation and reports robustness,
+native-time GOES instrument results and performance measurements.
+The primary transfer comparison remains inconclusive.
+
+[Independent calculations and sensitivity checks](../docs/results/audit/README.md) · [Practice defense](defense.md) · [Reference checks](reference-checks.md)
+
 [Transfer study](transfer.pdf) · [Source](transfer.tex) · [Protocol](../protocols/transfer.md) · [Results and build instructions](../docs/results/transfer/README.md)
 
 The seven-page follow-up covers the protected-window recorder, OPS-SAT ablations and the SMAP and MSL transfer test. Build it with `make -C paper transfer` from the root. The earlier report below retains its original snapshot.

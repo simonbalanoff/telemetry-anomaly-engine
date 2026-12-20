@@ -1,0 +1,612 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,xcolor}
+\definecolor{ink}{HTML}{152E46}
+\definecolor{sea}{HTML}{00766D}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=ink]{hyperref}
+\hypersetup{pdftitle={Preserving Diagnostic Evidence Under Bandwidth Constraints: A Context-Aware Approach to Spacecraft Telemetry Retention},pdfauthor={Simon Balanoff}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1.}\enspace}
+\newcommand{\fig}[1]{\includegraphics[width=\linewidth]{../docs/results/transfer/#1.pdf}}
+\newcommand{\captiontext}[1]{{\small\color{ink}#1\par}}
+\begin{document}
+{\small\color{sea} TELEMETRY RETENTION \hfill CONSOLIDATED REPORT \quad 20 DECEMBER 2026}
+\hrule
+\vspace{12pt}
+{\Large\bfseries\color{ink} Preserving Diagnostic Evidence Under Bandwidth Constraints: A Context-Aware Approach to Spacecraft Telemetry Retention\par}
+{\large Simon Balanoff \quad\small Independent Researcher\par}
+\section*{Abstract}
+How should a recorder divide a small packet between isolated measurements
+and complete neighborhoods when its downstream detector is unknown?
+We combine ranked observations with protected seven-sample windows and
+derive bounds on available inputs and displacement. We analyze design
+choices on OPS-SAT, then freeze the method and compare eight policies on
+404,406 released SMAP and Mars Science Laboratory observations. Of 64
+eligible channels, 55 had evidence that at least one full-stream receiver
+could recover. At 1,024 bytes per 300 observations the mixed policy
+preserved 83.0\% of recoverable intervals on a channel-balanced measure,
+compared with 78.6\% for ranked snapshots. The paired difference of
+4.4 percentage points had a 95\% bootstrap interval from $-2.0$ to
+$11.1$ points. The mixed policy led on eight channels and fell behind
+on one, with 46 ties. \textbf{Superiority over ranked snapshots was
+not established under the frozen decision rule.} Of 46 ties, 28 concealed differences in retained positive
+endpoints. Sparse recording also split off-label forecast episodes.
+These findings motivate evaluating receiver inputs and alarm grouping
+alongside interval hits.
+
+\section{Decision problem and prior work}
+A scalar threshold can operate on one measurement. A one-step forecast
+needs a pair, while a comparison between two short averages needs a
+sequence. After compression, a missing neighbor can prevent a receiver
+from evaluating even a perfectly preserved peak. We measure whether
+the receiver still has its exact inputs for a decision it made on the
+full archive. All policies transmit original values.
+
+Flight systems already rank waveform snapshots and retain periodic
+background data [1]. Anomaly-aware electrical sampling preserves
+blocks around unusual events [2]. Windowed trajectory simplification
+replaces low-priority points [3], and triangle methods rank local
+geometry [4]. Earlier work also evaluates downstream detection under
+lossy reduction [5]. Our question concerns the allocation between
+overlapping windows and individual points at equal wire cost. We
+compare this allocation with operational adaptations of prior ideas.
+The contribution is the selection analysis and transfer experiment.
+Priority replacement and event-triggered capture are established methods.
+
+\newpage
+\section{How prior experiments shaped the comparison}
+\lead{Common budgets can conceal different costs}
+Our first development study used native observations from ESA Mission1
+[11]. At a cap of 1,024 bytes per active hour, an adaptive trigger
+with background capture preserved principal-component receiver evidence
+for all 11 eligible evaluation anomalies, spending 6.30 MiB.
+Uniform sampling kept evidence for five and spent 25.04 MiB.
+A threshold-only recorder kept ten at 0.81 MiB. The same maximum
+packet length therefore allowed very different actual expenditures.
+These observations motivated explicit packet completion in later studies.
+
+\lead{An empty evaluation}
+A fixed Mission2 study selected a complete group of six numerical target
+channels (86--91) using metadata. Across 3,675,510 evaluation observations
+there were 25 rare nominal event IDs and no eligible anomaly. Neither
+a hit rate nor a paired effect could be estimated. A later label-informed
+exploration considered eight groups sharing six anomalies. Five of
+those six were recoverable by the full-stream forecast receiver. A
+flatline detector developed after inspecting the sixth event is excluded
+from confirmatory evidence. The two studies show why we report the
+full-stream denominator before interpreting a recorder score.
+
+\lead{Equal expenditure}
+For each active epoch a common reservoir of up to $K$ observations
+supplies a seeded random ordering. Each policy appends unseen timestamps
+from this list until full. The reservoir contains exactly $\min(n,K)$
+distinct samples after $n$ arrivals. Its union with any valid selection
+therefore suffices to meet this count. The completed arms have identical
+serialized expenditure. This operation changes the comparison for a
+policy that otherwise leaves many slots vacant. We measure the number
+of records before and after completion.
+
+\lead{Initial frozen OPS-SAT experiment}
+On two June days of OPS-SAT [6], a detector fixed on pre-June data
+flagged 212 of 328 annotated anomalous segments. At 1,024 bytes per
+active channel-hour a first-arrival adaptive recorder with paired
+background capture kept 108 of 212, compared with 13 for the primary
+capped swinging-door control. The secondary local interpolation
+control kept 211. Paired and singleton backgrounds kept the same
+segments. These observations motivated a different allocation rule.
+The later OPS-SAT comparisons use these same data for development.
+They are separated below from the transfer test on two other missions.
+
+\newpage
+\section{A priority recorder with protected windows}
+In a channel epoch with budget $B$, a 34-byte header and 20-byte scalar
+binary64 records give $K=\lfloor(B-34)/20\rfloor$ slots. Reserve the first
+observation in each occupied stratum among $M=\max(1,\lfloor K/10\rfloor)$ equal
+time strata. For training scale $\sigma>0$ and ordered samples $(t_i,x_i)$,
+compute change $g_i$ and local interpolation error $e_i$,
+\[
+ g_i=\frac{|x_i-x_{i-1}|}{\sigma},\qquad
+ e_i=\frac{|x_i-x_{i-1}-\lambda_i(x_{i+1}-x_{i-1})|}{\sigma},
+ \qquad\lambda_i=\frac{t_i-t_{i-1}}{t_{i+1}-t_{i-1}}.
+\]
+A qualifying center exceeds the training 99.9th percentile of change.
+First changes and changes after a gap over 150 seconds are zero.
+The original neighbors remain fixed. On regular scalar data the residual
+ranks the same candidates as local triangle area. At a sustained step
+both bracketing samples receive half the standardized jump magnitude.
+
+\hrule
+\smallskip
+\lead{Algorithm 1} Hybrid selection within one epoch
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item Update coverage and a seven-sample queue. Clear the queue at epoch
+boundaries and gaps over 150 seconds.
+\item On arrival $k$, offer interior point $k-1$ with priority $e_{k-1}$.
+When the queue is full, offer its window if center $i=k-3$ qualifies,
+with priority $g_i+e_i$. Keep the best $K$ of each type, earlier on ties.
+\item At close, initialize protected set $U=\varnothing$. In descending
+priority order, admit each whole window $W$ if
+$|U\cup W|\le C=\min(K-M,\max(7,\lfloor3K/5\rfloor))$.
+\item Combine coverage and $U$. Add ranked points while space remains.
+Identify samples by timestamp and emit in time order.
+\end{enumerate}
+\hrule
+\smallskip
+\lead{Guarantees} Coverage and protected samples occupy at most $M+C\le K$
+slots. Later additions stop at $K$, so bytes never exceed $B$.
+The two scores require one and three subsequent arrivals respectively
+before admission. Final commitment waits for epoch close. The heaps use
+$O(K)$ scalar storage and $O(\log(K+1))$ time per arrival. Copying the
+protected set for each candidate in Python can make closing quadratic.
+
+For a receiver requiring $m$ consecutive inputs, a selected run of length
+$\ell$ supplies $\max(0,\ell-m+1)$ endpoints. Sum over runs separated by
+missing indices or gaps. Each of the $c$ runs of $U$ contains at least
+seven samples. For $m\le7$ the recorder therefore supplies at least
+$|U|-(m-1)c$ endpoints. Under identical completion, promotion of $q$
+previously absent samples displaces exactly $q$ others because the
+remaining priority order is unchanged. Each displacement can invalidate
+at most $m$ endpoints. Neither bound guarantees a positive decision.
+
+\newpage
+\section{Development on OPS-SAT}
+The design followed inspection of the earlier OPS-SAT experiment [6].
+That experiment's paired recorder kept 108 of 212 recoverable forecast
+segments. Point ranking kept 211. The replacement design allows late
+candidates to displace earlier ones. We replayed seven channels and
+328 annotated anomalous segments from the same two June days, using
+pre-June calibration and 107 active channel-hours. This stage is
+exploratory. The original report remains a separate record of the
+earlier experiment.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Policy or single change & Forecast & Level & Shift & Persistent\\
+Recoverable segments & 212&44&90&88\\
+\midrule
+\textbf{Hybrid} &\textbf{208}&\textbf{42}&\textbf{71}&\textbf{79}\\
+Three samples &211&42&7&12\\
+Five samples &208&42&40&81\\
+Eleven samples &207&42&57&71\\
+30\% context &211&42&42&60\\
+90\% context &180&42&83&82\\
+Change priority only &208&42&72&77\\
+Residual priority only &208&42&71&81\\
+Earliest windows &205&42&37&47\\
+Charge each window in full &208&42&66&76\\
+Remove coverage &208&42&71&79\\
+Disable windows &211&42&3&3\\
+\midrule
+Ranked snapshots &170&42&83&82\\
+Point ranking &211&42&3&3\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captiontext{\textbf{Table 1.} Development hits at 1,024 bytes per channel-hour.
+All arms used 108,498 bytes. Window charges affect the quota only.
+Identical timestamps are serialized once. Columns can share events.}
+
+\lead{Where the tradeoff appears}
+Raising the quota from 30\% to 90\% gained 41 shift segments and
+22 persistent segments while losing 31 forecast segments. Protecting
+three samples rarely supplied a complete five-sample decision.
+Increasing width beyond seven reduced shift retention on these data.
+Overlap accounting gained five shift and three persistent hits.
+Residual-only ranking matched or exceeded the sum here. These results
+provide little reason to claim optimal weights or window size.
+
+\lead{Choice for transfer}
+We retained the original seven-sample, 60\% hybrid and chose ranked
+snapshots as the primary comparator. Snapshots were stronger on both
+five-sample receivers here. The transfer study asks whether preserving
+space for individual points improves performance averaged across
+receiver requirements.
+
+\newpage
+\section{External test and statistical plan}
+\lead{Population} We used Telemanom [7,8]. Qualification inspected
+training targets, test array headers and annotations. We excluded
+16 constant training targets and one SMAP channel with conflicting
+label rows. We kept 42 SMAP and 22 Mars Science Laboratory (MSL)
+channels, with 54 and 29 labeled intervals respectively. The released
+target is the first column. Commands are unused. The publisher removed
+timestamps and scaled values using test extrema. Each row receives
+a synthetic 12-second increment solely to put 300 observations in an
+epoch. No physical throughput or native timing claim follows.
+
+\lead{Receivers} Fit moments and thresholds per channel on the separate
+training split, starting test streams afresh. Use absolute standardized
+level, absolute standardized ridge AR(1) forecast error with penalty
+0.001 per training pair, the absolute difference between means of the
+first three and last two observations of a five-sample window, and the
+second largest of four consecutive forecast errors. A positive score
+strictly exceeds its own training 99.9th percentile. For each receiver,
+a recoverable interval contains a positive full-stream endpoint.
+A retained hit needs one such endpoint and every original input, which
+may precede the interval or cross an epoch boundary. Use inclusive
+zero-based labels. No interpolation supplies missing evidence.
+
+\lead{Controls and spending} Snapshots use the hybrid's trigger, ranking
+and coverage, with the remaining quota available for complete windows.
+Blocks take early qualifying windows and periodic background points.
+Scalar SQUISH protects endpoints and adds deleted priority to adjacent
+vertices [3]. Delta compares with the last admitted value [9].
+Additional controls use local error, uniform time strata and reservoir
+sampling [10]. Fill unused slots from a shared shuffled reservoir to
+$\min(n,K)$ records for $n$ arrivals. Average over seeds 0, 1 and 2.
+Every completed packet was decoded and checked against source samples.
+The 256, 512 and 1,024 byte caps fit 11, 23 and 49 records.
+Per-policy totals were 350,266, 681,126 and 1,395,666 bytes per seed.
+
+\lead{Primary estimand} For channel $j$, let $D_j$ contain the receivers
+with at least one recoverable interval. If $R_{jd}$ is that count and
+$H_{jds}(a)$ counts retained intervals for policy $a$ and seed $s$, define
+\[
+ z_j(a)=\frac{1}{3|D_j|}\sum_{d\in D_j}\sum_{s=0}^{2}
+ \frac{H_{jds}(a)}{R_{jd}} .
+\]
+Compare mean paired differences in $z_j$ for hybrid versus snapshots at
+1,024 bytes over channels with nonempty $D_j$. The local freeze required
+a positive 95\% percentile interval (20,000 channel resamples), more
+wins than losses and a two-sided exact sign test below 0.05 excluding
+ties. Other results are descriptive. The plan and code were hashed
+before test scoring, without external registration.
+
+\newpage
+\section{Results on SMAP and MSL}
+At least one receiver flagged 63 of 83 labeled intervals. Seven SMAP
+and two MSL channels had no recoverable interval. All 64 channels
+contributed to the byte totals. The remaining 55 contributed to the
+conditional primary analysis.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Cohort & Hybrid & Snapshots & Difference [95\% interval] & W/L/T & Sign $p$\\
+\midrule
+SMAP &85.5&83.8& $+1.7\ [-6.9,10.0]$ &4/1/30&0.375\\
+MSL &78.8&69.6& $+9.2\ [1.3,21.3]$ &4/0/16&0.125\\
+Pooled &83.0&78.6& $+4.4\ [-2.0,11.1]$ &8/1/46&0.0391\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captiontext{\textbf{Table 2.} Mean channel scores in percent and paired
+differences in percentage points at 1,024 bytes. W/L/T counts hybrid
+wins, losses and ties. Only the pooled row tests the primary claim.}
+
+\fig{effects}
+\captiontext{\textbf{Figure 1.} All nine nonzero paired differences.
+Each channel receives equal weight, even when a single interval and
+receiver determine its score.}
+
+The sign test uses nine informative directions. The interval for the
+mean also reflects their magnitudes, including a complete loss on E-8.
+These tests answer different questions. The interval includes zero,
+so the prespecified superiority criterion failed.
+
+\fig{budgets}
+\captiontext{\textbf{Figure 2.} Channel-balanced retention at each byte cap.
+Hybrid had the highest observed mean at all three caps. The paired
+interval against snapshots included zero at every cap.}
+
+\newpage
+\section{Receiver dependence and implications}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & Forecast & Level & Shift & Persistent & Before fill\\
+Recoverable intervals & 48 & 35 & 49 & 46 & records\\
+\midrule
+Hybrid &48&33&45&38&67,433\\
+Snapshots &46.3&33&44&32&10,319\\
+Blocks &45&33&42&32&66,314\\
+Linear &48&32&19&26&67,427\\
+SQUISH &43&34&8&17&67,439\\
+Delta &28.3&30&7&7&10,845\\
+Reservoir &13.3&26.7&1.7&2.7&67,439\\
+Uniform &4.3&26&1.3&2&66,074\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captiontext{\textbf{Table 3.} Pooled interval counts averaged over three seeds
+at 1,024 bytes. Each policy transmitted 67,439 samples after completion.
+These counts weight intervals differently from the channel means.}
+
+\lead{Which evidence survived}
+Both the hybrid and point ranking preserved all 48 recoverable forecast
+intervals. The hybrid retained 26 more shift intervals and 12 more
+persistent intervals. SQUISH preserved one more level interval than
+the hybrid. The nearest competitor, snapshots, relied on completion
+for 57,120 records. This comparison therefore tests the value of
+spending residual capacity deliberately against a shared random fill.
+It cannot isolate a benefit of any one priority term.
+
+\lead{Alarm burden}
+At the primary cap, the hybrid retained 403 forecast, 302 level, 159
+shift and 228 persistent off-label episodes. The full stream had
+156, 94, 177 and 179 respectively. We split episodes when positive
+endpoints are over 25 indices apart. Removing intermediate positives
+can fragment a long episode. Off-label episodes need operational review
+before interpreting them as false alarms. Retention alone cannot
+establish that a receiver is useful in flight.
+
+\lead{Limits and conclusion}
+The conditional metric excludes evidence absent even on the full stream.
+Related channels may share incidents, weakening independence assumptions
+behind both uncertainty calculations. Two processed mission archives
+provide little information about the distribution of future missions.
+Reserving contiguous
+inputs can preserve multi-sample decisions that point ranking loses.
+The following analyses examine the ties and the operational burden.
+
+\newpage
+\section{Why the policies tied}
+All results from here onward are descriptive follow-up analyses. We
+kept the transfer settings fixed. The unit of a hit is an annotated
+interval, while the raw evidence is a set of positive endpoints inside
+it. Two methods can retain different endpoints yet earn the same
+credit.
+
+\includegraphics[width=\linewidth]{../docs/results/followup/diagnostics.pdf}
+\captiontext{\textbf{Figure 3.} A. Of 46 tied channels, 37 achieved perfect
+retention and seven preserved no hits. B. Increasing the allowed gap
+between successive off-label positives reduces fragmentation. The
+original rule uses 25 indices.}
+
+\lead{Agreement on intervals}
+All 46 ties correspond to identical retained interval IDs per receiver
+and completion seed. None arose through cancellation across receivers.
+On the seven zero-score channels, only one receiver generated
+recoverable evidence per channel. Five used persistent forecast error
+and two used mean shift. Each channel had only two or three positive
+endpoints inside labels, 17 in total. All required five samples.
+The two partial ties were T-2 and M-2. Nine other channels had no
+full-stream hit and were excluded from the comparison.
+
+\lead{Disagreement within intervals}
+We intersected the positive labeled endpoint sets of the two recorders
+for each receiver and seed. In 28 of the 46 ties a set differed at
+least once. Perfect interval scores can therefore conceal a change
+in the location or amount of available evidence. A follow-up study
+could specify the number of retained positives, time to first hit
+and the availability of multiple consecutive decisions in advance.
+
+\lead{Alarm accounting}
+Consecutive off-label positives belong to one episode when their
+separation is at most the chosen gap. Because retained positives form
+a subset, each retained episode has one full-stream parent. If $F$
+is the full count, $L$ counts parents with no retained positive,
+and $E$ counts surviving pieces beyond the first per parent,
+then the retained count is $F-L+E$. For forecasts this gives
+$156-9+256=403$, despite retaining just 2,618 of 21,350 positives.
+The higher count reflects fragmentation. It cannot establish an
+increase in false detections or the number of operator interventions.
+
+\newpage
+\section{Sensitivity and receiver-side grouping}
+\lead{Independent calculation}
+A separate batch implementation read the raw Telemanom arrays,
+fit scalar ridge coefficients using centered covariance, ranked
+points and windows by sorting, and reconstructed endpoint eligibility
+by indexing the original rows. It reproduced the full-stream hit sets,
+both primary policies' hit sets and off-label counts for all three
+seeds, and the paired results in Table 2. These checks share the
+released inputs, evaluation definitions and machine. They do not
+constitute an external replication.
+
+\lead{Channel influence}
+The median paired difference was zero. Omitting each of the 55
+informative channels in turn left the mean difference between
+$+2.62$ and $+6.33$ percentage points. The smallest estimate followed
+removal of A-8 or T-8. Only removal of E-8 placed the entire
+percentile interval above zero. We retain E-8 in the primary analysis.
+Omitting any winning channel raised the sign-test probability to
+0.0703. These checks describe dependence on a few discordant channels.
+
+\lead{Reservoir completion}
+With seeds 0 through 29, the hybrid scored 83.03\% throughout.
+Snapshots ranged from 74.39\% to 79.85\%, averaging 78.06\%.
+Disabling fill left snapshots at 72.58\% on only 10,319 records,
+compared with 67,433 for the hybrid. This last diagnostic has
+unequal costs. The extra seeds reuse the same events.
+
+\lead{Alarm grouping without access to labels}
+A receiver starts an episode when the gap since the previous flag
+exceeds a specified number of original sample positions. We grouped
+all flags per channel before consulting labels. Table 4 compares
+keeping the entire history within each episode with showing only
+its first flag. Counts therefore differ from Figure 3, where the
+analysis excluded labeled flags before grouping.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Gap & Forecast episodes & Starts outside labels & All flags & First only\\
+\midrule
+25 & 641 & 398 & 48 & 48\\
+30 & 571 & 365 & 48 & 48\\
+35 & 514 & 333 & 48 & 47\\
+75 & 285 & 193 & 48 & 46\\
+150 & 148 & 98 & 48 & 41\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captiontext{\textbf{Table 4.} Hybrid at the primary cap. The last two
+columns count labeled forecast intervals visible to an operator
+under the two display rules.}
+
+At 30 positions, first-flag coverage was unchanged across all four
+receivers. This retrospective example supports testing grouped
+notifications with accessible histories. It does not establish a safe
+delay or the workload of operators on a live mission.
+
+\newpage
+\section{Robustness and a native-time instrument example}
+\lead{Stress design}
+Starting with the same 64 released test channels, we applied four
+separate perturbations without refitting. Gaussian noise had standard
+deviation 5\% of each training scale. Independent row removal used
+probability 0.10. Half cadence kept even indices. Timing jitter replaced
+12-second synthetic steps with uniformly sampled integer steps of
+6--18 seconds. Each random stress used one deterministic realization
+per channel. Original labels stayed attached to surviving rows.
+Dropped samples were unavailable before both capture and scoring.
+Windows used consecutive surviving arrivals subject to the gap rule.
+A slower arrival rate also buys more slots per observation.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Condition & Forecast & Level & Shift & Persistent & Off-label AR\\
+\midrule
+Original &48/48&33/35&45/49&38/46&2,618\\
+Noise &47/48&34/35&45/48&39/45&4,413\\
+Missing rows &48/48&33/35&46/49&38/45&2,818\\
+Half cadence &45/45&29/30&43/49&37/42&3,438\\
+Timing jitter &48/48&33/35&43/49&38/46&2,334\\
+\bottomrule
+\end{tabular}
+\end{center}
+\captiontext{\textbf{Table 5.} Hybrid hits at 1,024 bytes among intervals
+recoverable by the same receiver in both the original and changed
+stream. The last column counts retained off-label forecast endpoints.}
+
+Noise raised the full-stream off-label forecast count from 21,350 to
+38,041. More labeled hits after perturbation can also result from
+threshold crossings caused by the perturbation. Even a common interval
+need not be hit at the same endpoint. The trials measure sensitivity
+to specific perturbations and do not estimate a distribution of
+real-world error rates.
+
+\lead{GOES-18}
+We replayed NOAA's one-minute 0.1--0.8 nm X-ray flux product [12]
+on its published timestamps, using half-open flare intervals so
+touching events do not share endpoints. The archive spans December
+13--20, 2026 UTC. The first 2,892 samples before December 15 at
+07:00 UTC contained 14 flares excluded from fitting. The remaining
+7,184 samples covered 15 events. The hybrid retained seven of seven
+recoverable forecast events, four of four shifts and five of six
+persistent events at each of 256, 512 and 1,024 bytes per active hour.
+The level detector had no recoverable event. At 256 bytes snapshots
+retained six, four and five respectively. These events are physical
+solar phenomena annotated from related flux data, so this is an
+instrument example with native published timing. It provides no
+additional independent spacecraft-fault validation.
+
+\newpage
+\section{Implementation and operational limits}
+The original code constructs a temporary union with the protected
+timestamp set for every window. With a quota proportional to capacity
+this can copy a quadratic number of entries. In the optimized variant,
+form $D=W\setminus U$ using seven membership checks. Test
+$|U|+|D|\le C$ and update only on acceptance. The disjoint union of
+$U$ and $D$ equals $U\cup W$, so the test and accepted state agree
+by induction. All reason flags are still combined on overlapping
+samples. Expected closing work for scalar samples is now
+$O(K\log(K+1))$, dominated by sorting. Working storage stays $O(K)$.
+
+\includegraphics[width=\linewidth]{../docs/results/followup/timing.pdf}
+\captiontext{\textbf{Figure 4.} Single-process CPU time on an Apple M2 Max.
+Both axes are logarithmic. Each synthetic epoch supplies $K$ disjoint
+qualifying windows in $7K$ samples. Timings are medians of nine trials
+after warm-up. The closing call includes the serialization check.}
+
+At 49 slots the original and optimized medians were 0.090 and 0.092 ms
+for closing and 0.914 and 0.897 ms overall. At 4,096 slots the close
+fell from 48.93 to 7.42 ms and total time from 120.89 to 84.75 ms.
+Separately traced peak Python allocations were 98,266 bytes at 49 slots
+and 8,374,729 bytes at 4,096 for both versions. These measurements
+exclude the experimental reservoir and downstream analysis. They
+are neither flight-hardware timings nor bounds on process memory.
+The optimized recorder matched all 192 archived hybrid packet-stream
+hashes at the primary cap across 64 channels and three seeds.
+
+\section*{Conclusion}
+A complete neighborhood ensures that a short-window detector has
+inputs. It cannot ensure that the detector will fire. With matched
+wire cost, a mixed allocation retained substantially more shift
+evidence than point ranking on the two processed mission archives.
+The advantage over ranked snapshots remains uncertain. Before choosing
+a recorder for operations, a mission should assess endpoint coverage,
+alarm grouping and processor limits on its own native-time data with
+reviewed incident and false-alarm labels.
+
+\newpage
+\section*{Reproducibility}
+The plan and code hashes are in
+\path{protocols/transfer.md} and \path{protocols/transfer.lock.json}.
+The archived qualification manifest, per-channel models, event hits,
+packet digests and summary tables are in \texttt{docs/results/transfer/}.
+The accompanying guide supplies data locations and commands.
+Development and external replay each reproduced byte-identical compressed
+result archives under a second worker count. This checks repeatability
+on the same inputs. It adds no independent observations.
+
+\lead{Implementation scope}
+The experiments use Python 3.12.2, NumPy 2.5.4 and pandas 2.2.3.
+The wire cost excludes transport overhead and working memory. The
+simulator uses annotation masks for scoring, and for excluding labeled
+OPS-SAT training anomalies. Telemanom training uses the full released
+training split. No test label enters recorder admission. The analysis
+is conditional on the released normalization, labels and order.
+The method note supplies proofs and a greedy counterexample.
+The post-study scripts and results are under \path{python/followup/}
+and \path{docs/results/followup/}.
+
+\section*{References}
+\small
+[1] J. Sou\v{c}ek et al. (2021).
+\href{https://doi.org/10.1051/0004-6361/202140948}{Solar Orbiter Radio and Plasma Waves -- Time Domain Sampler: In-flight performance and first results.}
+\emph{Astronomy \& Astrophysics} 656, A26.
+
+[2] K. R. Sahasranand et al. (2022).
+\href{https://doi.org/10.1109/TSG.2022.3150405}{Anomaly-Aware Adaptive Sampling for Electrical Signal Compression.}
+\emph{IEEE Transactions on Smart Grid} 13, 2185--2196.
+
+[3] G. Dejaegere and M. Sakr (2024).
+\href{https://ceur-ws.org/Vol-3651/BMDA-11.pdf}{New algorithms for the simplification of multiple trajectories under bandwidth constraints.}
+EDBT/ICDT Workshops.
+
+[4] S. Steinarsson (2013).
+\href{https://ggalmazor.com/assets/SS_MSthesis.pdf}{Downsampling Time Series for Visual Representation.}
+University of Iceland, master's thesis.
+
+[5] G. Hollmig et al. (2017).
+\href{https://doi.org/10.1016/j.is.2016.11.001}{An evaluation of combinations of lossy compression and change-detection approaches for time-series data.}
+\emph{Information Systems} 65, 65--77.
+
+[6] B. Ruszczak (2024).
+\href{https://zenodo.org/records/15108715}{OPSSAT-AD anomaly detection dataset for satellite telemetry.}
+Zenodo, record 15108715.
+
+[7] K. Hundman et al. (2018).
+\href{https://doi.org/10.1145/3219819.3219845}{Detecting Spacecraft Anomalies Using LSTMs and Nonparametric Dynamic Thresholding.}
+KDD, 387--395.
+
+[8] K. Hundman et al.
+\href{https://github.com/khundman/telemanom}{Telemanom data documentation and labels}.
+\href{https://www.kaggle.com/datasets/patrickfleith/nasa-anomaly-detection-dataset-smap-msl}{SMAP and MSL archive mirrored by P. Fleith}.
+
+[9] M. Mi\'{s}kowicz (2006).
+\href{https://doi.org/10.3390/s6010049}{Send-On-Delta Concept: An Event-Based Data Reporting Strategy.}
+\emph{Sensors} 6, 49--63.
+
+[10] J. S. Vitter (1985).
+\href{https://doi.org/10.1145/3147.3165}{Random Sampling with a Reservoir.}
+\emph{ACM Transactions on Mathematical Software} 11, 37--57.
+
+[11] G. De Canio, K. Kotowski and C. Haskamp (2025).
+\href{https://zenodo.org/records/15237121}{ESA Anomaly Dataset}. Zenodo, record 15237121.
+
+[12] NOAA Space Weather Prediction Center.
+\href{https://www.swpc.noaa.gov/products/goes-x-ray-flux}{GOES X-ray flux and event definitions}.
+\href{https://services.swpc.noaa.gov/json/goes/primary/}{Primary data products}, captured December 20, 2026.
+\end{document}

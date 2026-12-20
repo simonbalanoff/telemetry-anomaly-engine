@@ -1,5 +1,15 @@
 # Preserving Fault Evidence under Telemetry Budgets
 
+**[Consolidated research paper](paper/consolidated.pdf)** · [PHM abstract](paper/abstract-phm.pdf) ·
+[Evidence audit](paper/audit.md) · [Reproduction guide](REPRODUCE.md)
+
+The [follow-up analysis](docs/results/followup/README.md) explains the
+46 channel ties, decomposes alarm fragmentation and reports robustness,
+native-time GOES instrument results and performance measurements.
+The primary transfer comparison remains inconclusive.
+
+[Independent calculations and sensitivity checks](docs/results/audit/README.md) · [Practice defense](paper/defense.md) · [Reference checks](paper/reference-checks.md)
+
 **Simon Balanoff · Causal telemetry retention**
 
 [Transfer study](paper/transfer.pdf) · [External results and reproduction](docs/results/transfer/README.md) ·

@@ -22,3 +22,15 @@ transfer:
 	mkdir -p build
 	tectonic --keep-logs --outdir build transfer.tex
 	cp build/transfer.pdf transfer.pdf
+
+.PHONY: consolidated abstract
+
+consolidated:
+	mkdir -p build
+	tectonic --keep-logs --outdir build consolidated.tex
+	cp build/consolidated.pdf consolidated.pdf
+
+abstract:
+	mkdir -p build
+	tectonic --keep-logs --outdir build abstract-phm.tex
+	cp build/abstract-phm.pdf abstract-phm.pdf

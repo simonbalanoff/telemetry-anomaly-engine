@@ -1,0 +1,11 @@
+slots,samples,policy,cpu_ms,close_ms,peak_bytes,python,machine
+11,77,ReplacementRecorder,0.213,0.021,26236,3.12.2,arm64
+11,77,FastRecorder,0.206,0.022,26228,3.12.2,arm64
+49,343,ReplacementRecorder,0.914,0.09,98266,3.12.2,arm64
+49,343,FastRecorder,0.897,0.092,98266,3.12.2,arm64
+256,1792,ReplacementRecorder,4.887,0.579,517353,3.12.2,arm64
+256,1792,FastRecorder,4.849,0.499,517353,3.12.2,arm64
+1024,7168,ReplacementRecorder,21.32,3.536,2077225,3.12.2,arm64
+1024,7168,FastRecorder,19.718,1.87,2077225,3.12.2,arm64
+4096,28672,ReplacementRecorder,120.887,48.931,8374729,3.12.2,arm64
+4096,28672,FastRecorder,84.752,7.415,8374729,3.12.2,arm64
