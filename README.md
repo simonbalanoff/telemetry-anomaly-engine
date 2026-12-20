@@ -1,152 +1,132 @@
-# Preserving Fault Evidence under Telemetry Budgets
+# Telemetry Anomaly Engine
 
-**[Consolidated research paper](paper/consolidated.pdf)** · [PHM abstract](paper/abstract-phm.pdf) ·
-[Evidence audit](paper/audit.md) · [Reproduction guide](REPRODUCE.md)
+**A spacecraft recorder can send 49 of its next 300 measurements. Which ones should it keep if the ground team hasn’t chosen a detector yet?**
 
-The [follow-up analysis](docs/results/followup/README.md) explains the
-46 channel ties, decomposes alarm fragmentation and reports robustness,
-native-time GOES instrument results and performance measurements.
-The primary transfer comparison remains inconclusive.
+This Python research project tests how much diagnostic evidence survives a fixed downlink budget. The recorder saves short sequences around sudden changes, samples quieter periods, and uses the remaining space for individual measurements that would be difficult to reconstruct.
 
-[Independent calculations and sensitivity checks](docs/results/audit/README.md) · [Practice defense](paper/defense.md) · [Reference checks](paper/reference-checks.md)
-
-**Simon Balanoff · Causal telemetry retention**
-
-[Transfer study](paper/transfer.pdf) · [External results and reproduction](docs/results/transfer/README.md) ·
-[Frozen analysis plan](protocols/transfer.md)
-
-The hybrid recorder averaged **83.0%** retention against **78.6%** for
-ranked snapshots on 55 informative SMAP and MSL channels at 1,024 bytes
-per 300 observations. The 95% interval for the difference ranged from
-−2.0 to +11.1 percentage points. The study did not establish superiority.
-
-**Earlier technical report v1.2**
-
-[Read the paper](paper/draft.pdf) · [Results](#results) ·
-[Reproduce](#reproduce) · [LaTeX source](paper/main.tex)
-
-**Research question**
-
-Can an adaptive telemetry recorder preserve evidence of spacecraft faults under
-severe bandwidth constraints, even when the downstream fault detector differs
-from the onboard capture trigger?
-
-[Selected recorder and baselines](protocols/matched-design.md) ·
-[Equal-cost development results](docs/results/matched-group27.md) ·
-[OPS-SAT qualification](docs/datasets/opssat.md) ·
-[Frozen independent protocol](protocols/opssat-v1.md)
-
-This project studies a causal recorder that retains original measurements,
-pre-trigger context, and background observations under a fixed serialized-byte
-budget. Capture decisions use only observations available so far; event labels
-are reserved for evaluation.
-
-**Independent OPS-SAT result.** At 1,024 bytes per active channel-hour,
-adaptive paired capture preserved forecasting evidence for **108 of 212**
-recoverable segments (50.9%). Capped swinging door preserved **13** (6.1%).
-The strongest secondary control, local linear interpolation error, preserved
-**211** (99.5%) at the same cost. Paired and singleton adaptive capture
-retained the same segments.
-
-[Full results and limitations](docs/results/opssat.md) ·
-[All 320 comparisons](docs/results/opssat-arms.csv)
-
-![OPS-SAT retention by cost and time within the hour](docs/results/opssat.png)
-
-<a href="paper/draft.pdf"><img src="paper/preview.jpg" alt="First page of the research paper by Simon Balanoff; click to read the PDF" width="320"></a>
-
-## Exploratory follow-up after the frozen study
-
-The [replacement recorder study](docs/results/replacement/README.md) revisits
-the same OPS-SAT data. At equal cost, protecting short windows kept 208 of
-212 forecast hits and 71 of 90 mean shifts. Ranking individual interpolation
-errors kept 211 forecast hits but only three mean shifts. This is a design
-tradeoff observed after inspecting the original results. Version 1.2 of the
-paper remains the frozen comparison.
-
-[Prior work and novelty assessment](docs/recorder-novelty.md) ·
-[Algorithm and proofs](paper/recorder.pdf) ·
-[Detector comparison](docs/results/replacement/detectors.pdf) ·
-[Machine-readable results](docs/results/replacement/arms.csv)
-
-## Research approach
-
-The recorder combines a bounded pre-trigger buffer, post-trigger capture, and
-capacity reserved for background sampling independently of anomaly scores.
-Headers, timestamps, record tags, and measurement values all count toward the cap.
-
-The evaluation separates **capture → encoded packets → downstream assessment**.
-Detectors are calibrated on eligible training observations and frozen across
-policies. Evaluation decodes the packets and checks retained timestamps and values
-against the original observations. Forward-filled values never count as raw evidence.
-
-Comparisons include uniform sampling, fixed extrema summaries, threshold-only
-capture, reservoir sampling, and randomized-phase sampling. Component ablations
-remove pre-trigger capture, post-trigger capture, or background reservation.
+[Read the paper](paper/consolidated.pdf) · [Explore the results](docs/results/transfer/README.md) · [Run the example](#try-it) · [Reproduce the study](REPRODUCE.md)
 
 ## Results
 
-### Mission1 development
+We compared eight recording policies on 404,406 observations from the SMAP satellite and the Mars Science Laboratory rover. With **1,024 bytes per 300 observations**, the hybrid recorder preserved **83.0%** of recoverable anomaly intervals, averaged across 55 informative channels. Ranked snapshots, the closest competitor, preserved **78.6%**.
 
-The native replay covers **3,248,700 observations from 2008–2010**, with receivers
-calibrated on **8,713,221 eligible training observations** from before 2008.
-Experiments include four hourly caps, 80 seeded sampling arms, and 16 ablation arms.
+[![Mean evidence retention across eight recording policies at 256, 512 and 1,024 bytes. The hybrid scored 75.3%, 78.9% and 83.0%, respectively.](docs/results/transfer/budgets.png)](docs/results/transfer/budgets.pdf)
 
-At a **1,024-byte cap per active hour**:
+The hybrid had the highest observed average at all three budgets. **Its advantage over ranked snapshots remains uncertain.** At the primary budget, the difference was +4.4 percentage points, with a 95% paired bootstrap interval from −2.0 to +11.1. The hybrid won on 8 channels, lost on 1 and tied on 46.
 
-| Capture policy | Total encoded MiB | Events with frozen PCA evidence |
-| --- | ---: | ---: |
-| Uniform sampling | 25.04 | 5 / 11 |
-| Reservoir, ten seeds | 25.15 mean | 5.1 / 11 mean; range 4–7 |
-| Randomized phase, ten seeds | 24.96 mean | 5.4 / 11 mean; range 4–8 |
-| Threshold-only | 0.81 | 10 / 11 |
-| Adaptive recorder | 6.30 | 11 / 11 |
+### What counts as preserved evidence?
 
-All policies share a **cap**, not equal actual expenditure. Fixed summaries are
-assessed separately because bucket extrema are not raw observations suitable for
-the same PCA receiver. Seed ranges describe sampling variation on the same events,
-not confidence intervals for performance on new faults.
+First, run each detector on the full stream. An annotated interval is *recoverable* if the detector flags it. The recorder gets credit only if the decoded packet stream contains every original input needed to reproduce at least one flag in that interval.
 
-![Mission1 receiver-dependent evidence and Mission2 captured temporal input availability; Mission2 has no eligible anomaly events](docs/results/receiver-requirements.svg)
+The choice of detector changes which measurements matter. At the same 1,024-byte cap, ranking individual points and protecting windows both kept all 48 recoverable forecast intervals. Their results diverged when a detector needed five consecutive measurements.
 
-**Event counts miss context loss.** At the same 1,024-byte cap, removing pre-trigger
-capture preserves 11/11 PCA evidence but reduces pre-event context coverage from
-**64.3% to 1.8%**. Removing background sampling reduces PCA evidence to 10/11 while
-using fewer bytes. Removing post-trigger capture barely changes these headline metrics;
-its diagnostic benefit has not been demonstrated.
+| Detector | Inputs needed | Point ranking | Hybrid recorder |
+| --- | ---: | ---: | ---: |
+| Unusual level | 1 | 32 / 35 | 33 / 35 |
+| One-step forecast error | 2 | 48 / 48 | 48 / 48 |
+| Shift in the local mean | 5 | 19 / 49 | **45 / 49** |
+| Persistent forecast error | 5 | 26 / 46 | **38 / 46** |
 
-These measurements concern **11 validation events** and do not establish novelty,
-physical diagnosis, or cross-mission generalization. The previously examined
-Mission1 test split is excluded. Reports include per-event outcomes, positive
-normal observations, configurations, and artifact hashes:
+These are pooled interval counts. The same interval can appear in several rows. The chart averages retention fractions across eligible detectors within each channel, then weights each informative channel equally.
 
-[Native study](docs/results/native-retention.md) ·
-[Seeded comparisons](docs/results/randomized-retention.md) ·
-[Component ablations](docs/results/ablation-retention.md) ·
-[Detector mismatch and delivery](docs/results/receiver-mismatch.md) ·
-[Temporal evidence](docs/results/temporal-retention.md)
+<details>
+<summary><strong>Study design, uncertainty and limits</strong></summary>
 
-**A different detector can need different evidence.** A 132-arm mismatch study and
-separate forecasting receiver show that trigger-disabled background capture retains
-4/11 PCA events but 0/11 forecasting events. An exploratory adjacent-pair control
-retains 2/11 forecasting events. This exposes a failure mode; it does not establish
-generalization or a novel optimal recorder.
+- **Data.** The [Telemanom replay](docs/results/transfer/README.md) included 42 channels from the Soil Moisture Active Passive satellite and 22 from Mars Science Laboratory. Nine channels had no recoverable interval. All 64 contributed to cost, and 55 contributed to the primary score.
+- **Cost.** All eight policies sent the same number of bytes per block. A shared random sample filled unused slots. The evaluation decoded each packet and checked its timestamps and values against the source.
+- **Uncertainty.** The [analysis plan](protocols/transfer.md) specified the hybrid versus ranked snapshots at 1,024 bytes. The sign test favored the hybrid among the nine channels that differed, but the interval for the mean included zero. The result fell short of the prespecified criterion.
+- **Scope.** The source archive anonymizes timestamps and scales measurements using test-set extrema. The budget applies to blocks of observations. The experiment measures how well existing detector decisions survive selection. It cannot estimate the percentage of physical spacecraft faults detected.
+
+[Per-detector results](docs/results/transfer/validation.csv) · [Paired comparisons](docs/results/transfer/paired.csv) · [Channel sensitivity](docs/results/audit/README.md) · [Evidence audit](paper/audit.md)
+
+</details>
+
+## How the recorder works
+
+The recorder processes samples in time order and finalizes its choices when a block closes. It can replace early candidates with later ones. It never sees evaluation labels or ground detector outputs during selection.
+
+1. **Cover the block.** Divide the block into equal time intervals and keep the first observation in each occupied interval.
+2. **Protect context.** Rank seven-sample windows around large changes. Keep whole windows that fit the context budget, counting overlapping timestamps once.
+3. **Fill with individual points.** Prefer measurements that deviate most from the straight line between their original neighbors. Transmit the selected observations in time order.
+
+For the study’s 64-bit scalar measurements, the packet uses a 34-byte header and 20 bytes per record, including its timestamp and metadata. A 1,024-byte cap fits 49 records in 1,014 bytes. At this cap the recorder uses four time intervals and protects up to 29 distinct timestamps in windows.
+
+[Recorder source](python/replacement_recorder.py) · [Optimized implementation](python/followup/fast.py) · [Packet format](python/retention/codec.py) · [Algorithm and proofs](paper/recorder.pdf)
+
+## Try it
+
+A signal jumps from 0 to 10 at second 15. Both policies have room for 11 measurements. Run this example from the repository root in a Bash or Zsh terminal with Python 3.12. It uses only the standard library and the code in this repository.
+
+```bash
+PYTHONPATH=python python3 - <<'PY'
+from matched_capture import LinearErrorRecorder
+from replacement_recorder import ReplacementRecorder
+from retention.codec import Sample, decode_packet
+from retention.recorder import RecorderConfig
+
+config = RecorderConfig(channels=1, binary64=True, budget_bytes=256, threshold=5)
+for policy in (LinearErrorRecorder, ReplacementRecorder):
+    recorder = policy(config, sigma=[1.0])
+    previous = 0.0
+    for second in range(30):
+        value = 10.0 if second >= 15 else 0.0
+        sample = Sample(second * 1_000_000, (value,), True)
+        recorder.observe(sample, abs(value - previous))
+        previous = value
+
+    packet = recorder.finish().encode()
+    kept = [r.sample.timestamp_us // 1_000_000 for r in decode_packet(packet).records]
+    print(policy.__name__, len(packet), "bytes", kept)
+PY
+```
+
+```text
+LinearErrorRecorder 254 bytes [1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 15]
+ReplacementRecorder 254 bytes [0, 1, 2, 3, 12, 13, 14, 15, 16, 17, 18]
+```
+
+Both preserve the transition from second 14 to 15. Only the hybrid keeps **seconds 12–16**, so the ground team can compare the three measurements before the jump with the first two after it.
+
+## Why fewer flags can mean more alarms
+
+Suppose a receiver flags positions 0, 20 and 40. It starts a new alarm episode whenever the gap exceeds 25 positions. All three flags belong to one episode. Drop the middle flag and the two remaining flags now look like separate alarms.
+
+In the external replay, the hybrid kept only **2,618 of 21,350** forecast flags outside annotated intervals. Yet the episode count rose **from 156 to 403**. Nine original episodes disappeared and gaps created 256 extra fragments. Determining which episodes were false alarms would require expert review.
+
+[Alarm analysis](docs/results/followup/README.md) · [Receiver grouping experiment](docs/results/audit/README.md#receiver-side-mitigation) · [Per-channel results](docs/results/audit/episodes.csv.gz)
 
 ## Reproduce
 
-The research pipeline runs entirely in Python with NumPy and pandas. Run the
-software checks without mission data using Python 3.12 or compatible:
+The test suite runs without downloading mission archives. From the repository root, create an environment, install NumPy and pandas, and run the checks.
 
 ```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r python/requirements-core.txt
-PYTHONPATH=python python -m unittest discover -s python/tests -v
+export PYTHONPATH=python
+python -m unittest discover -s python/tests
 ```
 
-<details>
-<summary>Replay the mission studies</summary>
+| Goal | Start here |
+| --- | --- |
+| Recreate tables, figures and PDFs | [Reproduction guide](REPRODUCE.md) |
+| Replay OPS-SAT, SMAP and Mars Science Laboratory | [Data downloads and replay commands](docs/results/transfer/README.md#reproduce-from-the-repository-root) |
+| Check the primary result with a separate implementation | [Batch calculation and sensitivity analysis](docs/results/audit/README.md) |
+| Inspect noise, missing samples, timing and CPU costs | [Robustness and performance](docs/results/followup/README.md) |
+| Work from a packaged copy with checksums | [Study ZIP](releases/telemetry-study.zip) |
 
-Prepare trusted official ESA Mission1 archives and the verified dataset bundle
-following the [data guide](docs/data-pipeline.md), then run:
+<details>
+<summary><strong>Earlier mission studies and development history</strong></summary>
+
+| Study | What it established |
+| --- | --- |
+| [ESA Mission1](docs/results/native-retention.md) | Removing pre-trigger capture kept all 11 event hits but reduced pre-event context coverage from 64.3% to 1.8%. [Component ablations](docs/results/ablation-retention.md) |
+| [ESA Mission2](docs/results/mission2-study.md) | The fixed cohort had no eligible anomalies. A [later exploratory study](docs/results/mission2-detectors.md) covered six distinct events. |
+| [Original OPS-SAT comparison](docs/results/opssat.md) | Point ranking preserved forecast evidence for 211 of 212 recoverable segments. The earlier adaptive recorder kept 108. |
+| [OPS-SAT redesign](docs/results/replacement/README.md) | Replaying the same data showed the value of protecting neighborhoods for five-sample detectors. This informed the design tested on other missions. |
+| [GOES-18](docs/results/followup/README.md#an-additional-timestamped-instrument-series) | A separate replay used published X-ray measurements and solar flares to examine instrument events with real timestamps. |
+
+To replay the early ESA Mission1 studies, prepare the verified bundle using the [data guide](docs/data-pipeline.md). Choose fresh output directories.
 
 ```bash
 python python/run_retention_pilot.py --output data/results/native-reproduction
@@ -158,64 +138,10 @@ python python/run_retention_ablations.py \
   --output data/results/ablation-reproduction
 ```
 
-Use new output directories. Studies preserve source and implementation hashes,
-serialize packet streams, then evaluate decoded evidence. Raw datasets and large
-artifacts remain gitignored; small reports and generated manuscript tables are tracked.
+[Mission2 workflow](docs/benchmark.md) · [Earlier report](paper/draft.pdf) · [Transfer study](paper/transfer.pdf) · [Prior work](docs/recorder-novelty.md)
 
 </details>
 
-<details>
-<summary>Build the paper and README preview</summary>
+---
 
-With Tectonic and a thumbnail renderer installed, run:
-
-```bash
-make -C paper preview
-```
-
-See the [paper guide](paper/README.md) for manuscript details.
-
-</details>
-
-## Frozen Mission2 follow-up
-
-A committed protocol fixed channels, splits, settings, and the primary comparison
-before evaluation. **148 capture arms and 36 temporal assessments completed**, but
-the metadata-selected channels contain only rare nominal annotations. There are
-**zero eligible anomaly events**, so fault-retention recall is unavailable—not
-zero, perfect, or evidence of generalization.
-
-At the 1,024-byte cap, paired background retains **45,935 usable consecutive inputs**
-versus zero for singleton background, at nearly identical encoded cost. That measures
-input availability, not fault recovery. The original group and the uninformative
-primary result remain in the record.
-
-[Mission2 results and qualification](docs/results/mission2-study.md) ·
-[Committed study protocol](protocols/mission2-study-v1.md) ·
-[Reproduction workflow](docs/benchmark.md)
-
-The later OPS-SAT study checked label coverage before scoring. Validated link
-requirements and engineering assessment of diagnostic usefulness remain open.
-
-## Exploratory Mission2 Group 27 replay
-
-The [variable-channel pilot](docs/results/group27.md) supports synchronized
-groups of two through six channels. On Group 27 the original trigger never
-fired. A subsequent training-calibrated trigger with paired background capture
-preserved all seven forecasting positives across three annotated events.
-The full archive had a higher positive rate outside those events, so this
-result establishes evidence preservation only. The pilot was label-informed
-and is separate from the frozen study.
-
-## Eight-group Mission2 detector comparison
-
-The [expanded replay](docs/results/mission2-detectors.md) covers six distinct
-events across eight groups. Both calibrated policies preserved all five events
-flagged by AR(1) in the full archive. A flatline rule developed after inspecting
-the missed event flagged the sixth. The combined detectors also produced 26,682
-unannotated episodes across the eight groups under calibrated paired capture.
-This retrospective result leaves alarm workload and independent validation open.
-
-[Method and byte contract](docs/retention-research.md) ·
-[Implementation roadmap](docs/roadmap.md) · [Research plan](paper/research-plan.md) · [Development](docs/development.md) ·
-[Claim/evidence ledger](paper/claims.md)
+**Simon Balanoff** · Independent research · [Manuscript source](paper/consolidated.tex) · [Abstract](paper/abstract-phm.pdf) · [References](paper/reference-checks.md)
